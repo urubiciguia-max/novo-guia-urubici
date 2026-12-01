@@ -24,7 +24,7 @@ affiliates:
     url: https://amazon.com.br
     provider: amazon
 relatedSlugs:
-  - guia-pratico-quando-ir-urubici
+  - guia-pratico
   - pousadas-perto-das-trilhas-urubici
 legacySlug: o-que-fazer
 ---
@@ -45,7 +45,7 @@ Enquanto a maioria dos visitantes corre de carro entre um mirante e outro — pe
 
 ### Vale a pena fazer cavalgada em Urubici?
 
-Vale, principalmente para quem quer entrar em cânions e vales que o carro não alcança. Os passeios funcionam bem para quem busca imersão na natureza e uma experiência real de turismo rural — não é preciso ter experiência prévia com montaria. Antes de escolher a fazenda ou agência, vale a pena conferir o [guia prático de quando ir a Urubici](/guia-pratico-quando-ir-urubici) para entender como o clima e a logística da serra mudam o passeio.
+Vale, principalmente para quem quer entrar em cânions e vales que o carro não alcança. Os passeios funcionam bem para quem busca imersão na natureza e uma experiência real de turismo rural — não é preciso ter experiência prévia com montaria. Antes de escolher a fazenda ou agência, vale a pena conferir o [guia prático de quando ir a Urubici](/guia-pratico) para entender como o clima e a logística da serra mudam o passeio.
 
 ### Como funcionam os passeios de cavalo em Urubici?
 
