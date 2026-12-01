@@ -1,8 +1,7 @@
 ---
-title: 'O que fazer em Urubici: O Guia Definitivo para 2026'
+title: 'O que fazer em Urubici: O Guia Definitivo para 2027'
 description: 'Planejando sua viagem? Veja o que fazer em Urubici: roteiros de cachoeiras, os melhores mirantes, vinícolas e como agendar o Morro da Igreja. Dicas reais e atua'
-pubDate: '2026-01-10'
-updatedDate: '2026-02-14'
+pubDate: '2027-01-01'
 tags:
   - cachoeiras
   - trilhas

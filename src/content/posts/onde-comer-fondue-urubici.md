@@ -1,7 +1,7 @@
 ---
 title: "Onde comer fondue em Urubici (exemplo)"
 description: "Post de exemplo da categoria Onde Comer, usado pra validar a hub page /onde-comer-urubici/."
-pubDate: 2026-01-20
+pubDate: '2027-01-01'
 author: "Equipe Guia de Urubici"
 category: "Onde Comer"
 tags: ["gastronomia"]

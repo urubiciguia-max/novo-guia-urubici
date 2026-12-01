@@ -1,8 +1,7 @@
 ---
-title: 'Nascer do Sol em Urubici: Os Melhores Pontos de Altitude para o Amanhecer (2026)'
-description: 'Onde ver o nascer do sol em Urubici: mirantes para o mar de nuvens, horários por estação e dicas de quem mora na serra. Guia atualizado 2026.'
-pubDate: '2026-11-06'
-updatedDate: '2026-11-06'
+title: 'Nascer do Sol em Urubici: Os Melhores Pontos de Altitude para o Amanhecer (2027)'
+description: 'Onde ver o nascer do sol em Urubici: mirantes para o mar de nuvens, horários por estação e dicas de quem mora na serra. Guia atualizado 2027.'
+pubDate: '2027-01-01'
 tags: []
 cover: ./nascer-do-sol-urubici-capa.jpg
 coverAlt: Nascer do sol em Urubici visto do Morro da Igreja, com mar de nuvens cobrindo o vale ao amanhecer

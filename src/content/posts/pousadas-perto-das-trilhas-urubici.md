@@ -1,7 +1,7 @@
 ---
 title: "Pousadas perto das trilhas de Urubici (exemplo)"
 description: "Post de exemplo com tag onde-ficar, usado pra validar a hub page /onde-ficar/ (que filtra por tag, não por categoria)."
-pubDate: 2026-01-25
+pubDate: '2027-01-01'
 author: "Equipe Guia de Urubici"
 category: "Geral"
 tags: ["onde-ficar", "hospedagem"]

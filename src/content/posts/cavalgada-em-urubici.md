@@ -1,8 +1,7 @@
 ---
-title: 'Cavalgada em Urubici: Passeios pelos Cânions e Vales (Guia 2026)'
+title: 'Cavalgada em Urubici: Passeios pelos Cânions e Vales (Guia 2027)'
 description: Quer viver uma experiência autêntica? Conheça os passeios de cavalo em Urubici. Roteiros em fazendas, cânions e dicas de segurança para iniciantes.
-pubDate: '2026-11-02'
-updatedDate: '2026-11-02'
+pubDate: '2027-01-01'
 tags: []
 cover: ./cavalgada-em-urubici-capa.jpg
 coverAlt: Cavaleiro guiando cavalo por trilha de campo com araucárias na paisagem de Urubici na Serra Catarinense
@@ -122,7 +121,7 @@ Nessas cavalgadas, que costumam durar meio período ou o dia todo, o cenário mu
 
 ## Quanto custa e quanto tempo duram os passeios?
 
-Os valores e a duração das cavalgadas em Urubici variam conforme a complexidade da rota e a exclusividade da fazenda. Em média, os preços praticados seguem estas faixas em 2026:
+Os valores e a duração das cavalgadas em Urubici variam conforme a complexidade da rota e a exclusividade da fazenda. Em média, os preços praticados seguem estas faixas em 2027:
 
 - **Passeios curtos (1h a 1h30):** Ideais para famílias com crianças ou para quem tem pouco tempo. Custam entre ***R$100 a R$1***80 por pessoa.
 - **Passeios de meio período (2h a 4h):** Os mais populares. Incluem travessia de riachos e mirantes naturais. Os valores giram em torno de ***R$200 a R$350*** por pessoa.
