@@ -1,55 +1,78 @@
 ---
-title: 'O que fazer em Urubici: O Guia Definitivo para 2027'
-description: 'Planejando sua viagem? Veja o que fazer em Urubici: roteiros de cachoeiras, os melhores mirantes, vinícolas e como agendar o Morro da Igreja. Dicas reais e atua'
+title: 'O Que Fazer em Urubici: Guia Completo das Atrações da Serra (2027)'
+description: 'O que fazer em Urubici: Morro da Igreja, Corvo Branco, cachoeiras, vinícolas de altitude e cavalgada — visão real de quem conhece a serra, 2027.'
 pubDate: '2027-01-01'
 tags:
   - cachoeiras
   - trilhas
-cover: ./cavalgada-em-urubici-capa.jpg
-coverAlt: Cavaleiro guiando cavalo por trilha de campo com araucárias na paisagem de Urubici na Serra Catarinense
-draft: true
+  - mirantes
+  - vinho-de-altitude
+draft: false
 author: Equipe Guia de Urubici
 category: O Que Fazer
 faq:
-  - question: Precisa de guia pra visitar as cachoeiras?
-    answer: Não é obrigatório em todas, mas recomendamos guia local nas trilhas mais técnicas — esta é uma resposta de exemplo só pra validar o FAQAccordion e o JSON-LD FAQPage.
-  - question: Qual a melhor época do ano pra ver as cachoeiras cheias?
-    answer: Entre a primavera e o início do verão o volume de água costuma ser maior. Resposta de exemplo, texto real entra na Fase 4.
+  - question: Quantos dias preciso pra ver o principal de Urubici?
+    answer: 'Com três dias cheios você cobre o essencial: um dia pro Morro da Igreja e Pedra Furada (que já toma a manhã inteira, entre deslocamento, portão e tempo no mirante), um dia pra Serra do Corvo Branco combinado com a Cascata do Avencal (ficam na mesma direção, pela SC-370/SC-110) e um terceiro dia pra escolher entre cavalgada, cachoeira mais isolada ou vinícola. Quem tem só um fim de semana costuma priorizar Morro da Igreja e Avencal, que são os dois passeios mais estruturados e rápidos de encaixar.'
+  - question: Precisa de guia pra visitar as cachoeiras e cânions de Urubici?
+    answer: 'Depende de qual. Cascata do Avencal e Serra do Corvo Branco têm acesso estruturado, estacionamento e trilha curta — não exigem guia. Já a Cachoeira do Rio dos Bugres e o Cânion do Espraiado ficam em propriedades mais isoladas, com trecho de trilha mais longo ou estrada de chão; ali vale contratar guia local ou ir com quem já conhece o trajeto, principalmente se for a primeira vez na região.'
+  - question: Dá pra visitar o Morro da Igreja e a Serra do Corvo Branco no mesmo dia?
+    answer: 'Dá, mas é um dia cheio. Os dois ficam em direções opostas a partir do centro de Urubici, e cada um já consome de 3 a 4 horas contando deslocamento, portão de acesso e tempo no mirante. Se o seu roteiro tiver mais de um dia disponível, divida os dois passeios — sobra tempo pra aproveitar cada mirante sem correria, em vez de encarar os dois só pra marcar presença.'
+  - question: Vale a pena visitar as vinícolas de altitude em Urubici?
+    answer: 'Vale, principalmente pra quem já vem de uma viagem puxada de trilha e cachoeira e quer um dia mais tranquilo. A Vinícola Serra do Sol, em Urubici, fica com parreiral a 1.250 metros de altitude e recebe visitantes com tour guiado e degustação — agendamento prévio é recomendado, porque a estrutura trabalha com grupos pequenos.'
 affiliates:
-  - label: Reserve hospedagem perto das trilhas
-    url: https://booking.com
+  - label: Hospedagem em Urubici perto das trilhas e cachoeiras
+    url: 'https://www.booking.com/city/br/urubici.html'
     provider: booking
-  - label: Equipamento de trilha com frete rápido
-    url: https://amazon.com.br
+  - label: Equipamento de trilha e roupa térmica pra serra
+    url: 'https://www.amazon.com.br/s?k=equipamento+de+trilha'
     provider: amazon
 relatedSlugs:
   - guia-pratico
-  - pousadas-perto-das-trilhas-urubici
+  - nascer-do-sol-urubici
+  - cavalgada-em-urubici
 legacySlug: o-que-fazer
 ---
 
-Se você está planejando sua viagem para a Serra Catarinense, já deve ter percebido que Urubici é muito mais do que apenas “frio e neve”. Como especialistas em curadoria de viagens para a Serra Catarinense, preparamos este guia para organizar sua jornada por categorias.
+Urubici tem mais de 80 cachoeiras catalogadas, um corte de 90 metros na rocha que separa a serra em dois lados e, com a Rota do Vinho de Altitude ganhando força nos últimos anos, até vinícola com parreiral a 1.250 metros. Dá pra passar três dias só entre mirante, cachoeira e cânion e ainda sobrar passeio pra próxima viagem. Este guia organiza as atrações por tipo — mirante, cachoeira, cânion, vinícola e cavalgada — com distância real do centro e o que você precisa saber antes de sair da pousada, sem repetir aqui o passo a passo de agendamento que já está completo no [guia prático de Urubici](/guia-pratico).
 
-### Os Pontos Turísticos Obrigatórios
+## Morro da Igreja e Pedra Furada
 
-Não dá para dizer que conheceu Urubici sem passar por estes três lugares:
+A 1.822 metros de altitude, é um dos pontos mais altos da Serra Catarinense e o mirante mais procurado da região. Fica dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita — gratuita — exige agendamento prévio obrigatório pelo site oficial do parque. Sem o agendamento feito e o ingresso retirado na sede, a guarita não deixa o carro passar. O passo a passo completo de como agendar, com prazo de antecedência e o que levar, está no [guia prático](/guia-pratico); aqui vale só o aviso: não dá pra improvisar esse passeio no dia.
 
-- [**Morro da Igreja e Pedra Furada**](https://guiadeurubici.com.br/morro-da-igreja-e-pedra-furada-em-urubici-como-agendar-e-dicas-de-quem-mora-aqui-guia/)**:** O ponto mais alto do Sul, com a vista mais icônica da região. (Lembre-se: exige agendamento prévio!).
-- [**Serra do Corvo Branco**](https://guiadeurubici.com.br/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia/)**:** Famosa pelo maior corte em rocha arenítica do Brasil. O visual é de tirar o fôlego.
-- [**Cascata do Avencal**](https://guiadeurubici.com.br/cascata-avencal-urubici/)**:** Uma queda livre de 100 metros que impressiona pelo tamanho e pela força da natureza.
+Quem madruga encontra ali, em dias de céu limpo após noite fria, o mar de nuvens cobrindo o vale — um dos motivos pelos quais o Morro da Igreja costuma ser o primeiro compromisso do roteiro, não o último. Separamos os horários por estação e outros mirantes de amanhecer no [guia do nascer do sol em Urubici](/nascer-do-sol-urubici).
 
-## Cavalgada: conheça Urubici a cavalo
+## Serra do Corvo Branco
 
-Enquanto a maioria dos visitantes corre de carro entre um mirante e outro — perdendo o sinal na subida da serra, pegando neblina que fecha a visibilidade do nada —, quem troca o carro pelo cavalo vê uma Urubici que o turismo tradicional raramente alcança. O baque cadenciado do casco na terra úmida, o vento gelado de altitude no rosto e o silêncio dos vales cercados por araucárias mudam a forma de conhecer a serra.
+A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pelo corte de aproximadamente 90 metros em rocha arenítica — o maior corte desse tipo no Brasil — aberto na serra que liga Urubici a Grão Pará, a 1.470 metros de altitude. A estrada principal até a fenda é asfaltada, mas o trecho final de acesso ao mirante dos cânions, um pouco mais à frente, tem partes de chão que pedem atenção redobrada em dia de chuva. O visual de dentro do corte — paredão de rocha dos dois lados, estrada estreita cortando o meio — é o motivo de a Serra do Corvo Branco aparecer em praticamente todo roteiro de quem vem a Urubici pela primeira vez.
 
-### Vale a pena fazer cavalgada em Urubici?
+## Cascata do Avencal
 
-Vale, principalmente para quem quer entrar em cânions e vales que o carro não alcança. Os passeios funcionam bem para quem busca imersão na natureza e uma experiência real de turismo rural — não é preciso ter experiência prévia com montaria. Antes de escolher a fazenda ou agência, vale a pena conferir o [guia prático de quando ir a Urubici](/guia-pratico) para entender como o clima e a logística da serra mudam o passeio.
+A 8 km do centro, pela SC-110, a Cascata do Avencal tem cerca de 100 metros de queda livre, formada pelo Riacho do Funil dentro do Parque Mundo Novo — propriedade particular que cobra entrada (o valor muda com frequência; confirme antes de ir). O acesso mais comum é pela parte de cima, onde uma passarela de vidro avança sobre o cânion e serve de mirante direto pra base da queda; também é possível descer até a parte inferior por outro trajeto dentro do parque. É o passeio de cachoeira mais estruturado da região — estacionamento, trilha curta e sinalização — e por isso costuma ser o primeiro indicado pra quem está em Urubici com pouco tempo de sobra.
 
-### Como funcionam os passeios de cavalo em Urubici?
+## Cachoeira do Rio dos Bugres
 
-Diferente de praia turística, onde os cavalos ficam amarrados em fila esperando turista em ritmo monótono, em Urubici o turismo equestre está enraizado na cultura serrana. Os passeios acontecem dentro de fazendas particulares, RPPNs (Reservas Particulares do Patrimônio Natural) ou vales de acesso restrito.
+Pra quem quer uma cachoeira fora do roteiro mais batido, a Cachoeira do Rio dos Bugres fica a 27 km do centro, numa propriedade particular com queda de cerca de 218 metros — uma das mais altas do país. A visita começa no Abrigo 1500, casa de apoio onde se paga taxa de entrada, e de lá uma trilha de aproximadamente 400 metros leva até o mirante com vista do cânion e da queda, que esconde uma gruta na parte de baixo. É um passeio rápido (a trilha é curta), mas o acesso rural pede carro com um pouco mais de altura em dia de chuva.
 
-O formato mais comum começa na sede campeira, onde os condutores locais — geralmente peões ou guias que conhecem cada palmo daquelas taipas de pedra — ajustam os equipamentos e escolhem os animais de acordo com o seu perfil. As rotas cruzam riachos de água cristalina, sobem morros com vista panorâmica e margeiam paredões de rocha basáltica, sempre no ritmo do próprio cavalo.
+## Cânion do Espraiado
 
-*"Planejando um momento especial? Veja nosso [**Roteiro de Lua de Mel em Urubic**i](https://guiadeurubici.com.br/lua-de-mel-urubici-roteiro/)."*
+Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita.
+
+## Vinícolas e a Rota do Vinho de Altitude
+
+Entre 900 e 1.400 metros de altitude, a Serra Catarinense virou rota de enoturismo nos últimos anos, com vinícolas entre Urubici, Bom Retiro e São Joaquim — produzindo tinto, branco, rosé e espumante de altitude. Em Urubici, quem representa a região no mapa do vinho é a Vinícola Serra do Sol, na SC-110, km 365, em Águas Brancas, com parreiral a 1.250 metros. A vinícola recebe visitantes com tour guiado pelo parreiral, degustação e, em datas específicas, piquenique entre as videiras — vale agendar com antecedência, porque os grupos são pequenos. É um passeio bom pra intercalar com os dias mais puxados de trilha e cachoeira, sem perder o fio da viagem.
+
+## Cavalgada pelos vales e cânions
+
+Quem troca o carro pelo cavalo por algumas horas vê uma Urubici diferente: os passeios acontecem dentro de fazendas particulares e RPPNs, em trilhas que margeiam rios e paredões de rocha onde carro nenhum chega. Não é preciso experiência prévia — as fazendas trabalham com animais mansos e acostumados ao terreno da serra — e as rotas variam de 1 hora até o dia inteiro, com parada pra almoço campeiro nas versões mais longas. Separamos como funciona cada tipo de passeio, preços médios e dicas de segurança no [guia de cavalgada em Urubici](/cavalgada-em-urubici).
+
+## Qual atração escolher conforme o grupo
+
+Nem todo passeio serve pra todo perfil de viagem, e isso evita decepção no meio do roteiro. Pra quem viaja com crianças ou idosos, Morro da Igreja e Cascata do Avencal são os mais indicados: o primeiro tem piso preparado até os principais mirantes, sem caminhada longa, e o segundo tem trilha curta e estacionamento próximo. Pra quem busca desafio físico e menos gente, Cachoeira do Rio dos Bugres, Cânion do Espraiado e o trecho de estrada de chão da Serra do Corvo Branco entregam isso — trilha mais longa, acesso rural e, em troca, cenário sem fila de carro. Já quem quer um dia mais tranquilo no meio da viagem, sem trilha nem escalada, encontra isso na cavalgada pelos vales centrais e na vinícola, que pedem disposição diferente: ritmo lento, sem pressa de voltar pro carro antes de escurecer.
+
+Vale ainda lembrar que a Cascata do Avencal não é a única queda d'água da região: a cerca de 3 km da entrada do parque ficam as Cachoeiras Papuã, menos visitadas e sem a estrutura de passarela — boa opção pra quem já viu o Avencal numa viagem anterior e quer algo diferente no retorno.
+
+## Como organizar o seu roteiro
+
+Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocínio: durma perto dos passeios que mais te interessam pra não rodar a serra inteira todo dia, e separe pelo menos uma refeição campeira — é parte da experiência tanto quanto o mirante. Veja as opções de pousada no [guia de onde ficar em Urubici](/onde-ficar) e os restaurantes recomendados no [guia de onde comer em Urubici](/onde-comer-urubici).
+
+> *🔎 Transparência: este artigo foi escrito por nós, que moramos e trabalhamos na região. Ele contém links de parceiros (afiliados) selecionados com cuidado. Ao reservar hospedagem ou comprar equipamento através deles, o Guia de Urubici recebe uma pequena comissão, sem que você pague nem um centavo a mais por isso. É assim que mantemos o conteúdo atualizado e gratuito.*
