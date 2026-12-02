@@ -33,6 +33,10 @@ const dateString = z
  */
 export const postFrontmatterSchema = z.object({
   title: z.string().min(1).max(90),
+  // Opcional -- quando preenchido, vira SÓ a tag <title>/og/twitter (o H1
+  // continua usando `title`). Orçamento real ~45 caracteres, já que o
+  // Layout soma " | Guia Urubici" por cima. Ver nota em src/content/config.ts.
+  seoTitle: z.string().max(60).optional(),
   description: z.string().min(1).max(160),
   pubDate: dateString,
   updatedDate: dateString.optional(),

@@ -14,6 +14,7 @@ export interface AffiliateFormItem {
 
 export interface PostFormState {
   title: string;
+  seoTitle: string;
   description: string;
   pubDate: string;
   updatedDate: string;
@@ -39,6 +40,7 @@ export function todayIso(): string {
 export function emptyFormState(): PostFormState {
   return {
     title: '',
+    seoTitle: '',
     description: '',
     pubDate: todayIso(),
     updatedDate: '',
@@ -103,6 +105,7 @@ export function recordToFormState(record: PostRecord, routeSlug: string): PostFo
   const fm = record.frontmatter as Partial<PostFrontmatter> & Record<string, unknown>;
   return {
     title: str(fm.title),
+    seoTitle: str(fm.seoTitle),
     description: str(fm.description),
     pubDate: str(fm.pubDate, todayIso()),
     updatedDate: str(fm.updatedDate),
@@ -159,6 +162,7 @@ export function formStateToFrontmatter(form: PostFormState): PostFrontmatter {
 
   return {
     title: form.title,
+    seoTitle: form.seoTitle.trim() === '' ? undefined : form.seoTitle.trim(),
     description: form.description,
     pubDate: form.pubDate,
     updatedDate: form.updatedDate.trim() === '' ? undefined : form.updatedDate.trim(),

@@ -361,6 +361,24 @@ export function PostFormPage({ slug, onNavigate }: PostFormPageProps) {
 
           <div className="form-row">
             <label className="form-field">
+              <span>Título de SEO (opcional)</span>
+              <input
+                type="text"
+                value={form.seoTitle}
+                onChange={(e) => updateField('seoTitle', e.target.value)}
+                maxLength={60}
+                placeholder="Em branco = usa o Título acima"
+              />
+              <span className="field-hint">
+                Vira só a tag do Google (não muda o título na página). Mire uns 45 caracteres — o site completa com
+                &quot; | Guia Urubici&quot;.
+              </span>
+              {fieldErrors.seoTitle && <span className="field-error">{fieldErrors.seoTitle}</span>}
+            </label>
+          </div>
+
+          <div className="form-row">
+            <label className="form-field">
               <span>Descrição (meta/SEO)</span>
               <textarea
                 value={form.description}

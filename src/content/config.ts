@@ -24,6 +24,14 @@ const posts = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string().max(90),
+      // Opcional -- quando ausente, title vira tanto o H1 quanto a tag
+      // <title>/og:title/twitter:title (ver Layout.astro, que soma
+      // " | Guia Urubici" por cima). Quando presente, SÓ alimenta
+      // <title>/og/twitter -- o H1 continua usando `title`, que pode ser
+      // mais rico/descritivo pro leitor sem estourar o limite de SEO do
+      // Google (~60 caracteres JÁ CONTANDO o sufixo da marca, então o
+      // orçamento real deste campo é ~45 caracteres).
+      seoTitle: z.string().max(60).optional(),
       description: z.string().max(160),
       pubDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),

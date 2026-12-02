@@ -77,7 +77,7 @@ const approvedComments = commentsEntry?.data ?? [];
 ---
 
 <Layout
-  title={post.data.title}
+  title={post.data.seoTitle || post.data.title}
   description={post.data.description}
   ogType="article"
   ogImage={post.data.cover?.src}

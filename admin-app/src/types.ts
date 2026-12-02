@@ -38,6 +38,8 @@ export interface AffiliateLink {
 /** Shape completo do frontmatter de um post -- usado em create/update. */
 export interface PostFrontmatter {
   title: string;
+  /** Opcional -- quando ausente, `title` alimenta <title>/og/twitter também. Ver schema.ts. */
+  seoTitle?: string;
   description: string;
   /** "YYYY-MM-DD" */
   pubDate: string;
