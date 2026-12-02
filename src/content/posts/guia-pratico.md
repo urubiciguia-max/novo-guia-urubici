@@ -1,5 +1,5 @@
 ---
-title: 'Guia Prático de Urubici: Como Chegar, Clima e Agendar o Morro da Igreja'
+title: 'Guia Prático de Urubici: Como Chegar e Clima'
 description: 'Guia prático pra planejar a viagem a Urubici: como chegar, clima por estação, o que levar na mala e o passo a passo real pra agendar o Morro da Igreja.'
 pubDate: '2027-01-01'
 tags:

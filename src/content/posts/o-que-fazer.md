@@ -1,5 +1,5 @@
 ---
-title: 'O Que Fazer em Urubici: Guia Completo das Atrações da Serra (2027)'
+title: 'O Que Fazer em Urubici: Atrações da Serra'
 description: 'O que fazer em Urubici: Morro da Igreja, Corvo Branco, cachoeiras, vinícolas de altitude e cavalgada — visão real de quem conhece a serra, 2027.'
 pubDate: '2027-01-01'
 tags:

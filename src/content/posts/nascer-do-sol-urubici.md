@@ -1,5 +1,5 @@
 ---
-title: 'Nascer do Sol em Urubici: Os Melhores Pontos de Altitude para o Amanhecer (2027)'
+title: 'Nascer do Sol em Urubici: Melhores Pontos'
 description: 'Onde ver o nascer do sol em Urubici: mirantes para o mar de nuvens, horários por estação e dicas de quem mora na serra. Guia atualizado 2027.'
 pubDate: '2027-01-01'
 tags: []
