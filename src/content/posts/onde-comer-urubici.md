@@ -61,7 +61,7 @@ A truta é criada em viveiros de água fria da própria região, e isso muda o s
 }
 ```
 
-O **Restaurante Montês** (Rua Policarpo de Souza Costa, 01, Centro) é o nome mais citado por quem mora aqui: truta defumada como carro-chefe, carnes nobres e massas de acompanhamento, num salão rústico que não tenta ser chique.
+O **Restaurante Montês** (Rua Policarpo de Souza Costa, 01, Centro) é o nome mais citado por quem mora aqui: truta defumada como carro-chefe, carnes nobres e massas de acompanhamento, num salão rústico que não tenta ser chique. Prato individual de truta fica entre **R$ 60 e R$ 150** (valor de referência, confirme no cardápio).
 
 ```affiliate-card
 {
@@ -80,7 +80,7 @@ O **Restaurante Montês** (Rua Policarpo de Souza Costa, 01, Centro) é o nome m
 }
 ```
 
-Já a **Casa Negra Trutaria** (Av. Adolfo Konder, 351, Centro) trabalha em formato de sequência: a truta chega em diferentes preparos — com amêndoas, com pinhão, defumada — numa cadência parecida com um rodízio, só que de um peixe só.
+Já a **Casa Negra Trutaria** (Av. Adolfo Konder, 351, Centro) trabalha em formato de sequência: a truta chega em diferentes preparos — com amêndoas, com pinhão, defumada — numa cadência parecida com um rodízio, só que de um peixe só. A sequência completa fica entre **R$ 90 e R$ 150 por pessoa** (valor de referência, confirme ao reservar).
 
 ## Fondue: tradição europeia que virou point de Urubici
 
@@ -98,7 +98,7 @@ Com frio de verdade boa parte do ano, fondue em Urubici não é figurinha de pos
 }
 ```
 
-A **La Fondue Müller** foi a primeira casa de fondue da cidade e mantém isso como identidade: cinco lareiras espalhadas entre salão e recepção, sequência de carne, queijo e chocolate, e também trutas à la carte pra quem não quer fondue.
+A **La Fondue Müller** foi a primeira casa de fondue da cidade e mantém isso como identidade: cinco lareiras espalhadas entre salão e recepção, sequência de carne, queijo e chocolate, e também trutas à la carte pra quem não quer fondue. A sequência completa fica entre **R$ 150 e R$ 180 por pessoa** (valor de referência, confirme ao reservar).
 
 ```affiliate-card
 {
@@ -112,13 +112,13 @@ A **La Fondue Müller** foi a primeira casa de fondue da cidade e mantém isso c
 }
 ```
 
-Já o **Château du Valle** é construído em pedra no alto de uma colina, com vista das luzes da cidade sumindo na neblina — o tipo de lugar que combina mais com data comemorativa do que com jantar corrido de terça-feira.
+Já o **Château du Valle** é construído em pedra no alto de uma colina, com vista das luzes da cidade sumindo na neblina — o tipo de lugar que combina mais com data comemorativa do que com jantar corrido de terça-feira. A sequência de fondue fica entre **R$ 130 e R$ 230 por pessoa**, dependendo da opção escolhida (valor de referência, confirme ao reservar).
 
 ## Jantar especial, bistrô e vista pra serra
 
 Pra quem quer um jantar mais elaborado, sem necessariamente ser fondue ou truta, estes endereços se destacam.
 
-A **La Man Bistrô e Wine Bar** (SC-110, km 363, anexa ao La Mansarda Hotel) é hoje a mais bem avaliada da cidade, com carta de vinhos de altitude e pratos autorais como truta na crosta com risoto siciliano e ceviche de truta — ticket mais alto que a média do centro, condizente com a proposta. Funciona de terça a quinta das 18h às 22h30, e de sexta a domingo também no almoço, das 12h às 15h.
+A **La Man Bistrô e Wine Bar** (SC-110, km 363, anexa ao La Mansarda Hotel) é hoje a mais bem avaliada da cidade, com carta de vinhos de altitude e pratos autorais como truta na crosta com risoto siciliano e ceviche de truta — ticket mais alto que a média do centro, condizente com a proposta — pratos individuais ficam entre **R$ 50 e R$ 100** (valor de referência, confirme ao reservar). Funciona de terça a quinta das 18h às 22h30, e de sexta a domingo também no almoço, das 12h às 15h.
 
 ```affiliate-card
 {
@@ -132,7 +132,7 @@ A **La Man Bistrô e Wine Bar** (SC-110, km 363, anexa ao La Mansarda Hotel) é 
 }
 ```
 
-O **Império Café e Bistrô** (Av. Adolfo Konder, 2575) serve café da manhã e buffet no almoço, mas à noite muda de perfil: o risoto de pinhão é o prato mais pedido, num ambiente que os próprios donos descrevem como de inspiração europeia.
+O **Império Café e Bistrô** (Av. Adolfo Konder, 2575) serve café da manhã e buffet no almoço, mas à noite muda de perfil: o risoto de pinhão é o prato mais pedido, num ambiente que os próprios donos descrevem como de inspiração europeia. O buffet do almoço fica entre **R$ 34,90 e R$ 69,90** (valor de referência, confirme no balcão — muda conforme o dia).
 
 ```affiliate-card
 {
@@ -146,7 +146,7 @@ O **Império Café e Bistrô** (Av. Adolfo Konder, 2575) serve café da manhã e
 }
 ```
 
-A **Quinta das Bromélias** (Felicíssimo Rodrigues Sobrinho, 923) tem uma criação própria que vale a visita por si só: cuscuz de pinhão com calabresa, palmito, azeitona preta e queijos, servido com entrecot grelhado.
+A **Quinta das Bromélias** (Felicíssimo Rodrigues Sobrinho, 923) tem uma criação própria que vale a visita por si só: cuscuz de pinhão com calabresa, palmito, azeitona preta e queijos, servido com entrecot grelhado. Prato individual fica entre **R$ 85 e R$ 140** (valor de referência, confirme no cardápio).
 
 ```affiliate-card
 {
@@ -160,7 +160,7 @@ A **Quinta das Bromélias** (Felicíssimo Rodrigues Sobrinho, 923) tem uma cria�
 }
 ```
 
-O **Manali Bistrô** mistura hambúrguer artesanal feito na churrasqueira com massas, risotos e truta — um meio-termo entre bistrô e gastropub, com cerveja artesanal na carta.
+O **Manali Bistrô** mistura hambúrguer artesanal feito na churrasqueira com massas, risotos e truta — um meio-termo entre bistrô e gastropub, com cerveja artesanal na carta. Hambúrgueres e sanduíches ficam entre **R$ 25 e R$ 52** (valor de referência, confirme no cardápio).
 
 ## Pizza em Urubici
 
@@ -176,13 +176,13 @@ O **Manali Bistrô** mistura hambúrguer artesanal feito na churrasqueira com ma
 }
 ```
 
-A antiga Royal Pizzaria mudou de endereço e hoje opera como **Royal Urubici – Pizza e Pasta**, no centro, com fornada no forno a lenha e massas artesanais como complemento da pizza.
+A antiga Royal Pizzaria mudou de endereço e hoje opera como **Royal Urubici – Pizza e Pasta**, no centro, com fornada no forno a lenha e massas artesanais como complemento da pizza. O rodízio fica entre **R$ 70 e R$ 120 por pessoa** (valor de referência, confirme no local).
 
 ## Almoço rápido, buffet por peso e churrasco
 
 Depois de uma manhã de trilha, ninguém quer esperar meia hora por prato à la carte. Pra isso, Urubici tem duas opções de buffet.
 
-O próprio **Império Café e Bistrô** vira opção de almoço rápido: buffet por peso ou livre, com preço de almoço popular (confirme no balcão, o valor muda conforme o dia). A **Churrascaria Tradição** (Av. Adolfo Konder, 2310, com uma segunda unidade na SC-370, km 79, em Santo Antônio) trabalha com buffet por peso, livre e rodízio de carnes — a opção mais em conta pra grupo grande com fome de verdade.
+O próprio **Império Café e Bistrô** vira opção de almoço rápido, com o mesmo buffet já citado acima. A **Churrascaria Tradição** (Av. Adolfo Konder, 2310, com uma segunda unidade na SC-370, km 79, em Santo Antônio) trabalha com buffet por peso, livre e rodízio de carnes — entre **R$ 40 e R$ 68 por pessoa** (valor de referência, confirme no local) — a opção mais em conta pra grupo grande com fome de verdade.
 
 ## Cerveja artesanal e vida noturna
 
@@ -200,7 +200,7 @@ Depois do jantar, estes endereços concentram a vida noturna mais informal da ci
 }
 ```
 
-A **Traçado Cervejaria** (Av. Adolfo Konder, 1521) foi a primeira cervejaria da cidade: espaço todo em madeira, lareira pequena, obras de artistas locais na parede.
+A **Traçado Cervejaria** (Av. Adolfo Konder, 1521) foi a primeira cervejaria da cidade: espaço todo em madeira, lareira pequena, obras de artistas locais na parede. Chopp e petiscos ficam entre **R$ 20 e R$ 80** (valor de referência, confirme no local).
 
 ```affiliate-card
 {
@@ -214,7 +214,7 @@ A **Traçado Cervejaria** (Av. Adolfo Konder, 1521) foi a primeira cervejaria da
 }
 ```
 
-Já o **Rota 370** (SC-370) é hamburgueria e parrilla com música ao vivo nos fins de semana — clima mais despojado, de quem chegou direto da trilha e só quer um hambúrguer artesanal e uma cerveja gelada.
+Já o **Rota 370** (SC-370) é hamburgueria e parrilla com música ao vivo nos fins de semana — clima mais despojado, de quem chegou direto da trilha e só quer um hambúrguer artesanal e uma cerveja gelada. O hambúrguer individual fica entre **R$ 50 e R$ 75** (valor de referência, confirme no cardápio).
 
 ```affiliate-card
 {
@@ -228,7 +228,7 @@ Já o **Rota 370** (SC-370) é hamburgueria e parrilla com música ao vivo nos f
 }
 ```
 
-O **Moon Gastrobar** é a opção mais "balada" da lista: drinks autorais, petiscos de boteco e karaokê num salão com decoração neon.
+O **Moon Gastrobar** é a opção mais "balada" da lista: drinks autorais, petiscos de boteco e karaokê num salão com decoração neon. Os drinks autorais ficam entre **R$ 14 e R$ 40** (valor de referência, confirme no cardápio).
 
 ## Café da manhã, padaria e paradas na estrada
 
@@ -246,7 +246,7 @@ Pra quem está hospedado sem café da manhã incluso, ou só quer um lanche no m
 }
 ```
 
-O **Paradouro Santo Antônio**, na saída pra Serra do Corvo Branco, serve café da tarde com tortas artesanais e almoço típico serrano — bom ponto de parada pra quem está voltando da fenda na rocha e quer esticar a viagem com uma vista do vale antes de descer a serra.
+O **Paradouro Santo Antônio**, na saída pra Serra do Corvo Branco, serve café da tarde com tortas artesanais e almoço típico serrano — bom ponto de parada pra quem está voltando da fenda na rocha e quer esticar a viagem com uma vista do vale antes de descer a serra. O café da tarde fica entre **R$ 35 e R$ 90 por pessoa** (valor de referência, confirme no local).
 
 ## Jantar com pôr do sol numa vinícola (a 20 minutos do centro)
 
@@ -262,7 +262,7 @@ O **Paradouro Santo Antônio**, na saída pra Serra do Corvo Branco, serve café
 }
 ```
 
-Vale uma ressalva de endereço: a **Vinícola Thera** fica em Bom Retiro, cidade vizinha a Urubici, não dentro do perímetro urbano — mas é visita tão recorrente de quem está hospedado aqui que não dava pra deixar de fora. O ponto alto é a Sunset Experience: piquenique harmonizado servido num platô sob uma araucária, cronometrado pra coincidir com o pôr do sol. Reserva antecipada é obrigatória — a casa trabalha com grupo pequeno e não recebe sem agendar. Se o seu roteiro inclui as vinícolas de Urubici propriamente ditas, como a Serra do Sol, os detalhes de visita estão no [guia do que fazer em Urubici](/o-que-fazer).
+Vale uma ressalva de endereço: a **Vinícola Thera** fica em Bom Retiro, cidade vizinha a Urubici, não dentro do perímetro urbano — mas é visita tão recorrente de quem está hospedado aqui que não dava pra deixar de fora. O ponto alto é a Sunset Experience: piquenique harmonizado servido num platô sob uma araucária, cronometrado pra coincidir com o pôr do sol. O piquenique pro casal fica entre **R$ 400 e R$ 450** (valor de referência, confirme ao reservar). Reserva antecipada é obrigatória — a casa trabalha com grupo pequeno e não recebe sem agendar. Se o seu roteiro inclui as vinícolas de Urubici propriamente ditas, como a Serra do Sol, os detalhes de visita estão no [guia do que fazer em Urubici](/o-que-fazer).
 
 ## Qual escolher conforme o momento
 

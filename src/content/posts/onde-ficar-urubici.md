@@ -62,7 +62,7 @@ Pra quem está na primeira viagem ou não quer depender de carro pra jantar fora
 }
 ```
 
-O **Urubici Park Hotel** fica na avenida principal, recém-reformado, com estilo alpino e estrutura de hotel tradicional — boa opção pra quem viaja em família e quer tudo por perto.
+O **Urubici Park Hotel** fica na avenida principal, recém-reformado, com estilo alpino e estrutura de hotel tradicional — boa opção pra quem viaja em família e quer tudo por perto. Diária fica entre **R$ 400 e R$ 650** (valor de referência, varia por época — confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -81,7 +81,7 @@ O **Urubici Park Hotel** fica na avenida principal, recém-reformado, com estilo
 }
 ```
 
-A **Pousada Flor de Tuna** é pequena e charmosa, numa rua mais calma perto do centro — atendimento próximo, clima intimista, boa opção pra casal que não quer ficar isolado mas também não quer barulho de avenida.
+A **Pousada Flor de Tuna** é pequena e charmosa, numa rua mais calma perto do centro — atendimento próximo, clima intimista, boa opção pra casal que não quer ficar isolado mas também não quer barulho de avenida. Diária fica entre **R$ 370 e R$ 570** (valor de referência, confirme antes de reservar).
 
 ## Chalés e cabanas na área rural
 
@@ -104,7 +104,7 @@ Pra quem prioriza paisagem e silêncio, e não se importa de dirigir um pouco at
 }
 ```
 
-A **Serra Bela Hospedaria Rural** é uma das mais antigas da região, com lago próprio que costuma formar neblina nas manhãs frias — paisagem que rende foto sem precisar sair da pousada.
+A **Serra Bela Hospedaria Rural** é uma das mais antigas da região, com lago próprio que costuma formar neblina nas manhãs frias — paisagem que rende foto sem precisar sair da pousada. Diária fica entre **R$ 600 e R$ 900** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -123,7 +123,7 @@ A **Serra Bela Hospedaria Rural** é uma das mais antigas da região, com lago p
 }
 ```
 
-A **Pousada Lago da Colina** tem chalés de madeira com vista pro lago da propriedade, num cenário que vira quase cinematográfico nas manhãs de neblina — mais distante do centro, pede carro.
+A **Pousada Lago da Colina** tem chalés de madeira com vista pro lago da propriedade, num cenário que vira quase cinematográfico nas manhãs de neblina — mais distante do centro, pede carro. Diária fica entre **R$ 450 e R$ 700** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -142,7 +142,7 @@ A **Pousada Lago da Colina** tem chalés de madeira com vista pro lago da propri
 }
 ```
 
-A **Pousada Jardim do Buda** aposta em jardins de inspiração oriental e silêncio absoluto — perfil mais contemplativo, bom pra quem quer desacelerar de verdade e já volta de uma viagem puxada de trilha.
+A **Pousada Jardim do Buda** aposta em jardins de inspiração oriental e silêncio absoluto — perfil mais contemplativo, bom pra quem quer desacelerar de verdade e já volta de uma viagem puxada de trilha. Diária fica entre **R$ 350 e R$ 600** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -161,7 +161,7 @@ A **Pousada Jardim do Buda** aposta em jardins de inspiração oriental e silên
 }
 ```
 
-A **Estalagem Corvo Branco** fica literalmente a caminho do mirante da Serra do Corvo Branco — quem se hospeda ali pega o nascer do sol com vantagem, sem correr contra o horário de outros visitantes.
+A **Estalagem Corvo Branco** fica literalmente a caminho do mirante da Serra do Corvo Branco — quem se hospeda ali pega o nascer do sol com vantagem, sem correr contra o horário de outros visitantes. Diária fica entre **R$ 750 e R$ 1.100** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -180,7 +180,7 @@ A **Estalagem Corvo Branco** fica literalmente a caminho do mirante da Serra do 
 }
 ```
 
-A **Eco Pousada Invernador** fica numa das regiões mais altas (e mais frias) do município, com proposta sustentável e clima rústico-chique — vizinha de uma das áreas que mais acumula geada no inverno.
+A **Eco Pousada Invernador** fica numa das regiões mais altas (e mais frias) do município, com proposta sustentável e clima rústico-chique — vizinha de uma das áreas que mais acumula geada no inverno. Diária fica entre **R$ 550 e R$ 900** (valor de referência, confirme antes de reservar).
 
 ## Hospedagem romântica e de altitude
 
@@ -203,7 +203,7 @@ Pra viagem a dois ou data comemorativa, três endereços se destacam pelo clima.
 }
 ```
 
-O **La Mansarda Hotel** é lembrado principalmente pelo isolamento acústico dos quartos e pelo café da manhã — detalhe que pesa bastante numa serra onde as noites costumam ser silenciosas, mas nem toda construção isola bem o frio e o vento.
+O **La Mansarda Hotel** é lembrado principalmente pelo isolamento acústico dos quartos e pelo café da manhã — detalhe que pesa bastante numa serra onde as noites costumam ser silenciosas, mas nem toda construção isola bem o frio e o vento. Diária fica entre **R$ 700 e R$ 1.000** (valor de referência, café da manhã incluso — confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -222,7 +222,7 @@ O **La Mansarda Hotel** é lembrado principalmente pelo isolamento acústico dos
 }
 ```
 
-A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração voltada pra casal, lareira nos quartos e altitude que garante frio de verdade mesmo fora do pico do inverno.
+A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração voltada pra casal, lareira nos quartos e altitude que garante frio de verdade mesmo fora do pico do inverno. Diária fica entre **R$ 450 e R$ 650** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -241,7 +241,7 @@ A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração vo
 }
 ```
 
-A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outros, alguns com banheira de hidromassagem no quarto. Boa opção pra quem quer zero contato com outros hóspedes durante a estadia.
+A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outros, alguns com banheira de hidromassagem no quarto. Boa opção pra quem quer zero contato com outros hóspedes durante a estadia. Diária fica entre **R$ 600 e R$ 900** (valor de referência, chalés com hidromassagem ficam na faixa mais alta — confirme antes de reservar).
 
 ## Experiências diferentes: glamping e domo
 
@@ -262,7 +262,7 @@ A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outr
 }
 ```
 
-O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes voltados pra vista da serra e do céu à noite. Vale saber antes de reservar que é uma experiência exposta ao vento e sensível ao clima — combina mais com noite de céu limpo do que com previsão de chuva.
+O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes voltados pra vista da serra e do céu à noite. Vale saber antes de reservar que é uma experiência exposta ao vento e sensível ao clima — combina mais com noite de céu limpo do que com previsão de chuva. Diária fica entre **R$ 1.400 e R$ 1.800** (valor de referência, mais alta que a média da lista — confirme antes de reservar).
 
 ## Hospedagem econômica
 
@@ -283,7 +283,7 @@ O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes vol
 }
 ```
 
-O **Terras do Sul** é a opção mais em conta da região: cama em dormitório ou camping estruturado, clima social, fogueira à noite — perfil de mochileiro e grupo de amigos, não de quem busca conforto de hotel.
+O **Terras do Sul** é a opção mais em conta da região: cama em dormitório ou camping estruturado, clima social, fogueira à noite — perfil de mochileiro e grupo de amigos, não de quem busca conforto de hotel. Cama em dormitório ou camping fica entre **R$ 120 e R$ 300** (valor de referência, confirme antes de reservar).
 
 ## Outras opções que valem ficar de olho
 
