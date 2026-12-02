@@ -32,3 +32,17 @@ export function parsePendingKey(key: string): { slug: string; id: string } | nul
 export function buildRateLimitKey(ipHash: string): string {
   return `${RATE_LIMIT_PREFIX}${ipHash}`;
 }
+
+/** Prefixo das chaves de contador do `CLICKS_KV` (ver `functions/ir/[slug].ts`). */
+export const CLICK_PREFIX = 'click:';
+
+export function buildClickKey(slug: string): string {
+  return `${CLICK_PREFIX}${slug}`;
+}
+
+/** Quebra `click:<slug>` de volta no `slug` puro -- usado ao listar todos os contadores. */
+export function parseClickKey(key: string): string | null {
+  if (!key.startsWith(CLICK_PREFIX)) return null;
+  const slug = key.slice(CLICK_PREFIX.length);
+  return slug.length > 0 ? slug : null;
+}

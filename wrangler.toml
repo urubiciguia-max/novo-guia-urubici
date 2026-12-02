@@ -32,12 +32,23 @@ pages_build_output_dir = "dist"
 binding = "COMMENTS_KV"
 id = "baecf0aa93244323b2423f5cfc27715f"
 
+# CLICKS_KV — contador de cliques por link rastreado (botões "Cardápio" /
+# "No Mapa" dos cards de estabelecimento, ver functions/ir/[slug].ts e
+# functions/_lib/click-links.ts). Serve de argumento de venda: mostrar pro
+# dono do estabelecimento quantos cliques o card dele recebeu antes de
+# fechar parceria/destaque pago.
+[[kv_namespaces]]
+binding = "CLICKS_KV"
+id = "c3949e11e4a242eabf19ff0438098821"
+
 # Preview deploys (qualquer branch/PR que não seja main) NÃO herdam o
 # binding de topo automaticamente — Cloudflare trata kv_namespaces como
-# "non-inheritable". Por isso o bloco abaixo, com um namespace SEPARADO,
-# pra comentário de teste em preview nunca se misturar com a fila real de
-# produção.
+# "non-inheritable". Por isso o bloco abaixo, com namespaces SEPARADOS,
+# pra teste em preview nunca se misturar com os dados reais de produção.
 [env.preview]
 [[env.preview.kv_namespaces]]
 binding = "COMMENTS_KV"
 id = "f3bbc9a6d8154e98b56131ce49eec0fe"
+[[env.preview.kv_namespaces]]
+binding = "CLICKS_KV"
+id = "3b60550633044083ae2ba587b77af29f"

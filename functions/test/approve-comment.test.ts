@@ -45,7 +45,7 @@ describe('handleApproveComment', () => {
 
   function makeEnv(): { env: Env; kv: FakeKv } {
     const kv = new FakeKv();
-    return { env: { COMMENTS_KV: kv as unknown as KVNamespace }, kv };
+    return { env: { COMMENTS_KV: kv as unknown as KVNamespace, CLICKS_KV: new FakeKv() as unknown as KVNamespace }, kv };
   }
 
   it('401 sem Authorization', async () => {

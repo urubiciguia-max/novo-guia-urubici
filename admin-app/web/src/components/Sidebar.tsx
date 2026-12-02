@@ -1,9 +1,9 @@
-import { CommentIcon, DashboardIcon, DocIcon, LogoutIcon, PostsIcon, SiteIcon } from './icons';
+import { CommentIcon, DashboardIcon, DocIcon, LinkIcon, LogoutIcon, PostsIcon, SiteIcon } from './icons';
 import { SITE_URL } from '../lib/env';
 import { useComments } from '../data/CommentsContext';
 
 export interface SidebarProps {
-  active: 'dashboard' | 'posts' | 'pages' | 'comments';
+  active: 'dashboard' | 'posts' | 'pages' | 'comments' | 'clicks';
   onNavigate: (path: string) => void;
   onLogout: () => void;
 }
@@ -61,6 +61,15 @@ export function Sidebar({ active, onNavigate, onLogout }: SidebarProps) {
               {pendingComments.length}
             </span>
           )}
+        </button>
+        <button
+          type="button"
+          className={`sidebar__link${active === 'clicks' ? ' sidebar__link--active' : ''}`}
+          aria-current={active === 'clicks' ? 'page' : undefined}
+          onClick={() => onNavigate('/clicks')}
+        >
+          <LinkIcon />
+          <span className="sidebar__link-label">Cliques</span>
         </button>
 
         <p className="sidebar__section-label">Conteúdo institucional</p>

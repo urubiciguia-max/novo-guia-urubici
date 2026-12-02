@@ -49,10 +49,10 @@ A truta é criada em viveiros de água fria da própria região, e isso muda o s
   "badgeText": "Truta & Tradição",
   "title": "Restaurante Montês",
   "button1Text": "📋 Ver Cardápio",
-  "button1Url": "https://www.instagram.com/montesrestaurante/",
+  "button1Url": "/ir/montes-cardapio",
   "button1Color": "green",
   "button2Text": "📍 Ver no Mapa",
-  "button2Url": "https://www.google.com/maps/search/?api=1&query=Restaurante+Montes+Rua+Policarpo+de+Souza+Costa+1+Urubici+SC",
+  "button2Url": "/ir/montes-mapa",
   "tip": "Terça a sábado, 12h às 21h30. Domingo, só almoço até às 15h."
 }
 ```
@@ -68,10 +68,10 @@ O **Restaurante Montês** (Rua Policarpo de Souza Costa, 01, Centro) é o nome m
   "badgeText": "Especialista em Truta",
   "title": "Casa Negra Trutaria",
   "button1Text": "📋 Ver Cardápio",
-  "button1Url": "https://www.casanegratrutaria.com.br/",
+  "button1Url": "/ir/casa-negra-cardapio",
   "button1Color": "green",
   "button2Text": "📍 Ver no Mapa",
-  "button2Url": "https://www.google.com/maps/search/?api=1&query=Casa+Negra+Trutaria+Av+Adolfo+Konder+351+Urubici+SC",
+  "button2Url": "/ir/casa-negra-mapa",
   "tip": "Fecha segunda e terça. Reserve pelo WhatsApp com 1 dia de antecedência."
 }
 ```
