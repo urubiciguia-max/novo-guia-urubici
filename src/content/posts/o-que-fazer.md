@@ -7,6 +7,9 @@ tags:
   - trilhas
   - mirantes
   - vinho-de-altitude
+cover: ./o-que-fazer-capa.jpg
+coverAlt: Vista do Morro da Igreja, em Urubici, Santa Catarina
+coverCredit: 'Foto: Anelize Draeger/Wikimedia Commons (CC BY-SA 3.0)'
 draft: false
 author: Equipe Guia de Urubici
 category: O Que Fazer
@@ -43,17 +46,29 @@ Quem madruga encontra ali, em dias de céu limpo após noite fria, o mar de nuve
 
 ## Serra do Corvo Branco
 
+![Estrada de acesso à Serra do Corvo Branco, em Urubici](./o-que-fazer-corvo-branco.jpg)
+*Foto: Nivaldo Mianes/Wikimedia Commons (CC BY-SA 4.0)*
+
 A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pelo corte de aproximadamente 90 metros em rocha arenítica — o maior corte desse tipo no Brasil — aberto na serra que liga Urubici a Grão Pará, a 1.470 metros de altitude. A estrada principal até a fenda é asfaltada, mas o trecho final de acesso ao mirante dos cânions, um pouco mais à frente, tem partes de chão que pedem atenção redobrada em dia de chuva. O visual de dentro do corte — paredão de rocha dos dois lados, estrada estreita cortando o meio — é o motivo de a Serra do Corvo Branco aparecer em praticamente todo roteiro de quem vem a Urubici pela primeira vez.
 
 ## Cascata do Avencal
+
+![Cascata do Avencal, em Urubici](./o-que-fazer-cascata-avencal.jpg)
+*Foto: Elaine Alessio/Wikimedia Commons (CC BY-SA 4.0)*
 
 A 8 km do centro, pela SC-110, a Cascata do Avencal tem cerca de 100 metros de queda livre, formada pelo Riacho do Funil dentro do Parque Mundo Novo — propriedade particular que cobra entrada (o valor muda com frequência; confirme antes de ir). O acesso mais comum é pela parte de cima, onde uma passarela de vidro avança sobre o cânion e serve de mirante direto pra base da queda; também é possível descer até a parte inferior por outro trajeto dentro do parque. É o passeio de cachoeira mais estruturado da região — estacionamento, trilha curta e sinalização — e por isso costuma ser o primeiro indicado pra quem está em Urubici com pouco tempo de sobra.
 
 ## Cachoeira do Rio dos Bugres
 
+![Rio dos Bugres, em Urubici](./o-que-fazer-rio-dos-bugres.jpg)
+*Foto: Otávio Nogueira/Wikimedia Commons (CC BY 2.0)*
+
 Pra quem quer uma cachoeira fora do roteiro mais batido, a Cachoeira do Rio dos Bugres fica a 27 km do centro, numa propriedade particular com queda de cerca de 218 metros — uma das mais altas do país. A visita começa no Abrigo 1500, casa de apoio onde se paga taxa de entrada, e de lá uma trilha de aproximadamente 400 metros leva até o mirante com vista do cânion e da queda, que esconde uma gruta na parte de baixo. É um passeio rápido (a trilha é curta), mas o acesso rural pede carro com um pouco mais de altura em dia de chuva.
 
 ## Cânion do Espraiado
+
+![Vista aérea do Cânion do Espraiado, em Urubici](./o-que-fazer-canion-espraiado.jpg)
+*Foto: Sergio Alberto Alves/Wikimedia Commons (CC BY-SA 4.0)*
 
 Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita.
 
