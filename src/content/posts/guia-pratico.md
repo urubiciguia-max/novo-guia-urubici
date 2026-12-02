@@ -7,6 +7,9 @@ tags:
   - clima
   - morro-da-igreja
   - como-chegar
+cover: ./guia-pratico-capa.jpg
+coverAlt: Vista aérea do vale e dos campos na região de Urubici
+coverCredit: 'Foto: Sharlene Melanie/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: 'Equipe Guia de Urubici'
 category: 'Guia Prático'

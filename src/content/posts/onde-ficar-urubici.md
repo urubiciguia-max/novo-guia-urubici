@@ -5,6 +5,9 @@ pubDate: '2027-01-01'
 tags:
   - onde-ficar
   - hospedagem
+cover: ./onde-ficar-urubici-capa.webp
+coverAlt: Interior de chalé do La Mansarda Hotel, em Urubici
+coverCredit: 'Foto: La Mansarda Hotel'
 draft: false
 author: Equipe Guia de Urubici
 category: Geral

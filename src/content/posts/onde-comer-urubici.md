@@ -7,6 +7,9 @@ tags:
   - fondue
   - gastronomia-serrana
   - cervejaria-artesanal
+cover: ./onde-comer-urubici-capa.webp
+coverAlt: Mesa posta no Château du Valle, em Urubici
+coverCredit: 'Foto: Château du Valle'
 draft: false
 author: Equipe Guia de Urubici
 category: Onde Comer
