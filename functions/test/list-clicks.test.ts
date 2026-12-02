@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { handleListClicks } from '../_lib/handlers/list-clicks.js';
 import { FakeKv } from './helpers/fakeKv.js';
 import type { Env } from '../_lib/env.js';
+import { CLICK_LINKS } from '../_lib/click-links.js';
 
 function jsonResponse(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
@@ -50,7 +51,7 @@ describe('handleListClicks', () => {
     const res = await handleListClicks(makeRequest('Bearer token-ok'), env);
     expect(res.status).toBe(200);
     const body = (await res.json()) as { clicks: { slug: string; count: number }[] };
-    expect(body.clicks).toHaveLength(4);
+    expect(body.clicks).toHaveLength(Object.keys(CLICK_LINKS).length);
     expect(body.clicks.every((c) => c.count === 0)).toBe(true);
   });
 
