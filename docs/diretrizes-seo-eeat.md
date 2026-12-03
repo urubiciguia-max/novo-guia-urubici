@@ -65,10 +65,34 @@ Este é o documento mais importante da série até agora — tem a lista literal
 - Adicionar/remover conteúdo só pra sinalizar "atualização" ao Google (o doc diz: **"No, it won't [help]"**).
 - **Fabricar perfil de autor** (foto gerada por IA, nome inventado, credencial falsa) — o doc chama isso diretamente de **"deception"**, e diz que qualquer forma de engano torna a página não-confiável. (Nosso "Equipe Guia de Urubici" é genérico/honesto, não finge ser uma pessoa específica com credencial falsa — está OK por este critério.)
 
-## Pendente / próximos links a incorporar
-- Qualquer doc específico de "spam policies", "conteúdo gerado por IA" (página dedicada, se existir), ou atualização futura que o Moises for mandar.
+### 3. AI Optimization Guide (otimizar conteúdo pra respostas de IA / GEO)
+Fonte: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=pt-br (lido em 2026-12-03)
 
-## Checklist rápida pra aplicar em TODO artigo novo (já cobre os 2 docs lidos até agora)
+Documento mais técnico, específico sobre AI Overviews/AI Mode do Google. Conclusão central: **não existe "SEO separado pra IA"** — é o mesmo SEO de sempre.
+
+**Como funciona por trás:** as respostas de IA do Google são construídas EM CIMA do sistema de ranking/qualidade da busca tradicional (RAG: busca páginas relevantes já indexadas e usa isso de base pra gerar a resposta). Não é um índice/algoritmo paralelo. Pra aparecer em resposta de IA, a página primeiro precisa estar indexada e elegível pra aparecer na busca normal — é pré-requisito, não opcional.
+
+**O que o documento DESMENTE explicitamente (mitos de "GEO hack" que circulam por aí — importante pra não perder tempo com isso):**
+- ❌ Não precisa criar `llms.txt` nem markdown/arquivo especial pra IA — o Google não usa isso. ("Completamente ok" criar pra outros sistemas, mas não ajuda nem atrapalha no Google.)
+- ❌ Não precisa "fatiar" o conteúdo em pedacinhos pra IA entender — o sistema do Google entende nuance de múltiplos tópicos numa página só.
+- ❌ Não precisa reescrever o tom/linguagem especificamente "pra IA".
+- ❌ Não precisa obsessão com palavra-chave de cauda longa — o sistema entende sinônimo e sentido geral.
+- ❌ Dados estruturados (schema.org/JSON-LD) **não são obrigatórios** pra aparecer em resposta de IA — mas continuam valendo a pena pra rich results na busca tradicional normal (ou seja: manter, mas não é o motivo de usar).
+- ❌ Menção inautêntica/fake backlink não ajuda.
+
+**O que REALMENTE importa (mesmos fundamentos de sempre, reforçados):**
+- Conteúdo **"non-commodity"** — ponto de vista único baseado em experiência real, não resumo do que já existe (o exemplo do doc: um review de primeira mão vale mais que um resumo de conteúdo alheio). Isso é literalmente o que fazemos ao reescrever um artigo com fatos verificados da nossa própria vivência na serra, em vez de parafrasear o concorrente.
+- Checar erro factual e manter atualizado quando a informação muda.
+- Página organizada em parágrafos/seções com headings claros (estrutura normal de leitura — não precisa de truque).
+- Mídia de qualidade (imagem/vídeo relevante) apoiando o texto.
+- Conteúdo rastreável (crawlable), sem duplicação, boa experiência em qualquer dispositivo.
+
+**Resumo em uma frase:** otimizar pra "AI search"/GEO é só continuar fazendo SEO de verdade (conteúdo original, preciso, estruturado) — qualquer "hack" específico de IA que não seja isso é, na melhor das hipóteses, perda de tempo.
+
+## Pendente / próximos links a incorporar
+- Qualquer doc específico de "spam policies", ou atualização futura que o Moises for mandar.
+
+## Checklist rápida pra aplicar em TODO artigo novo (já cobre os 3 docs lidos até agora)
 - [ ] Resolve a dúvida real de quem pesquisa — não foi escrito só pra rankear (teste: esse conteúdo existiria mesmo se o Google não existisse?).
 - [ ] Informação original/específica (endereço, preço, horário, distância real) — não é reescrita vazia de outra fonte.
 - [ ] Demonstra experiência de primeira mão (quem mora/trabalha na serra), não só teoria genérica.
@@ -77,3 +101,4 @@ Este é o documento mais importante da série até agora — tem a lista literal
 - [ ] Sem mexer em data de publicação só pra parecer "fresco" sem mudança real de conteúdo.
 - [ ] Autor identificado de forma honesta (sem fingir ser pessoa específica com credencial falsa).
 - [ ] Revisão humana (minha) antes de publicar — nunca confiar cegamente no rascunho de um agente.
+- [ ] Não perder tempo com "hack de IA" (llms.txt, fatiar conteúdo, obsessão de keyword) — o que funciona pra IA é o mesmo SEO de sempre.
