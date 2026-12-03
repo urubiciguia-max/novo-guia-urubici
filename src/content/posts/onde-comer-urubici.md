@@ -270,9 +270,9 @@ Na alta temporada de inverno (junho a agosto) e em qualquer fim de semana, reser
 
 ```affiliate-card
 {
-  "layout": "horizontal",
-  "image": "",
-  "imageAlt": "",
+  "layout": "vertical",
+  "image": "./guia-pratico-capa.jpg",
+  "imageAlt": "Vista aérea do vale e dos campos na região de Urubici",
   "badgeIcon": "cama",
   "badgeText": "Perto dos Restaurantes",
   "title": "Hospedagem a Poucos Minutos da Mesa",

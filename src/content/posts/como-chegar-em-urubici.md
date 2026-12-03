@@ -118,9 +118,9 @@ Com a rota resolvida, o resto do planejamento — o que levar na mala, como paga
 
 ```affiliate-card
 {
-  "layout": "horizontal",
-  "image": "",
-  "imageAlt": "",
+  "layout": "vertical",
+  "image": "./guia-pratico-capa.jpg",
+  "imageAlt": "Vista aérea do vale e dos campos na região de Urubici",
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Garanta sua Hospedagem em Urubici",

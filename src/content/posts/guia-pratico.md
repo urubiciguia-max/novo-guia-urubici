@@ -62,8 +62,8 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
 ```affiliate-card
 {
   "layout": "horizontal",
-  "image": "",
-  "imageAlt": "",
+  "image": "./urubici-neve-equipamento.jpg",
+  "imageAlt": "Vegetação coberta de neve e geada no Parque Nacional de São Joaquim, perto de Urubici",
   "badgeIcon": "estrela",
   "badgeText": "Pra Não Passar Frio",
   "title": "Roupa Térmica e Equipamento pra Serra",
@@ -101,9 +101,9 @@ Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual
 
 ```affiliate-card
 {
-  "layout": "horizontal",
-  "image": "",
-  "imageAlt": "",
+  "layout": "vertical",
+  "image": "./o-que-fazer-capa.jpg",
+  "imageAlt": "Vista do Morro da Igreja, em Urubici, Santa Catarina",
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Garanta sua Hospedagem em Urubici",
