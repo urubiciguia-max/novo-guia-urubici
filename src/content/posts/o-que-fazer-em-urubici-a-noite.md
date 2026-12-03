@@ -39,15 +39,41 @@ Separamos cinco programas de noite genuinamente diferentes entre si, cada um pra
 
 ## Pra começar a noite mais animada: Moon Gastrobar
 
-![Ambiente temático do Moon Gastrobar, em Urubici](./onde-comer-urubici-moon.webp)
-*Foto: Moon Gastrobar*
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./onde-comer-urubici-moon.webp",
+  "imageAlt": "Ambiente temático do Moon Gastrobar, em Urubici",
+  "badgeIcon": "estrela",
+  "badgeText": "Drinks & Karaokê",
+  "title": "Moon Gastrobar",
+  "button1Text": "",
+  "button1Url": "",
+  "button2Text": "📍 Ver no Guia de Restaurantes",
+  "button2Url": "/onde-comer-urubici#moon-gastrobar",
+  "tip": "Av. Adolfo Konder, 501. Coquetelaria autoral e karaokê — point de virar a noite."
+}
+```
 
 O **Moon Gastrobar** (Av. Adolfo Konder, 501) é a opção mais "balada" da lista. Drinks autorais, petiscos de boteco e karaokê, num salão com decoração neon que já avisa de longe que ali não é lugar de jantar silencioso. Os drinks autorais ficam entre **R$ 14 e R$ 40** (valor de referência, confirme no cardápio). É o ponto certo pra quem quer virar a noite com um grupo de amigos, não pra um jantar a dois.
 
 ## Pra cerveja artesanal com clima mais tranquilo: Traçado Cervejaria
 
-![Cerveja artesanal servida na Traçado Cervejaria, em Urubici](./onde-comer-urubici-tracado-cervejaria.webp)
-*Foto: Traçado Cervejaria*
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./onde-comer-urubici-tracado-cervejaria.webp",
+  "imageAlt": "Cerveja artesanal servida na Traçado Cervejaria, em Urubici",
+  "badgeIcon": "estrela",
+  "badgeText": "Cerveja Artesanal",
+  "title": "Traçado Cervejaria",
+  "button1Text": "",
+  "button1Url": "",
+  "button2Text": "📍 Ver no Guia de Restaurantes",
+  "button2Url": "/onde-comer-urubici#traçado-cervejaria",
+  "tip": "A primeira cervejaria da cidade — produção própria, ambiente de madeira e lareira."
+}
+```
 
 A **Traçado Cervejaria** (Av. Adolfo Konder, 1521) foi a primeira cervejaria da cidade, e isso se sente no espaço: tudo em madeira, uma lareira pequena no canto e obras de artistas locais na parede. Chopp e petiscos ficam entre **R$ 20 e R$ 80** (valor de referência, confirme no local). É um clima mais de conversa do que de agito — boa escolha pra quem quer esticar a noite sem precisar gritar pra ser ouvido.
 
@@ -55,19 +81,45 @@ Se o seu grupo quiser emendar hambúrguer artesanal com cerveja de qualidade sem
 
 ## Pra comer bem com música ao vivo: Rota 370
 
-![Salão temático do Rota 370, em Urubici](./onde-comer-urubici-rota-370.webp)
-*Foto: Rota 370*
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./onde-comer-urubici-rota-370.webp",
+  "imageAlt": "Salão temático do Rota 370, em Urubici",
+  "badgeIcon": "local",
+  "badgeText": "Hambúrguer & Parrilla",
+  "title": "Rota 370",
+  "button1Text": "",
+  "button1Url": "",
+  "button2Text": "📍 Ver no Guia de Restaurantes",
+  "button2Url": "/onde-comer-urubici#rota-370",
+  "tip": "Música ao vivo nos fins de semana — clima de bar de estrada, pós-trilha."
+}
+```
 
 O **Rota 370**, na SC-370, é hamburgueria e parrilla com música ao vivo nos fins de semana — clima mais despojado, de bar de estrada, pra quem chegou direto da trilha e só quer um hambúrguer artesanal e uma cerveja gelada sem formalidade nenhuma. O hambúrguer individual fica entre **R$ 50 e R$ 75** (valor de referência, confirme no cardápio).
 
 ## Pra um jantar mais elaborado: La Man Bistrô e Wine Bar
 
-A **La Man Bistrô e Wine Bar** (SC-110, km 363, anexa ao La Mansarda Hotel) é hoje a mais bem avaliada da cidade, com carta de vinhos de altitude e pratos autorais como truta na crosta e ceviche de truta. Funciona de terça a quinta das 18h às 22h30, e de sexta a domingo também no almoço. Os pratos individuais ficam entre **R$ 50 e R$ 100** (valor de referência, confirme ao reservar). É a escolha certa quando você quer um jantar de verdade, sem ser ocasião especial — mas também sem ser informal.
+A **La Man Bistrô e Wine Bar** (SC-110, km 363, anexa ao La Mansarda Hotel) é hoje a mais bem avaliada da cidade, com carta de vinhos de altitude e pratos autorais como truta na crosta e ceviche de truta. Funciona de terça a quinta das 18h às 22h30, e de sexta a domingo também no almoço. Os pratos individuais ficam entre **R$ 50 e R$ 100** (valor de referência, confirme ao reservar). É a escolha certa quando você quer um jantar de verdade, sem ser ocasião especial — mas também sem ser informal. Mais detalhes sobre o cardápio estão no [guia de onde comer em Urubici](/onde-comer-urubici).
 
 ## Pra uma noite de ocasião especial: Château du Valle
 
-![Mesa posta no Château du Valle, em Urubici](./onde-comer-urubici-chateau-du-valle.webp)
-*Foto: Château du Valle*
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./onde-comer-urubici-chateau-du-valle.webp",
+  "imageAlt": "Mesa posta no Château du Valle, em Urubici",
+  "badgeIcon": "coracao",
+  "badgeText": "Clima de Castelo",
+  "title": "Château du Valle",
+  "button1Text": "",
+  "button1Url": "",
+  "button2Text": "📍 Ver no Guia de Restaurantes",
+  "button2Url": "/onde-comer-urubici#château-du-valle",
+  "tip": "SC-110, km 385 (10 km do centro). Abre só à noite, a partir das 18h30."
+}
+```
 
 O **Château du Valle** (SC-110, km 385, a 10 km do centro) é construído em pedra no alto de uma colina, com vista das luzes da cidade sumindo na neblina — o tipo de lugar que combina mais com aniversário, pedido de casamento ou aquela data que você quer marcar do que com jantar corrido de terça-feira. Abre só à noite, a partir das 18h30. A sequência de fondue fica entre **R$ 130 e R$ 230 por pessoa**, dependendo da opção escolhida (valor de referência, confirme ao reservar).
 
