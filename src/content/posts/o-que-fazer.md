@@ -69,8 +69,8 @@ Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai que
 ```affiliate-card
 {
   "layout": "horizontal",
-  "image": "./urubici-neve-equipamento.jpg",
-  "imageAlt": "Vegetação coberta de neve e geada no Parque Nacional de São Joaquim, perto de Urubici",
+  "image": "./urubici-roupa-termica.jpg",
+  "imageAlt": "Suéter de lã dobrado, exemplo de roupa térmica pra frio da serra",
   "badgeIcon": "escudo",
   "badgeText": "Pra Trilhas Mais Longas",
   "title": "Equipamento de Trilha e Roupa Térmica",
@@ -104,8 +104,8 @@ Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocíni
 ```affiliate-card
 {
   "layout": "vertical",
-  "image": "./guia-pratico-capa.jpg",
-  "imageAlt": "Vista aérea do vale e dos campos na região de Urubici",
+  "image": "./onde-ficar-estalagem-corvo-branco.webp",
+  "imageAlt": "Interior aconchegante de chalé com vista pra serra, exemplo de hospedagem em Urubici",
   "badgeIcon": "cama",
   "badgeText": "Perto das Trilhas",
   "title": "Hospedagem em Urubici",

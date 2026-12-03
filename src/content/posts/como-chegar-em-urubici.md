@@ -119,8 +119,8 @@ Com a rota resolvida, o resto do planejamento — o que levar na mala, como paga
 ```affiliate-card
 {
   "layout": "vertical",
-  "image": "./guia-pratico-capa.jpg",
-  "imageAlt": "Vista aérea do vale e dos campos na região de Urubici",
+  "image": "./onde-ficar-urubici-park-hotel.webp",
+  "imageAlt": "Quarto aconchegante de hotel em Urubici, exemplo de hospedagem na cidade",
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Garanta sua Hospedagem em Urubici",

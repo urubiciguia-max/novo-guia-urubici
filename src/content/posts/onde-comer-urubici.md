@@ -271,8 +271,8 @@ Na alta temporada de inverno (junho a agosto) e em qualquer fim de semana, reser
 ```affiliate-card
 {
   "layout": "vertical",
-  "image": "./guia-pratico-capa.jpg",
-  "imageAlt": "Vista aérea do vale e dos campos na região de Urubici",
+  "image": "./onde-ficar-serra-bela.webp",
+  "imageAlt": "Fachada de pousada rústica com chaminé e jardim, exemplo de hospedagem em Urubici",
   "badgeIcon": "cama",
   "badgeText": "Perto dos Restaurantes",
   "title": "Hospedagem a Poucos Minutos da Mesa",
