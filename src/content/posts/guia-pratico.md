@@ -34,6 +34,7 @@ affiliates:
     provider: booking
 relatedSlugs:
   - o-que-fazer
+  - como-chegar-em-urubici
 legacySlug: guia-pratico
 ---
 
