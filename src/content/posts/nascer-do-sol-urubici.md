@@ -28,7 +28,7 @@ legacySlug: nascer-do-sol-urubici
 
 Confesso que nas minhas primeiras viagens a Urubici eu achava exagero essa história de acordar de madrugada para "pegar o nascer do sol" estando de férias. Eu ia para descansar, não para programar despertador. Mudei de ideia numa viagem de julho, quando um grupo de amigos me arrastou ainda escuro até o Morro da Igreja, com o termômetro do carro marcando -2°C. De lá para cá, virou ritual: não fecho mais uma ida à serra sem reservar pelo menos uma manhã só para isso.
 
-Se você está organizando a viagem e quer saber exatamente para [onde ir](https://guiadeurubici.com.br/o-que-fazer/), a que horas sair da pousada e o que realmente vale encarar o frio de madrugada, separei aqui os pontos que entregaram de verdade nas minhas últimas idas à serra — e os que eu só indicaria como segunda opção.
+Se você está organizando a viagem e quer saber exatamente para [onde ir](/o-que-fazer), a que horas sair da pousada e o que realmente vale encarar o frio de madrugada, separei aqui os pontos que entregaram de verdade nas minhas últimas idas à serra — e os que eu só indicaria como segunda opção.
 
 ## Por Que o Amanhecer em Urubici é Diferente
 
@@ -37,17 +37,17 @@ A explicação é basicamente física. Urubici está entre os municípios de mai
 ```affiliate-card
 {
   "layout": "horizontal",
-  "image": "./nascer-do-sol-urubici-img-mw5hiyzi-ocembw.jpg",
-  "imageAlt": "Alugue o seu SUV para desfrutar da sua viagem para Urubici",
+  "image": "./urubici-aluguel-carro.jpg",
+  "imageAlt": "Carro hatch popular, modelo comum de aluguel no Brasil",
   "badgeIcon": "carro",
-  "badgeText": "ALUGUEL RECOMENDADO",
-  "title": "Aluguel de SUV 4x4",
-  "button1Text": "Ver Preços",
-  "button1Url": "https://guiadeurubici.com.br/rentcars",
+  "badgeText": "Aluguel Recomendado",
+  "title": "Aluguel de Carro pra Madrugar na Serra",
+  "button1Text": "🚗 Ver Preços",
+  "button1Url": "https://www.rentcars.com",
   "button1Color": "green",
-  "button2Text": "Modelos",
-  "button2Url": "https://guiadeurubici.com.br/rentcars",
-  "tip": "Recomendo alugar um SUV direto no aeroporto de Floripa para subir a serra com estabilidade e conforto"
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Recomendo alugar o carro direto no aeroporto de Floripa — sair de madrugada pros mirantes é mais tranquilo com carro próprio, sem depender de ninguém."
 }
 ```
 
@@ -58,17 +58,17 @@ A explicação é basicamente física. Urubici está entre os municípios de mai
 ![Pedra Furada vista do Morro da Igreja, em Urubici](./nascer-do-sol-urubici-img-mw5jr3cz-dzi8yw.jpg)
 *Foto: Edi Galvani Uliano/Wikimedia Commons (CC BY-SA 4.0)*
 
-Se você só vai separar uma manhã da viagem para isso, vá para cá. É o ponto mais alto da região com estrutura de acesso, e é onde o mar de nuvens costuma se formar com mais frequência e mais "denso", principalmente em dias de céu limpo após uma noite fria. O detalhe que pouca gente avisa: o portão de acesso tem horário de abertura, e chegar "na hora do sol nascer" pode significar perder os primeiros minutos de luz se você não conferir o horário antes de sair. Deixei os detalhes de agendamento, preço e como chegar no [Guia do Morro da Igreja e Pedra Furad](https://guiadeurubici.com.br/morro-da-igreja-e-pedra-furada-em-urubici-como-agendar-e-dicas-de-quem-mora-aqui-guia/)[a](#) — vale ler antes de definir o horário de saída da pousada.
+Se você só vai separar uma manhã da viagem para isso, vá para cá. É o ponto mais alto da região com estrutura de acesso, e é onde o mar de nuvens costuma se formar com mais frequência e mais "denso", principalmente em dias de céu limpo após uma noite fria. O detalhe que pouca gente avisa: o portão de acesso tem horário de abertura, e chegar "na hora do sol nascer" pode significar perder os primeiros minutos de luz se você não conferir o horário antes de sair. Deixei os detalhes de agendamento e preço no [guia prático de Urubici](/guia-pratico#como-agendar-a-visita-ao-morro-da-igreja-e-à-pedra-furada) — vale ler antes de definir o horário de saída da pousada.
 
 ### Cânion do Espraiado — Para Fugir da Multidão
 
-Nos fins de semana de inverno, o Morro da Igreja enche. Se você prefere ter o amanhecer mais para você, o Cânion do Espraiado é a alternativa que recomendo com mais frequência para quem já conhece a serra. A trilha de acesso exige mais preparo físico que a do Morro da Igreja, mas a recompensa é não dividir o mirante com quarenta pessoas tentando tirar a mesma foto. Os detalhes de acesso e segurança da trilha estão no [Guia do Cânion do Espraiado](https://guiadeurubici.com.br/canion-do-espraiado-urubici/).
+Nos fins de semana de inverno, o Morro da Igreja enche. Se você prefere ter o amanhecer mais para você, o Cânion do Espraiado é a alternativa que recomendo com mais frequência para quem já conhece a serra. A trilha de acesso exige mais preparo físico que a do Morro da Igreja, mas a recompensa é não dividir o mirante com quarenta pessoas tentando tirar a mesma foto. Os detalhes de acesso da trilha estão no [guia do que fazer em Urubici](/o-que-fazer#cânion-do-espraiado).
 
 ### Serra do Corvo Branco — Quando Vale Estender o Roteiro
 
-Esse já fica um pouco mais longe do centro de Urubici, então só entra na lista se o seu roteiro já tiver um dia reservado para o Corvo Branco de qualquer forma. A estrada de acesso ao mirante dos cânions é de chão, e dirigir ainda de madrugada por ali exige atenção redobrada — não é o primeiro point que eu indicaria para quem está na primeira viagem à serra. Para quem já decidiu encarar, os detalhes de acesso estão no [Guia da Serra do Corvo Branco](https://guiadeurubici.com.br/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia/)[.](https://guiadeurubici.com.br/morro-do-campestre-urubici-por-do-sol/)
+Esse já fica um pouco mais longe do centro de Urubici, então só entra na lista se o seu roteiro já tiver um dia reservado para o Corvo Branco de qualquer forma. A estrada de acesso ao mirante dos cânions é de chão, e dirigir ainda de madrugada por ali exige atenção redobrada — não é o primeiro point que eu indicaria para quem está na primeira viagem à serra. Para quem já decidiu encarar, os detalhes de acesso estão no [guia do que fazer em Urubici](/o-que-fazer#serra-do-corvo-branco).
 
-Uma nota sobre o Morro do Campestre: na região ele é consagrado como o point do pôr do sol, com guia próprio só sobre isso — o [Guia do Pôr do Sol no Morro do Campestre](https://guiadeurubici.com.br/morro-do-campestre-urubici-por-do-sol/). Ele até funciona para o amanhecer, mas prefiro não forçar a barra aqui: se o seu objetivo é o pôr do sol, é para esse guia que você
+Vale lembrar também do Morro do Campestre, consagrado na região como o point do pôr do sol — funciona pro amanhecer também, mas é um programa separado, pensado mais pro fim de tarde do que pra madrugada.
 
 ## Como se Preparar para Pegar o Sol Nascendo na Serra
 
@@ -84,6 +84,7 @@ Carro: é indispensável. Nenhum desses pontos tem transporte público disponív
 
 **Previsão do tempo:** céu nublado ou chuva cancela o mar de nuvens. Vale conferir a previsão específica da região antes de decidir acordar cedo.
 
-Esse amanhecer costuma ser só um dos momentos do roteiro — para organizar o resto dos dias em Urubici, com trilhas, cachoeiras e os outros mirantes da região, vale conferir o [Guia Definitivo de O Que Fazer em Urubici](https://guiadeurubici.com.br/o-que-fazer/).
+Esse amanhecer costuma ser só um dos momentos do roteiro — para organizar o resto dos dias em Urubici, com trilhas, cachoeiras e os outros mirantes da região, vale conferir o [guia definitivo de o que fazer em Urubici](/o-que-fazer).
 
-> \[!DICA\] Aviso prático: no inverno, as estradas de acesso aos mirantes podem formar gelo em trechos sombreados nas primeiras horas da manhã. Dirija com farol baixo nos trechos de neblina e reduza a velocidade nas curvas cegas.
+> [!DICA]
+> No inverno, as estradas de acesso aos mirantes podem formar gelo em trechos sombreados nas primeiras horas da manhã. Dirija com farol baixo nos trechos de neblina e reduza a velocidade nas curvas cegas.
