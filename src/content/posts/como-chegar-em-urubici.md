@@ -75,8 +75,8 @@ Urubici sem carro é outra viagem — e não no bom sentido. As atrações ficam
 ```affiliate-card
 {
   "layout": "horizontal",
-  "image": "./como-chegar-em-urubici-br282-bom-retiro.jpg",
-  "imageAlt": "Carro subindo a BR-282 na Serra Catarinense, na altura de Bom Retiro",
+  "image": "./urubici-aluguel-carro.jpg",
+  "imageAlt": "Carro hatch popular, modelo comum de aluguel no Brasil",
   "badgeIcon": "carro",
   "badgeText": "Essencial pra Subir a Serra",
   "title": "Compare Preços de Aluguel de Carro",

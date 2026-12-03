@@ -293,8 +293,8 @@ Fora da alta temporada (fora de junho a agosto e fora de feriados prolongados), 
 ```affiliate-card
 {
   "layout": "horizontal",
-  "image": "./como-chegar-em-urubici-br282-bom-retiro.jpg",
-  "imageAlt": "Carro subindo a BR-282 na Serra Catarinense, na altura de Bom Retiro",
+  "image": "./urubici-aluguel-carro.jpg",
+  "imageAlt": "Carro hatch popular, modelo comum de aluguel no Brasil",
   "badgeIcon": "carro",
   "badgeText": "Pra Chegar nas Mais Afastadas",
   "title": "Compare Preços de Aluguel de Carro",
