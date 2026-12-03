@@ -117,5 +117,3 @@ Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocíni
   "tip": "Dormir perto dos passeios que você escolheu economiza até 1h de estrada por dia — e permite voltar antes da neblina fechar à noite."
 }
 ```
-
-> *🔎 Transparência: este artigo foi escrito por nós, que moramos e trabalhamos na região. Ele contém links de parceiros (afiliados) selecionados com cuidado. Ao reservar hospedagem ou comprar equipamento através deles, o Guia de Urubici recebe uma pequena comissão, sem que você pague nem um centavo a mais por isso. É assim que mantemos o conteúdo atualizado e gratuito.*
