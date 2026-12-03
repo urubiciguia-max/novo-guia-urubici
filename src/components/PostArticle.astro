@@ -61,6 +61,8 @@ const relatedPosts = (post.data.relatedSlugs ?? [])
     title: p.data.title,
     excerpt: p.data.description,
     tag: p.data.category,
+    image: p.data.cover,
+    imageAlt: p.data.coverAlt ?? '',
   }));
 
 const canonicalUrl = new URL(`/${post.slug}`, Astro.site).toString();
