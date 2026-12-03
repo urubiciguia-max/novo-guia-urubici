@@ -73,8 +73,8 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
 ```affiliate-card
 {
   "layout": "horizontal",
-  "image": "./chuva-urubici-jeep.webp",
-  "imageAlt": "SUV 4x4 pra rodar na serra em dia de chuva",
+  "image": "./urubici-aluguel-carro.jpg",
+  "imageAlt": "Carro hatch popular, modelo comum de aluguel no Brasil",
   "badgeIcon": "carro",
   "badgeText": "Recomendado pra Chuva",
   "title": "Aluguel de SUV ou 4×4",
