@@ -70,7 +70,7 @@ Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai que
 {
   "layout": "horizontal",
   "image": "./urubici-roupa-termica.jpg",
-  "imageAlt": "Suéter de lã dobrado, exemplo de roupa térmica pra frio da serra",
+  "imageAlt": "Blusa térmica de manga comprida tipo segunda pele, exemplo de roupa térmica pra frio da serra",
   "badgeIcon": "escudo",
   "badgeText": "Pra Trilhas Mais Longas",
   "title": "Equipamento de Trilha e Roupa Térmica",
@@ -104,8 +104,8 @@ Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocíni
 ```affiliate-card
 {
   "layout": "vertical",
-  "image": "./onde-ficar-estalagem-corvo-branco.webp",
-  "imageAlt": "Interior aconchegante de chalé com vista pra serra, exemplo de hospedagem em Urubici",
+  "image": "./urubici-hospedagem-generica.jpg",
+  "imageAlt": "Cabana estilo A-frame iluminada entre árvores, ilustrando o estilo de hospedagem rústica de serra",
   "badgeIcon": "cama",
   "badgeText": "Perto das Trilhas",
   "title": "Hospedagem em Urubici",

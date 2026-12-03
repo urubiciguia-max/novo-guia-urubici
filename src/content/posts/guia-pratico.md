@@ -63,7 +63,7 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
 {
   "layout": "horizontal",
   "image": "./urubici-roupa-termica.jpg",
-  "imageAlt": "Suéter de lã dobrado, exemplo de roupa térmica pra frio da serra",
+  "imageAlt": "Blusa térmica de manga comprida tipo segunda pele, exemplo de roupa térmica pra frio da serra",
   "badgeIcon": "estrela",
   "badgeText": "Pra Não Passar Frio",
   "title": "Roupa Térmica e Equipamento pra Serra",
@@ -102,8 +102,8 @@ Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual
 ```affiliate-card
 {
   "layout": "vertical",
-  "image": "./onde-ficar-pedra-preta.png",
-  "imageAlt": "Chalé de madeira entre araucárias, exemplo de hospedagem em Urubici",
+  "image": "./urubici-hospedagem-generica.jpg",
+  "imageAlt": "Cabana estilo A-frame iluminada entre árvores, ilustrando o estilo de hospedagem rústica de serra",
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Garanta sua Hospedagem em Urubici",
