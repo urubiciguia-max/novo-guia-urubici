@@ -23,10 +23,6 @@ faq:
     answer: 'Dá. O Império Café e Bistrô tem buffet por peso e opção de almoço livre, com preço abaixo da média dos restaurantes à la carte do centro — rende bem pra quem voltou de trilha com fome. A Churrascaria Tradição também trabalha com buffet por peso e rodízio. Pra um lanche rápido e barato, a Taipa Café resolve de manhã até o fim da tarde.'
   - question: Onde jantar em Urubici num clima mais romântico ou de comemoração?
     answer: 'A La Man Bistrô e Wine Bar, anexa ao La Mansarda Hotel, é hoje a mais bem avaliada da cidade e trabalha com carta de vinhos de altitude. O Château du Valle, numa construção de pedra a 10 km do centro, tem clima de castelo e abre só à noite. Pra quem não se importa em rodar mais um pouco, a Vinícola Thera, em Bom Retiro — cerca de 20 minutos de carro —, serve picnic ao pôr do sol de segunda a sexta, sempre com reserva antecipada.'
-affiliates:
-  - label: Hospedagem perto dos restaurantes e vinícolas de Urubici
-    url: 'https://www.booking.com/city/br/urubici.html'
-    provider: booking
 relatedSlugs:
   - o-que-fazer
   - guia-pratico
@@ -271,3 +267,20 @@ Pra romance ou comemoração, a ordem de preferência é La Man Bistrô, Châtea
 ## Dicas pra não errar na hora de escolher
 
 Na alta temporada de inverno (junho a agosto) e em qualquer fim de semana, reserve com antecedência — os restaurantes menores, como a Casa Negra e a La Fondue Müller, têm poucas mesas e enchem rápido. Preste atenção nos dias de fechamento: a La Fondue Müller não abre aos domingos, a Casa Negra fecha segunda e terça, e o Château du Valle só funciona à noite. Pix é aceito em praticamente todo lugar — os detalhes de pagamento e outras dúvidas práticas de quem está chegando em Urubici pela primeira vez estão no [guia prático da viagem](/guia-pratico).
+
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "",
+  "imageAlt": "",
+  "badgeIcon": "cama",
+  "badgeText": "Perto dos Restaurantes",
+  "title": "Hospedagem a Poucos Minutos da Mesa",
+  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Url": "https://www.booking.com/city/br/urubici.html",
+  "button1Color": "blue-dark",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Ficar perto do centro evita dirigir de volta tarde da noite depois de um jantar regado a vinho ou fondue."
+}
+```

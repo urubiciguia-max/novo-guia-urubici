@@ -28,13 +28,6 @@ ctaComentarios: |-
   Já fez esse trajeto?
 
   Conta aqui nos comentários qual rota você pegou, se enfrentou neblina ou achou algum atalho — todo relato ajuda quem vai encarar a serra pela primeira vez.
-affiliates:
-  - label: Compare preços de aluguel de carro pra subir a serra
-    url: 'https://www.rentcars.com'
-    provider: rentcars
-  - label: Hospedagem em Urubici com cancelamento flexível
-    url: 'https://www.booking.com/city/br/urubici.html'
-    provider: booking
 relatedSlugs:
   - guia-pratico
   - o-que-fazer
@@ -79,6 +72,23 @@ O aeroporto de Lages fica mais perto da serra em distância, mas tem bem menos v
 
 Urubici sem carro é outra viagem — e não no bom sentido. As atrações ficam espalhadas pela serra, não existe Uber ou aplicativo de transporte rodando por aqui, e várias das paradas (cachoeira, cânion, mirante) ficam a quilômetros de distância umas das outras, em estradas sem transporte público nenhum. Se o seu plano inclui qualquer coisa fora do centrinho da cidade, reserve o carro com antecedência — comparar preços antes de fechar evita ficar na mão numa época de alta procura.
 
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./como-chegar-em-urubici-br282-bom-retiro.jpg",
+  "imageAlt": "Carro subindo a BR-282 na Serra Catarinense, na altura de Bom Retiro",
+  "badgeIcon": "carro",
+  "badgeText": "Essencial pra Subir a Serra",
+  "title": "Compare Preços de Aluguel de Carro",
+  "button1Text": "🚗 Comparar Preços",
+  "button1Url": "https://www.rentcars.com",
+  "button1Color": "green",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Quem reserva com antecedência sobe a serra sem depender de vaga de última hora — e ainda consegue parar no Nono Banana sem pressa no caminho."
+}
+```
+
 ## Abastecimento e outros gastos da estrada
 
 Um detalhe que pega quem não conhece o trajeto: o combustível costuma ficar mais caro conforme você se aproxima de Urubici. Quem quer economizar de verdade enche o tanque ainda em Alfredo Wagner ou em algum posto antes da subida final — depois disso, o preço sobe e as opções de posto diminuem.
@@ -104,4 +114,21 @@ Se o seu dia de chegada já estiver com previsão de chuva ou neblina forte, nã
 
 ## Depois de chegar
 
-Com a rota resolvida, o resto do planejamento — o que levar na mala, como pagar as coisas, agendamento do Morro da Igreja — está no [guia prático completo](/guia-pratico). Pra fechar o roteiro, dá uma olhada em [onde se hospedar](/onde-ficar), [onde comer](/onde-comer-urubici) e no [guia definitivo do que fazer](/o-que-fazer) na região.
+Com a rota resolvida, o resto do planejamento — o que levar na mala, como pagar as coisas, agendamento do Morro da Igreja — está no [guia prático completo](/guia-pratico). Pra fechar o roteiro, dá uma olhada em [onde comer](/onde-comer-urubici) e no [guia definitivo do que fazer](/o-que-fazer) na região.
+
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "",
+  "imageAlt": "",
+  "badgeIcon": "cama",
+  "badgeText": "Cancelamento Flexível",
+  "title": "Garanta sua Hospedagem em Urubici",
+  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Url": "https://www.booking.com/city/br/urubici.html",
+  "button1Color": "blue-dark",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Pousada no centro lota rápido em fim de semana de inverno — reservar com cancelamento grátis garante o quarto sem travar o resto do roteiro."
+}
+```

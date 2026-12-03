@@ -21,13 +21,6 @@ faq:
     answer: 'Na maioria dos casos não — um carro de passeio comum resolve, mesmo em trecho de estrada de chão bem cuidado, desde que você vá com calma. A ressalva é dia de chuva forte: ali um carro mais alto ajuda bastante. Vale perguntar pra própria pousada antes de ir, porque algumas têm acesso mais íngreme que outras. Mais detalhes sobre como chegar e o que levar na mala estão no guia prático de Urubici.'
   - question: Tem pousada pet-friendly em Urubici?
     answer: 'Tem, mas é sempre bom confirmar direto com a pousada antes de reservar — a política varia por tamanho do pet, taxa adicional e quais áreas comuns aceitam animal. Chalés isolados costumam ser mais tranquilos pra viajar com pet do que pousadas com área comum compartilhada.'
-affiliates:
-  - label: Compare preços de hospedagem em Urubici
-    url: 'https://www.booking.com/city/br/urubici.html'
-    provider: booking
-  - label: Aluguel de carro pra chegar às pousadas mais afastadas
-    url: 'https://www.rentcars.com'
-    provider: rentcars
 relatedSlugs:
   - guia-pratico
   - o-que-fazer
@@ -296,3 +289,20 @@ Pra primeira viagem ou família com criança, o centro (Urubici Park Hotel, Flor
 ## Quando reservar
 
 Fora da alta temporada (fora de junho a agosto e fora de feriados prolongados), reservar com 2 a 3 semanas de antecedência costuma ser suficiente. Nos fins de semana de julho — auge do frio e da procura — as pousadas mais charmeiras do centro e da área rural lotam bem antes; se o seu roteiro já está fechado nessa época, não deixe pra última hora. Detalhes sobre como chegar, o que levar na mala e outras dúvidas práticas da viagem estão no [guia prático de Urubici](/guia-pratico).
+
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./como-chegar-em-urubici-br282-bom-retiro.jpg",
+  "imageAlt": "Carro subindo a BR-282 na Serra Catarinense, na altura de Bom Retiro",
+  "badgeIcon": "carro",
+  "badgeText": "Pra Chegar nas Mais Afastadas",
+  "title": "Compare Preços de Aluguel de Carro",
+  "button1Text": "🚗 Comparar Preços",
+  "button1Url": "https://www.rentcars.com",
+  "button1Color": "green",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Chalés e pousadas da área rural ficam de 15 a 30 minutos do centro, em trecho que às vezes inclui estrada de chão — carro próprio dá liberdade de horário que nenhum app de transporte oferece aqui."
+}
+```

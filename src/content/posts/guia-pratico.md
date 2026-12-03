@@ -25,13 +25,6 @@ faq:
     answer: 'A visita é gratuita, mas o agendamento é obrigatório e feito pelo site oficial do ICMBio (gov.br/icmbio, na página do Parque Nacional de São Joaquim). As vagas abrem com cerca de uma semana de antecedência e valem pra uma única data e turno — se você fizer um segundo agendamento, o sistema cancela os dois automaticamente. Depois de agendado, é preciso retirar o ingresso físico na sede do parque em Urubici antes de subir ao mirante; sem esse papel, não entra. Não é permitido levar animais de estimação nem usar drone lá em cima. Confirme o horário de funcionamento da sede e o link exato de agendamento no site do ICMBio no dia — o formulário muda de endereço conforme o dia da semana.'
   - question: Qual a melhor época do ano pra conhecer Urubici?
     answer: 'Depende do que você quer da viagem. Inverno (junho a agosto) é pra quem busca friozinho de verdade, geada de manhã e, em anos mais frios, chance pequena de neve. Primavera e início do verão costumam ter as cachoeiras mais cheias, por causa da chuva acumulada. Fora isso, qualquer mês serve — a diferença real está no que você vai vestir e no volume de água nas trilhas, não em "ter ou não ter o que fazer".'
-affiliates:
-  - label: Roupa térmica e equipamento pra frio da serra
-    url: 'https://www.amazon.com.br/s?k=roupa+t%C3%A9rmica'
-    provider: amazon
-  - label: Hospedagem em Urubici com cancelamento flexível
-    url: 'https://www.booking.com/city/br/urubici.html'
-    provider: booking
 relatedSlugs:
   - o-que-fazer
   - como-chegar-em-urubici
@@ -66,6 +59,23 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
 
 **Lista rápida pra não esquecer:** roupa em camadas (facilita ajustar ao longo do dia), tênis ou bota com sola de aderência pra trilha, capa de chuva, protetor solar, power bank (ponto de tomada é raro em trilha e mirante) e, se for ficar em pousada de fazenda, uma lanterna de cabeça ajuda em noite sem iluminação de rua.
 
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "",
+  "imageAlt": "",
+  "badgeIcon": "estrela",
+  "badgeText": "Pra Não Passar Frio",
+  "title": "Roupa Térmica e Equipamento pra Serra",
+  "button1Text": "🧥 Ver Opções na Amazon",
+  "button1Url": "https://www.amazon.com.br/s?k=roupa+t%C3%A9rmica",
+  "button1Color": "orange",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Segunda pele, luvas e bota impermeável fazem diferença real na geada da manhã — principalmente se o seu roteiro incluir o Morro da Igreja."
+}
+```
+
 ## Dinheiro, cartão e internet
 
 Pix é aceito na maioria dos lugares — pousada, restaurante, loja de artesanato no centro. Mesmo assim, vale guardar uma reserva em dinheiro (algo como R$ 100 a R$ 200): barraca de produtor rural, pedágio de acesso a algumas fazendas e pontos mais afastados do centro às vezes ainda só operam em espécie, e caixa eletrônico na área rural não existe.
@@ -88,3 +98,20 @@ O passo a passo real:
 Uma dica de quem já fez esse trajeto algumas vezes: o fluxo de carros no estacionamento do mirante é controlado pelo próprio parque, então em dia de alta demanda (feriado, fim de semana de inverno) o tempo de permanência lá em cima pode ficar mais curto do que você imagina. Não é regra fixa documentada — varia com o movimento do dia —, então pergunte ao funcionário do parque na entrada qual é a janela de tempo esperada naquele dia específico, e planeje o resto do roteiro em volta disso, não o contrário.
 
 Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual trilha, qual mirante — fica pro [guia do que fazer em Urubici](/o-que-fazer).
+
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "",
+  "imageAlt": "",
+  "badgeIcon": "cama",
+  "badgeText": "Cancelamento Flexível",
+  "title": "Garanta sua Hospedagem em Urubici",
+  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Url": "https://www.booking.com/city/br/urubici.html",
+  "button1Color": "blue-dark",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Com o planejamento resolvido, falta só o endereço: pousadas no centro e na área rural lotam rápido em fim de semana de inverno."
+}
+```

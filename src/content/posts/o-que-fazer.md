@@ -23,13 +23,6 @@ faq:
     answer: 'Dá, mas é um dia cheio. Os dois ficam em direções opostas a partir do centro de Urubici, e cada um já consome de 3 a 4 horas contando deslocamento, portão de acesso e tempo no mirante. Se o seu roteiro tiver mais de um dia disponível, divida os dois passeios — sobra tempo pra aproveitar cada mirante sem correria, em vez de encarar os dois só pra marcar presença.'
   - question: Vale a pena visitar as vinícolas de altitude em Urubici?
     answer: 'Vale, principalmente pra quem já vem de uma viagem puxada de trilha e cachoeira e quer um dia mais tranquilo. A Vinícola Serra do Sol, em Urubici, fica com parreiral a 1.250 metros de altitude e recebe visitantes com tour guiado e degustação — agendamento prévio é recomendado, porque a estrutura trabalha com grupos pequenos.'
-affiliates:
-  - label: Hospedagem em Urubici perto das trilhas e cachoeiras
-    url: 'https://www.booking.com/city/br/urubici.html'
-    provider: booking
-  - label: Equipamento de trilha e roupa térmica pra serra
-    url: 'https://www.amazon.com.br/s?k=equipamento+de+trilha'
-    provider: amazon
 relatedSlugs:
   - guia-pratico
   - nascer-do-sol-urubici
@@ -73,6 +66,23 @@ Pra quem quer uma cachoeira fora do roteiro mais batido, a Cachoeira do Rio dos 
 
 Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita.
 
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "",
+  "imageAlt": "",
+  "badgeIcon": "escudo",
+  "badgeText": "Pra Trilhas Mais Longas",
+  "title": "Equipamento de Trilha e Roupa Térmica",
+  "button1Text": "🥾 Ver Opções na Amazon",
+  "button1Url": "https://www.amazon.com.br/s?k=equipamento+de+trilha",
+  "button1Color": "orange",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Bota de sola firme e roupa em camadas fazem diferença real nos trechos sem passarela, como o Espraiado e o Rio dos Bugres."
+}
+```
+
 ## Vinícolas e a Rota do Vinho de Altitude
 
 Entre 900 e 1.400 metros de altitude, a Serra Catarinense virou rota de enoturismo nos últimos anos, com vinícolas entre Urubici, Bom Retiro e São Joaquim — produzindo tinto, branco, rosé e espumante de altitude. Em Urubici, quem representa a região no mapa do vinho é a Vinícola Serra do Sol, na SC-110, km 365, em Águas Brancas, com parreiral a 1.250 metros. A vinícola recebe visitantes com tour guiado pelo parreiral, degustação e, em datas específicas, piquenique entre as videiras — vale agendar com antecedência, porque os grupos são pequenos. É um passeio bom pra intercalar com os dias mais puxados de trilha e cachoeira, sem perder o fio da viagem.
@@ -89,6 +99,23 @@ Vale ainda lembrar que a Cascata do Avencal não é a única queda d'água da re
 
 ## Como organizar o seu roteiro
 
-Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocínio: durma perto dos passeios que mais te interessam pra não rodar a serra inteira todo dia, e separe pelo menos uma refeição campeira — é parte da experiência tanto quanto o mirante. Veja as opções de pousada no [guia de onde ficar em Urubici](/onde-ficar) e os restaurantes recomendados no [guia de onde comer em Urubici](/onde-comer-urubici).
+Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocínio: durma perto dos passeios que mais te interessam pra não rodar a serra inteira todo dia, e separe pelo menos uma refeição campeira — é parte da experiência tanto quanto o mirante. Veja os restaurantes recomendados no [guia de onde comer em Urubici](/onde-comer-urubici).
+
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "",
+  "imageAlt": "",
+  "badgeIcon": "cama",
+  "badgeText": "Perto das Trilhas",
+  "title": "Hospedagem em Urubici",
+  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Url": "https://www.booking.com/city/br/urubici.html",
+  "button1Color": "blue-dark",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Dormir perto dos passeios que você escolheu economiza até 1h de estrada por dia — e permite voltar antes da neblina fechar à noite."
+}
+```
 
 > *🔎 Transparência: este artigo foi escrito por nós, que moramos e trabalhamos na região. Ele contém links de parceiros (afiliados) selecionados com cuidado. Ao reservar hospedagem ou comprar equipamento através deles, o Guia de Urubici recebe uma pequena comissão, sem que você pague nem um centavo a mais por isso. É assim que mantemos o conteúdo atualizado e gratuito.*
