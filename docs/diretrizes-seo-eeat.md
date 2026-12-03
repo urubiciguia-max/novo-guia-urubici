@@ -18,12 +18,62 @@ Fonte: https://developers.google.com/search/docs/ranking/core-updates?hl=pt-br (
 
 **Como isso já orienta nosso trabalho:** reforça a prática que já seguimos nesta sessão (reescrever com fatos reais e específicos da serra, verificar antes de publicar, nunca inflar número/clickbait tipo "7 opções" quando só tem 4 de verdade) — mas ainda não temos a lista literal de perguntas de autoavaliação do Google. Isso vem do próximo documento (helpful content), que o Moises ainda vai mandar.
 
-## Pendente / próximos links a incorporar
-- Guia de "conteúdo útil, confiável e focado nas pessoas" (helpful content) — tem a lista de perguntas de autoavaliação que este documento referenciou e não detalhou.
-- Qualquer doc específico de E-E-A-T, "conteúdo gerado por IA", ou "spam" que o Moises for mandar.
+### 2. Creating Helpful, Reliable, People-First Content
+Fonte: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=pt-br (lido em 2026-12-03)
 
-## Checklist rápida pra aplicar em todo artigo novo (atualizar conforme os links forem chegando)
-- [ ] Conteúdo "people-first": resolve a dúvida real de quem pesquisa, não foi escrito só pra rankear.
-- [ ] Fatos específicos e verificáveis (endereço, preço, horário, distância) em vez de generalidade vaga.
-- [ ] Sem inflar números/listas pra parecer mais completo do que é.
+Este é o documento mais importante da série até agora — tem a lista literal de perguntas de autoavaliação que o doc de Core Updates só mencionava de longe.
+
+**Perguntas de autoavaliação (conteúdo e qualidade) — fazer antes de publicar:**
+- O artigo oferece informação original, análise ou profundidade, não só reescreve o que já existe por aí?
+- Descreve o tópico de forma substancial/completa, ou só arranha a superfície?
+- Se baseado em outras fontes, agrega valor em vez de só copiar/reescrever?
+- O título resume o conteúdo de forma útil, sem exagero/sensacionalismo?
+- É o tipo de conteúdo que alguém guardaria, compartilharia ou recomendaria?
+- Entregaria mais valor que as outras páginas que já aparecem pra essa busca?
+- Tem erro de ortografia, estilo, ou parece produzido às pressas?
+- Tem erro factual verificável?
+
+**Perguntas de autoavaliação (expertise/confiança):**
+- O conteúdo tem fonte clara e evidência de quem escreveu entende do assunto?
+- Foi escrito/revisado por alguém que demonstravelmente conhece o tópico (não só "parece" que conhece)?
+- Demonstra **expertise de primeira mão** — experiência real de usar o produto/serviço ou visitar o lugar — e não só teoria?
+
+**E-E-A-T — ponto que muda a prioridade:** dos 4 (Experience, Expertise, Authoritativeness, Trust), o Google diz explicitamente que **Trust (confiança) é o mais importante** — os outros três contribuem pra confiança, mas o conteúdo não precisa necessariamente demonstrar os 4 ao mesmo tempo. Pra tópicos "Your Money or Your Life" (saúde, dinheiro, segurança) o padrão de EEAT exigido é ainda mais alto — não é o caso central do nosso site de turismo, mas vale lembrar nos trechos que tocam segurança (dirigir na neblina, trilha isolada etc.).
+
+**Conteúdo gerado por IA/automação — regra direta:**
+- Usar automação/IA "principalmente pra manipular ranking" é **violação de política de spam**, não é uma zona cinzenta.
+- Se automação/IA for usada, o ideal é isso ficar **evidente ao visitante via divulgação** (o quê foi feito com automação e por quê foi útil usar).
+- Atribuir a fontes externas **não substitui esforço original**.
+- ⚠️ **Decisão em aberto pro Moises:** hoje nosso processo é Maria (agente de IA) escrever o rascunho e eu revisar/corrigir fato a fato antes de publicar — isso é diferente de "produção em massa sem atenção individual" (o Google trata isso como sinal NEGATIVO separado: "mass-produced by or outsourced to large number of creators, or spread across many sites, com pouca atenção por página"). Mas o Google pede que o uso de IA seja "auto-evidente" pro leitor. Hoje o site não tem nenhum aviso desse tipo. Vale decidir se adicionamos uma linha de transparência tipo "conteúdo revisado por humano com apoio de IA" em algum lugar (rodapé, página Sobre) — não decidi isso sozinho porque é uma escolha editorial/de marca, não técnica.
+
+**Sinais de conteúdo "people-first" (o que fazer):**
+- Existe público real que buscaria isso vindo direto ao site (não só via busca)?
+- Demonstra expertise e profundidade de primeira mão?
+- O site tem propósito/foco claro (não é "sobre tudo um pouco")?
+- O leitor sai com a sensação de "aprendi o suficiente", sem precisar buscar de novo em outro lugar?
+
+**Sinais de alerta "search-engine-first" (o que evitar — lista literal):**
+- Conteúdo feito principalmente pra atrair clique de busca, não pro leitor.
+- Produzir muito conteúdo em muitos tópicos na esperança de "algum pegar".
+- Automação extensiva sem curadoria/revisão de verdade.
+- Só resumir o que outros já disseram, sem valor adicional.
+- Escrever sobre assunto "em alta" sem ter público real pra isso.
+- Prometer resposta pra pergunta que não tem resposta definitiva.
+- Perseguir contagem de palavras específica "porque ouvi dizer que o Google prefere" (o doc É EXPLÍCITO: **"No, we don't"**).
+- Entrar num nicho sem expertise real, só atrás de tráfego de busca.
+- Mudar a data de publicação pra parecer "fresco" sem ter mudado o conteúdo de fato.
+- Adicionar/remover conteúdo só pra sinalizar "atualização" ao Google (o doc diz: **"No, it won't [help]"**).
+- **Fabricar perfil de autor** (foto gerada por IA, nome inventado, credencial falsa) — o doc chama isso diretamente de **"deception"**, e diz que qualquer forma de engano torna a página não-confiável. (Nosso "Equipe Guia de Urubici" é genérico/honesto, não finge ser uma pessoa específica com credencial falsa — está OK por este critério.)
+
+## Pendente / próximos links a incorporar
+- Qualquer doc específico de "spam policies", "conteúdo gerado por IA" (página dedicada, se existir), ou atualização futura que o Moises for mandar.
+
+## Checklist rápida pra aplicar em TODO artigo novo (já cobre os 2 docs lidos até agora)
+- [ ] Resolve a dúvida real de quem pesquisa — não foi escrito só pra rankear (teste: esse conteúdo existiria mesmo se o Google não existisse?).
+- [ ] Informação original/específica (endereço, preço, horário, distância real) — não é reescrita vazia de outra fonte.
+- [ ] Demonstra experiência de primeira mão (quem mora/trabalha na serra), não só teoria genérica.
+- [ ] Sem inflar número/lista pra parecer mais completo do que é de fato (ex: não forçar "7 opções" quando só existem 4-5 reais — já aplicamos isso no artigo "À Noite").
+- [ ] Sem erro de ortografia/gramática — revisão antes de publicar.
+- [ ] Sem mexer em data de publicação só pra parecer "fresco" sem mudança real de conteúdo.
+- [ ] Autor identificado de forma honesta (sem fingir ser pessoa específica com credencial falsa).
 - [ ] Revisão humana (minha) antes de publicar — nunca confiar cegamente no rascunho de um agente.
