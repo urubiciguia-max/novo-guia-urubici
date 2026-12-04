@@ -19,6 +19,10 @@ faq:
     answer: O mar de nuvens é mais frequente entre maio e setembro, nas madrugadas mais frias que seguem noites de céu limpo. Isso não significa que não aconteça em outras épocas, mas a frequência cai bastante fora desse período.
   - question: Dá para ver o nascer do sol sem precisar caminhar muito?
     answer: Dá sim. O Morro da Igreja tem acesso com piso preparado até os principais mirantes, sem exigir caminhada longa. Já o Cânion do Espraiado pede mais preparo físico — se esse não for o seu perfil, vale priorizar os pontos de acesso mais simples.
+relatedSlugs:
+  - o-que-fazer
+  - guia-pratico
+  - canion-do-espraiado-urubici
 ctaComentarios: |-
   Qual desses pontos está no seu roteiro?
 
@@ -62,7 +66,7 @@ Se você só vai separar uma manhã da viagem para isso, vá para cá. É o pont
 
 ### Cânion do Espraiado — Para Fugir da Multidão
 
-Nos fins de semana de inverno, o Morro da Igreja enche. Se você prefere ter o amanhecer mais para você, o Cânion do Espraiado é a alternativa que recomendo com mais frequência para quem já conhece a serra. A trilha de acesso exige mais preparo físico que a do Morro da Igreja, mas a recompensa é não dividir o mirante com quarenta pessoas tentando tirar a mesma foto. Os detalhes de acesso da trilha estão no [guia do que fazer em Urubici](/o-que-fazer#cânion-do-espraiado).
+Nos fins de semana de inverno, o Morro da Igreja enche. Se você prefere ter o amanhecer mais para você, o Cânion do Espraiado é a alternativa que recomendo com mais frequência para quem já conhece a serra. A trilha de acesso exige mais preparo físico que a do Morro da Igreja, mas a recompensa é não dividir o mirante com quarenta pessoas tentando tirar a mesma foto. Separei o acesso de carro 4x4, preço e trilha completos no [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).
 
 ### Serra do Corvo Branco — Quando Vale Estender o Roteiro
 

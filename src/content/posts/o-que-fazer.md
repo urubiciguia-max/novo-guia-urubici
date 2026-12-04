@@ -27,6 +27,7 @@ relatedSlugs:
   - guia-pratico
   - nascer-do-sol-urubici
   - cavalgada-em-urubici
+  - canion-do-espraiado-urubici
 legacySlug: o-que-fazer
 ---
 
@@ -64,7 +65,7 @@ Pra quem quer uma cachoeira fora do roteiro mais batido, a Cachoeira do Rio dos 
 ![Vista aérea do Cânion do Espraiado, em Urubici](./o-que-fazer-canion-espraiado.jpg)
 *Foto: Sergio Alberto Alves/Wikimedia Commons (CC BY-SA 4.0)*
 
-Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita.
+Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita. Separamos o acesso de carro 4x4, preço e dicas de segurança completas no [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).
 
 ```affiliate-card
 {
