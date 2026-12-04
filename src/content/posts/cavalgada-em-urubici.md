@@ -1,11 +1,12 @@
 ---
 title: 'Cavalgada em Urubici: Passeios pelos Cânions e Vales (Guia 2027)'
+seoTitle: 'Cavalgada em Urubici: Preços e Fazendas 2027'
 description: Quer viver uma experiência autêntica? Conheça os passeios de cavalo em Urubici. Roteiros em fazendas, cânions e dicas de segurança para iniciantes.
 pubDate: '2027-01-01'
 tags: []
 cover: ./cavalgada-em-urubici-capa.jpg
 coverAlt: Cavaleiro guiando cavalo por trilha de campo com araucárias na paisagem de Urubici na Serra Catarinense
-draft: true
+draft: false
 author: Equipe Guia de Urubici
 category: Geral
 faq:
@@ -19,6 +20,15 @@ faq:
     answer: Garoinas leves e neblina comum de altitude não cancelam os passeios — até porque isso faz parte da rotina da serra. No entanto, em caso de temporais fortes ou raios, as operadoras cancelam ou reagendam a atividade por motivos de segurança.
   - question: É necessário reservar o passeio com antecedência?
     answer: Sim, especialmente em períodos de alta temporada, fins de semana e feriados prolongados. As fazendas costumam trabalhar com um número limitado de animais por dia para preservar o bem-estar deles e garantir grupos pequenos.
+relatedSlugs:
+  - guia-pratico
+  - o-que-fazer
+  - onde-ficar
+  - onde-comer-urubici
+ctaComentarios: |-
+  Já fez alguma cavalgada em Urubici ou está decidindo se encaixa esse passeio no roteiro?
+
+  Conta aqui nos comentários qual fazenda você visitou, ou qual rota pretende fazer na próxima viagem pela serra.
 legacySlug: cavalgada-em-urubici
 ---
 
@@ -30,19 +40,19 @@ Sentir o baque cadenciado do casco na terra úmida, o vento gelado de altitude c
 
 Sim, os passeios a cavalo são excelentes para quem busca imersão na natureza, acesso a áreas privadas de cânions e vales intocados, e uma experiência autêntica de turismo rural, independentemente de você ter experiência prévia com montaria ou não.
 
-Antes de subir a serra e escolher a sua fazenda ou agência de passeios, vale a pena conferir o nosso guia prático para entender as particularidades climáticas e logísticas da região.
+Antes de subir a serra e escolher a sua fazenda ou agência de passeios, vale a pena conferir o nosso [guia prático](/guia-pratico) para entender as particularidades climáticas e logísticas da região.
 
 ## Como funcionam os passeios de cavalo em Urubici?
 
 Diferente de praias turísticas onde os cavalos ficam amarrados em longas filas esperando turistas em ritmo monótono, em Urubici o turismo equestre está enraizado na cultura serrana. Os passeios geralmente acontecem dentro de grandes fazendas particulares, RPPNs (Reservas Particulares do Patrimônio Natural) ou vales de acesso restrito.
 
-O formato mais comum envolve a recepção em uma sede campeira, onde os condutores locais — geralmente peões ou guias que conhecem cada palmo daquelas taipas de pedra — ajustam os equipamentos e selecionam os animais de acordo com o seu perfil. As rotas costumam cruzar riachos de água cristalina, subir morros com vistas panorâmicas e margear paredões de rocha basáltica
+O formato mais comum envolve a recepção em uma sede campeira, onde os condutores locais — geralmente peões ou guias que conhecem cada palmo daquelas taipas de pedra — ajustam os equipamentos e selecionam os animais de acordo com o seu perfil. As rotas costumam cruzar riachos de água cristalina, subir morros com vistas panorâmicas e margear paredões de rocha basáltica.
 
 ### Precisa ter experiência anterior para andar a cavalo?
 
 Não, não é preciso ter experiência. A grande maioria das fazendas e operadoras de turismo em Urubici trabalha com animais mansos, acostumados com o terreno irregular da serra e habituados a caminhar em fila indiana.
 
-Antes de sair da cocheira, os [guias](https://guiadeurubici.com.br/guia-pratico/) dão uma breve instrução (o famoso *briefing*) de como segurar as rédeas, parar e virar o animal. Se você nunca montou, avise o guia para que ele selecione um cavalo mais tranquilo e experiente para você. A segurança vem sempre em primeiro lugar, por isso, verifique sempre se a operadora segue as normas básicas de condução e utiliza equipamentos de qualidade.
+Antes de sair da cocheira, os [guias](/guia-pratico) dão uma breve instrução (o famoso *briefing*) de como segurar as rédeas, parar e virar o animal. Se você nunca montou, avise o guia para que ele selecione um cavalo mais tranquilo e experiente para você. A segurança vem sempre em primeiro lugar, por isso, verifique sempre se a operadora segue as normas básicas de condução e utiliza equipamentos de qualidade.
 
 ### Qual é a ideal vestimenta para a cavalgada na serra?
 
@@ -56,33 +66,16 @@ O maior erro do iniciante é ir de bermuda ou calça jeans muito grossa. O atrit
 {
   "layout": "horizontal",
   "image": "./cavalgada-em-urubici-img-mw6k0n8r-xsc4xk.jpg",
-  "imageAlt": "Kit Segunda Pele Térmica",
-  "badgeIcon": "estrela",
-  "badgeText": "Essencial para a Neve",
-  "title": "Kit Segunda Pele Térmica",
-  "button1Text": "Ver Preços",
-  "button1Url": "https://guiadeurubici.com.br/roupas termicas",
-  "button1Color": "red",
-  "button2Text": "",
-  "button2Url": "",
-  "tip": "Sem uma segunda pele, o vento de 1.822m do Morro da Igreja atravessa qualquer casaco. É a camada 1 indispensável para não passar sufoco na neve."
-}
-```
-
-```affiliate-card
-{
-  "layout": "horizontal",
-  "image": "./cavalgada-em-urubici-img-mw6k7h3h-s3pa1x.jpg",
-  "imageAlt": "Bota de Trilha Impermeável",
-  "badgeIcon": "estrela",
-  "badgeText": "tem de Sobrevivência",
-  "title": "Bota de Trilha Impermeável",
-  "button1Text": "Ver Preços",
-  "button1Url": "https://guiadeurubici.com.br/botas de trilha",
-  "button1Color": "red",
-  "button2Text": "",
-  "button2Url": "",
-  "tip": "No Cânion do Espraiado, o terreno é bruto. Uma bota impermeável com solado tratorado é a diferença entre curtir o balanço infinito ou voltar com o pé encharcado e gelado."
+  "imageAlt": "Kit de roupa térmica e bota de trilha para cavalgada no frio da serra",
+  "badgeIcon": "escudo",
+  "badgeText": "Essencial para o Frio",
+  "title": "Roupa Térmica e Bota de Trilha",
+  "button1Text": "🥾 Ver Roupa Térmica",
+  "button1Url": "https://www.amazon.com.br/s?k=segunda+pele+termica",
+  "button1Color": "orange",
+  "button2Text": "Ver Botas",
+  "button2Url": "https://www.amazon.com.br/s?k=bota+de+trilha+impermeavel",
+  "tip": "Sem uma segunda pele, o vento de altitude atravessa qualquer casaco na subida a cavalo. E uma bota de sola firme evita escorregão na hora de montar e descer — tênis de corrida não ajuda em nenhum dos dois casos."
 }
 ```
 
@@ -94,7 +87,7 @@ As opções de trajeto variam conforme a operadora escolhida e o tempo que você
 
 Ideal para quem quer um passeio mais contemplativo, com duração média de 2 a 3 horas. Essas rotas costumam contornar rios de águas transparentes, atravessar campos de araucárias centenárias e passar por antigas cercas de pedra construídas pelos tropeiros. É uma excelente escolha para o primeiro dia de viagem, servindo como um “aquecimento” enquanto você se acostuma com o ritmo da montaria e com a altitude.
 
-Como as estradas de acesso a essas fazendas rurais podem ter trechos de terra batida e cascalho solto, [um bom planejamento de transporte](https://guiadeurubici.com.br/guia-pratico/) faz toda a diferença para não judiar do carro.
+Como as estradas de acesso a essas fazendas rurais podem ter trechos de terra batida e cascalho solto, [um bom planejamento de transporte](/guia-pratico) faz toda a diferença para não judiar do carro.
 
 ```affiliate-card
 {
@@ -115,7 +108,7 @@ Como as estradas de acesso a essas fazendas rurais podem ter trechos de terra ba
 
 ### Passeios com vista para os cânions de altitude
 
-Para quem busca uma imersão mais dramática, existem rotas que se aproximam das bordas dos grandes cânions da região (como áreas próximas ao [Cânion do Espraiado](https://guiadeurubici.com.br/canion-do-espraiado-urubici/) ou bordas de vales profundos).
+Para quem busca uma imersão mais dramática, existem rotas que se aproximam das bordas dos grandes cânions da região (como áreas próximas ao [Cânion do Espraiado](/canion-do-espraiado-urubici) ou bordas de vales profundos).
 
 Nessas cavalgadas, que costumam durar meio período ou o dia todo, o cenário muda drasticamente: você cavalga por campos de altitude aberta, onde o horizonte é dominado por paredões de rocha e o vento sopra forte. É o tipo de passeio que exige um pouco mais de resistência física devido ao tempo na sela, mas que recompensa com vistas que nenhum carro consegue alcançar.
 
@@ -123,11 +116,11 @@ Nessas cavalgadas, que costumam durar meio período ou o dia todo, o cenário mu
 
 Os valores e a duração das cavalgadas em Urubici variam conforme a complexidade da rota e a exclusividade da fazenda. Em média, os preços praticados seguem estas faixas em 2027:
 
-- **Passeios curtos (1h a 1h30):** Ideais para famílias com crianças ou para quem tem pouco tempo. Custam entre ***R$100 a R$1***80 por pessoa.
+- **Passeios curtos (1h a 1h30):** Ideais para famílias com crianças ou para quem tem pouco tempo. Custam entre ***R$100 a R$180*** por pessoa.
 - **Passeios de meio período (2h a 4h):** Os mais populares. Incluem travessia de riachos e mirantes naturais. Os valores giram em torno de ***R$200 a R$350*** por pessoa.
 - **Cavalgadas de dia inteiro (com piquenique ou almoço campeiro):** Experiências imersivas que incluem paradas estratégicas para refeições típicas. Podem custar de ***R$450 a R$700*** por pessoa.
 
-Geralmente, grupos menores têm atendimento mais personalizado. Se você estiver viajando em alta temporada (inverno ou feriados prolongados), agendar com antecedência é obrigatório para não ficar sem vaga nas principais fazendas de turismo rural. Para evitar perrengues com horários e agendamentos, consulte nosso [guia de agências de passeios em Urubici](https://guiadeurubici.com.br/o-que-fazer/).
+Geralmente, grupos menores têm atendimento mais personalizado. Se você estiver viajando em alta temporada (inverno ou feriados prolongados), agendar com antecedência é obrigatório para não ficar sem vaga nas principais fazendas de turismo rural. Para evitar perrengues com horários e agendamentos, consulte nosso [guia de agências de passeios em Urubici](/o-que-fazer).
 
 ## Dicas de segurança e bem-estar animal em Urubici
 
@@ -145,18 +138,14 @@ Uma cavalgada exige tempo e disposição, por isso o ideal é não sobrecarregar
 
 ### No planejamento do seu tempo
 
-Reserve uma manhã ou uma tarde dedicada exclusivamente a essa experiência. Para estruturar seus dias com calma, vale a pena conferir o nosso [guia definitivo](https://guiadeurubici.com.br/o-que-fazer/), onde mostramos como intercalar o turismo rural com as cachoeiras e os cânions mais tradicionais da serra.
+Reserve uma manhã ou uma tarde dedicada exclusivamente a essa experiência. Para estruturar seus dias com calma, vale a pena conferir o nosso [guia definitivo](/o-que-fazer), onde mostramos como intercalar o turismo rural com as cachoeiras e os cânions mais tradicionais da serra.
 
 ### Onde se hospedar estrategicamente
 
-Para acordar perto das fazendas de turismo rural e evitar longas estradas de terra logo cedo, escolha acomodações com localização estratégica. Veja as nossas recomendações e escolha entre as opções mais rústicas ou as de luxo em nosso [guia de pousadas](https://guiadeurubici.com.br/onde-ficar/).
+Para acordar perto das fazendas de turismo rural e evitar longas estradas de terra logo cedo, escolha acomodações com localização estratégica. Veja as nossas recomendações e escolha entre as opções mais rústicas ou as de luxo em nosso [guia de pousadas](/onde-ficar).
 
 ## Conclusão: Uma experiência autêntica na Serra Catarinense
 
 Explorar a cavalo os vales e horizontes de Urubici é resgatar uma forma mais genuína de viajar. Longe do barulho dos motores e do ritmo acelerado das grandes cidades, a sela se torna um convite para observar os detalhes que passam despercebidos — desde o orvalho nas araucárias até o comportamento dos animais no pasto.
 
-Depois de horas ao ar livre sentindo o ar puro da montanha, nada melhor do que repor as energias com a farta gastronomia campeira da região. Para fechar o dia com chave de ouro, descubra [onde comer bem conferindo a nossa curadoria completa de restaurantes](https://guiadeurubici.com.br/onde-comer-urubici/).
-
-Você já teve a oportunidade de andar a cavalo em alguma cidade de serra ou tem alguma dúvida sobre os passeios em Urubici? Deixe seu comentário abaixo! Vamos adorar conversar com você e ajudar a montar o roteiro ideal para sua viagem.
-
-> *🔎 Transparência: Este artigo foi escrito por nós, apaixonados por Urubici. Ele contém links de parceiros (afiliados) selecionados com cuidado. Ao reservar hospedagem, alugar carro ou comprar produtos através deles, o Guia de Urubici recebe uma pequena comissão, sem que você pague nem um centavo a mais por isso. É assim que mantemos nossas dicas atualizadas e gratuitas. Obrigado pelo apoio!*
+Depois de horas ao ar livre sentindo o ar puro da montanha, nada melhor do que repor as energias com a farta gastronomia campeira da região. Para fechar o dia com chave de ouro, descubra [onde comer bem conferindo a nossa curadoria completa de restaurantes](/onde-comer-urubici).
