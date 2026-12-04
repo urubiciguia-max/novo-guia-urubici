@@ -79,6 +79,19 @@ const resolvedOgImage = new URL(ogImage ?? '/og-default.jpg', Astro.site).toStri
          BreadcrumbList etc via slot "schema". -->
     <Organization />
     <slot name="schema" />
+
+    <!-- Stay22 LinkSwap: converte links de Booking/Agoda/Expedia/etc em afiliado -->
+    <script is:inline>
+      (function (s, t, a, y, twenty, two) {
+        s.Stay22 = s.Stay22 || {};
+        s.Stay22.params = { lmaID: '6ae8ce7afe703984f28841ca' };
+        twenty = t.createElement(a);
+        two = t.getElementsByTagName(a)[0];
+        twenty.async = 1;
+        twenty.src = y;
+        two.parentNode.insertBefore(twenty, two);
+      })(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
+    </script>
   </head>
   <body>
     <a href="#conteudo-principal" class="skip-link">Pular para o conteudo</a>
