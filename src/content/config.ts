@@ -60,7 +60,7 @@ const posts = defineCollection({
           z.object({
             label: z.string(),
             url: z.string().url(),
-            provider: z.enum(['amazon', 'booking', 'rentcars', 'mercadolivre', 'outro']),
+            provider: z.enum(['amazon', 'booking', 'rentcars', 'mercadolivre', 'outro', 'kayak']),
           })
         )
         .optional(),

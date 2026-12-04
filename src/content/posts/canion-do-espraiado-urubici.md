@@ -62,7 +62,7 @@ Para quem gosta de caminhada, existe a opção de trekking desde pontos mais pr�
   "badgeText": "Só com Tração 4x4",
   "title": "Aluguel de SUV ou 4×4",
   "button1Text": "🚗 Ver Opções",
-  "button1Url": "https://www.rentcars.com",
+  "button1Url": "https://www.kayak.com.br/carros",
   "button1Color": "green",
   "button2Text": "",
   "button2Url": "",

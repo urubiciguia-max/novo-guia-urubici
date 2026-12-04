@@ -21,7 +21,7 @@
 export const CATEGORIES = ['Geral', 'Guia Prático', 'O Que Fazer', 'Onde Comer'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
-export const AFFILIATE_PROVIDERS = ['amazon', 'booking', 'rentcars', 'mercadolivre', 'outro'] as const;
+export const AFFILIATE_PROVIDERS = ['amazon', 'booking', 'rentcars', 'mercadolivre', 'outro', 'kayak'] as const;
 export type AffiliateProvider = (typeof AFFILIATE_PROVIDERS)[number];
 
 export interface FaqItem {

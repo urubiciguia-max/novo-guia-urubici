@@ -11,7 +11,7 @@ import AffiliateButton from './AffiliateButton.astro';
  * (`affiliates[].provider`) — mantenha os dois em sincronia se um provider
  * novo entrar.
  */
-type Provider = 'amazon' | 'booking' | 'rentcars' | 'mercadolivre' | 'outro';
+type Provider = 'amazon' | 'booking' | 'rentcars' | 'mercadolivre' | 'outro' | 'kayak';
 
 interface Props {
   label: string;
@@ -25,6 +25,7 @@ const PROVIDER_META: Record<Provider, { icon: string; name: string; variant: 'am
   amazon: { icon: '📦', name: 'Amazon', variant: 'amazon' },
   booking: { icon: '🏨', name: 'Booking.com', variant: 'booking' },
   rentcars: { icon: '🚗', name: 'Rentcars', variant: 'green' },
+  kayak: { icon: '🚗', name: 'KAYAK', variant: 'green' },
   mercadolivre: { icon: '🛍️', name: 'Mercado Livre', variant: 'ml' },
   outro: { icon: '🔗', name: 'Parceiro', variant: 'charcoal' },
 };
