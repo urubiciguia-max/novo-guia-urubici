@@ -28,6 +28,7 @@ relatedSlugs:
   - nascer-do-sol-urubici
   - cavalgada-em-urubici
   - canion-do-espraiado-urubici
+  - vinicolas-altitude-urubici-sao-joaquim
 legacySlug: o-que-fazer
 ---
 
@@ -86,7 +87,7 @@ Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai que
 
 ## Vinícolas e a Rota do Vinho de Altitude
 
-Entre 900 e 1.400 metros de altitude, a Serra Catarinense virou rota de enoturismo nos últimos anos, com vinícolas entre Urubici, Bom Retiro e São Joaquim — produzindo tinto, branco, rosé e espumante de altitude. Em Urubici, quem representa a região no mapa do vinho é a Vinícola Serra do Sol, na SC-110, km 365, em Águas Brancas, com parreiral a 1.250 metros. A vinícola recebe visitantes com tour guiado pelo parreiral, degustação e, em datas específicas, piquenique entre as videiras — vale agendar com antecedência, porque os grupos são pequenos. É um passeio bom pra intercalar com os dias mais puxados de trilha e cachoeira, sem perder o fio da viagem.
+Entre 900 e 1.400 metros de altitude, a Serra Catarinense virou rota de enoturismo nos últimos anos, com vinícolas entre Urubici, Bom Retiro e São Joaquim — produzindo tinto, branco, rosé e espumante de altitude. Em Urubici, quem representa a região no mapa do vinho é a Vinícola Serra do Sol, na SC-110, km 365, em Águas Brancas, com parreiral a 1.250 metros. A vinícola recebe visitantes com tour guiado pelo parreiral, degustação e, em datas específicas, piquenique entre as videiras — vale agendar com antecedência, porque os grupos são pequenos. É um passeio bom pra intercalar com os dias mais puxados de trilha e cachoeira, sem perder o fio da viagem. Separamos endereço, preço e horário de todas as vinícolas da região — incluindo as de São Joaquim — no [guia completo de vinícolas de altitude](/vinicolas-altitude-urubici-sao-joaquim).
 
 ## Cavalgada pelos vales e cânions
 
