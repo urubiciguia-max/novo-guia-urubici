@@ -105,10 +105,10 @@ Como as estradas de acesso a essas fazendas rurais podem ter trechos de terra ba
   "badgeText": "Segurança Máxima",
   "title": "Aluguel de SUV ou 4×4",
   "button1Text": "Ver Preços",
-  "button1Url": "https://guiadeurubici.com.br/rentcars",
+  "button1Url": "https://www.kayak.com.br/carros",
   "button1Color": "red",
   "button2Text": "Modelos",
-  "button2Url": "https://guiadeurubici.com.br/rentcars",
+  "button2Url": "https://www.kayak.com.br/carros",
   "tip": "Recomendo alugar um SUV direto no Aeroporto de Floripa para subir a serra com estabilidade e conforto."
 }
 ```
