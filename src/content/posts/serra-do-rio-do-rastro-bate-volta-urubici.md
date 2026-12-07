@@ -5,7 +5,7 @@ description: 'Vale a pena sair de Urubici pra ver a Serra do Rio do Rastro num b
 cover: ./serra-do-rio-do-rastro-bate-volta-urubici-capa.jpg
 coverAlt: Vista aérea das curvas da estrada da Serra do Rio do Rastro, com paredão rochoso em primeiro plano, na Serra Catarinense
 coverCredit: 'Foto: Zelobio/Wikimedia Commons (CC BY-SA 4.0)'
-pubDate: '2027-01-01'
+pubDate: '2027-01-03'
 tags:
   - serra-do-rio-do-rastro
   - bate-volta
