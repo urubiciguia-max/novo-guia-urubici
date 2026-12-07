@@ -10,6 +10,9 @@ import StayCard from '../components/StayCard.astro';
 import AffiliateButton from '../components/AffiliateButton.astro';
 import Newsletter from '../components/Newsletter.astro';
 import Footer from '../components/Footer.astro';
+import imgFlorDeTuna from '../content/posts/onde-ficar-flor-de-tuna.png';
+import imgFogoEterno from '../content/posts/onde-ficar-fogo-eterno.webp';
+import imgZionBubble from '../content/posts/onde-ficar-zion-bubble.webp';
 
 /**
  * Dados reais via Content Collection (mesmo padrao de o-que-fazer.astro e
@@ -47,27 +50,43 @@ const highlights = [
   },
 ];
 
+/**
+ * Dados reais, extraidos do artigo completo `onde-ficar-urubici.md` (mesmas
+ * 3 fotos de capa usadas la). Preco e SEMPRE faixa com ressalva ("A partir
+ * de R$ X/noite*") e nunca numero seco -- hospedagem muda de preco com
+ * frequencia (estacao, antecedencia), nota de rodape da secao avisa isso
+ * (ver `.stays-price-note` abaixo). `bookingUrl` e o link real do
+ * Booking.com de cada pousada -- o script Stay22 LinkSwap no <head>
+ * (Layout.astro) converte automaticamente pra afiliado, sem precisar de
+ * parametro manual.
+ */
 const stays = [
   {
     type: 'Pousada',
-    name: 'Pousada Vista da Serra',
-    description: 'Quartos com vista pra montanha, café da manhã colonial e lareira na área comum.',
-    priceFrom: 'R$ 320/noite',
-    bookingUrl: 'https://booking.com',
+    name: 'Pousada Flor de Tuna',
+    description: 'Charme no centro de Urubici, a 1,3 km da área movimentada, numa rua tranquila.',
+    priceFrom: 'A partir de R$ 370/noite*',
+    bookingUrl: 'https://www.booking.com/hotel/br/hospedagem-flor-de-tuna.html',
+    image: imgFlorDeTuna,
+    imageAlt: 'Fachada da Pousada Flor de Tuna, em Urubici',
   },
   {
-    type: 'Chalé',
-    name: 'Chalés do Vale Encantado',
-    description: 'Chalés independentes com hidromassagem e lareira a lenha, a 10 min do centro.',
-    priceFrom: 'R$ 480/noite',
-    bookingUrl: 'https://booking.com',
+    type: 'Pousada de Altitude',
+    name: 'Fogo Eterno — Pousada de Altitude',
+    description: 'Clima romântico na SC-110, a 11,3 km do centro — altitude e lareira pra casal.',
+    priceFrom: 'A partir de R$ 450/noite*',
+    bookingUrl: 'https://www.booking.com/hotel/br/fazenda-fogo-eterno.html',
+    image: imgFogoEterno,
+    imageAlt: 'Quarto romântico da Pousada Fogo Eterno, em Urubici',
   },
   {
-    type: 'Hotel Fazenda',
-    name: 'Hotel Fazenda Serra Alta',
-    description: 'Pensão completa, trilhas próprias e cavalgada incluída na diária.',
-    priceFrom: 'R$ 650/noite',
-    bookingUrl: 'https://booking.com',
+    type: 'Glamping',
+    name: 'Zion Bubble Glamping',
+    description: 'Domo transparente com vista pro céu estrelado — experiência bem diferente de pousada tradicional.',
+    priceFrom: 'A partir de R$ 1.400/noite*',
+    bookingUrl: 'https://www.booking.com/hotel/br/zion-bubble-glamping.html',
+    image: imgZionBubble,
+    imageAlt: 'Domo transparente do Zion Bubble Glamping, em Urubici',
   },
 ];
 
@@ -116,7 +135,7 @@ const stays = [
 
           <div class="posts-grid-footer">
             <!-- Estatico por enquanto: pagina sem paginacao real ainda (SSG, sem JS de fetch). -->
-            <a href="/guia-pratico" class="btn btn--outline-green">Carregar mais dicas</a>
+            <a href="/artigos" class="btn btn--outline-green">Ver todos os artigos</a>
           </div>
         </div>
       </section>
@@ -162,9 +181,13 @@ const stays = [
               description={stay.description}
               priceFrom={stay.priceFrom}
               bookingUrl={stay.bookingUrl}
+              image={stay.image}
+              imageAlt={stay.imageAlt}
             />
           ))}
         </div>
+
+        <p class="stays-price-note">*Valores de referência, podem mudar — confirme antes de reservar.</p>
 
         <div class="car-banner">
           <div class="car-banner-text">
@@ -235,7 +258,13 @@ const stays = [
     display: grid;
     gap: 20px;
     grid-template-columns: 1fr;
-    margin-bottom: 32px;
+    margin-bottom: 12px;
+  }
+
+  .stays-price-note {
+    font-size: 0.8rem;
+    color: var(--body-text);
+    margin: 0 0 32px;
   }
 
   .car-banner {
