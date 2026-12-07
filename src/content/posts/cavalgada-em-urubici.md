@@ -23,7 +23,7 @@ faq:
 relatedSlugs:
   - guia-pratico
   - o-que-fazer
-  - onde-ficar
+  - onde-ficar-urubici
   - onde-comer-urubici
 ctaComentarios: |-
   Já fez alguma cavalgada em Urubici ou está decidindo se encaixa esse passeio no roteiro?
