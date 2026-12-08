@@ -92,7 +92,7 @@ O clima no alto da serra muda rápido, mesmo em dia de sol em Urubici. Antes de 
   "badgeText": "Vento Forte no Mirante",
   "title": "Corta-Vento e Roupa Térmica",
   "button1Text": "🧥 Ver Opções na Amazon",
-  "button1Url": "https://www.amazon.com.br/s?k=jaqueta+corta-vento",
+  "button1Url": "https://www.amazon.com.br/s?k=jaqueta+corta-vento&tag=guiadeurubici-20",
   "button1Color": "orange",
   "button2Text": "",
   "button2Url": "",

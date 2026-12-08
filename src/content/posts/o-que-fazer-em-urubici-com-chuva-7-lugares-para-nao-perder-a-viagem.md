@@ -94,7 +94,7 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
   "badgeText": "Equipamento",
   "title": "Capa de Chuva Impermeável",
   "button1Text": "🛒 Ver na Amazon",
-  "button1Url": "https://www.amazon.com.br/s?k=capa+de+chuva+impermeavel",
+  "button1Url": "https://www.amazon.com.br/s?k=capa+de+chuva+impermeavel&tag=guiadeurubici-20",
   "button1Color": "green",
   "tip": "Compacta o suficiente pra caber na mochila — útil até nos dias que começam com sol."
 }

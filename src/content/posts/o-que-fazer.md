@@ -77,7 +77,7 @@ Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai que
   "badgeText": "Pra Trilhas Mais Longas",
   "title": "Equipamento de Trilha e Roupa Térmica",
   "button1Text": "🥾 Ver Opções na Amazon",
-  "button1Url": "https://www.amazon.com.br/s?k=equipamento+de+trilha",
+  "button1Url": "https://www.amazon.com.br/s?k=equipamento+de+trilha&tag=guiadeurubici-20",
   "button1Color": "orange",
   "button2Text": "",
   "button2Url": "",

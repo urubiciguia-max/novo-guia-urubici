@@ -68,7 +68,7 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
   "badgeText": "Pra Não Passar Frio",
   "title": "Roupa Térmica e Equipamento pra Serra",
   "button1Text": "🧥 Ver Opções na Amazon",
-  "button1Url": "https://www.amazon.com.br/s?k=roupa+t%C3%A9rmica",
+  "button1Url": "https://www.amazon.com.br/s?k=roupa+t%C3%A9rmica&tag=guiadeurubici-20",
   "button1Color": "orange",
   "button2Text": "",
   "button2Url": "",

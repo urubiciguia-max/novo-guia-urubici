@@ -91,7 +91,7 @@ A recompensa no topo é o balanço instalado na borda do cânion, suspenso sobre
   "badgeText": "Terreno Sem Passarela",
   "title": "Equipamento de Trilha e Roupa Térmica",
   "button1Text": "🥾 Ver Opções na Amazon",
-  "button1Url": "https://www.amazon.com.br/s?k=equipamento+de+trilha",
+  "button1Url": "https://www.amazon.com.br/s?k=equipamento+de+trilha&tag=guiadeurubici-20",
   "button1Color": "orange",
   "button2Text": "",
   "button2Url": "",
