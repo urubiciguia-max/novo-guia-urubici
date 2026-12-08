@@ -81,6 +81,16 @@ function textEl(tagName, properties, text) {
   return { type: 'element', tagName, properties, children: [{ type: 'text', value: text }] };
 }
 
+// Link interno (`/ir/*-mapa`, `#ancora`, `/onde-comer-urubici#...`) nunca é
+// patrocinado -- é navegação dentro do próprio site. Link externo
+// (`http(s)://`) neste card SEMPRE é de afiliado/parceiro (Amazon, KAYAK,
+// Booking etc.), nunca um link "neutro" pra fora -- por isso a heurística
+// simples de prefixo basta, sem precisar de um campo extra `isAffiliate`
+// só pro botão 2.
+function isExternalUrl(url) {
+  return /^https?:\/\//i.test(url);
+}
+
 function transformAffiliateCardCode(node) {
   let data;
   try {
@@ -140,7 +150,15 @@ function transformAffiliateCardCode(node) {
         'a',
         {
           href: button2Url,
-          rel: 'noopener noreferrer',
+          // `button2` nem sempre é afiliado (ex. "📍 Localização" aponta pra
+          // um link INTERNO /ir/*-mapa ou #âncora do próprio site -- isso
+          // não é patrocinado, é navegação). Mas quando o autor do post usa
+          // o botão 2 pra um CTA secundário de verdade (ex. "Ver Botas" na
+          // Amazon, "Modelos" no KAYAK), é link de afiliado EXTERNO e a
+          // regra inegociável de `rel="sponsored"` vale igual ao botão 1 --
+          // ver CLAUDE.md. Heurística: externo (http/https) = sponsored,
+          // interno (/ ou #) = só noopener/noreferrer.
+          rel: isExternalUrl(button2Url) ? 'sponsored noopener noreferrer' : 'noopener noreferrer',
           target: '_blank',
           className: ['affiliate-card__btn', 'affiliate-card__btn--secondary'],
         },

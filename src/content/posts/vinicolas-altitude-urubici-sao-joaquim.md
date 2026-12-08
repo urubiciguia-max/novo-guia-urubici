@@ -52,7 +52,7 @@ Os grupos são pequenos de propósito, então agendar com antecedência é obrig
   "badgeText": "Pras Estradas da Serra",
   "title": "Aluguel de SUV ou 4×4",
   "button1Text": "🚗 Ver Opções",
-  "button1Url": "https://www.kayak.com.br/carros",
+  "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
   "button2Text": "",
   "button2Url": "",

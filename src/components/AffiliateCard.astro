@@ -68,6 +68,11 @@ const {
 
 const isLocalImage = typeof image !== 'string';
 const hasButton2 = Boolean(button2Text && button2Url);
+// Mesma heurística do plugin remark (`src/lib/remark-affiliate-card.mjs`):
+// botão 2 interno (mapa/âncora do próprio site) não é patrocinado; externo
+// (Amazon, KAYAK, Booking...) é afiliado de verdade e precisa de
+// rel="sponsored" -- regra inegociável do projeto (CLAUDE.md).
+const button2IsExternal = Boolean(button2Url && /^https?:\/\//i.test(button2Url));
 ---
 
 <div class={`affiliate-card affiliate-card--${layout}`}>
@@ -88,7 +93,12 @@ const hasButton2 = Boolean(button2Text && button2Url);
         {button1Text}
       </AffiliateButton>
       {hasButton2 && (
-        <a href={button2Url} class="affiliate-card__btn affiliate-card__btn--secondary" rel="noopener noreferrer" target="_blank">
+        <a
+          href={button2Url}
+          class="affiliate-card__btn affiliate-card__btn--secondary"
+          rel={button2IsExternal ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}
+          target="_blank"
+        >
           {button2Text}
         </a>
       )}

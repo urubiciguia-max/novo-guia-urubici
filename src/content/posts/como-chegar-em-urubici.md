@@ -81,7 +81,7 @@ Urubici sem carro é outra viagem — e não no bom sentido. As atrações ficam
   "badgeText": "Essencial pra Subir a Serra",
   "title": "Compare Preços de Aluguel de Carro",
   "button1Text": "🚗 Comparar Preços",
-  "button1Url": "https://www.kayak.com.br/carros",
+  "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
   "button2Text": "",
   "button2Url": "",

@@ -47,7 +47,7 @@ A explicação é basicamente física. Urubici está entre os municípios de mai
   "badgeText": "Aluguel Recomendado",
   "title": "Aluguel de Carro pra Madrugar na Serra",
   "button1Text": "🚗 Ver Preços",
-  "button1Url": "https://www.kayak.com.br/carros",
+  "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
   "button2Text": "",
   "button2Url": "",

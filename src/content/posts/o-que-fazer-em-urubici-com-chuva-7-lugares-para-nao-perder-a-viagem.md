@@ -79,7 +79,7 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
   "badgeText": "Recomendado pra Chuva",
   "title": "Aluguel de SUV ou 4×4",
   "button1Text": "🚗 Comparar Preços",
-  "button1Url": "https://www.kayak.com.br/carros",
+  "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
   "tip": "Pneu mais alto ajuda bastante nos trechos de chão que alagam depois de chuva forte."
 }

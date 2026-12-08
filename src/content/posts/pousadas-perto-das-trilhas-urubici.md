@@ -9,7 +9,7 @@ draft: true
 legacySlug: "pousadas-perto-das-trilhas-urubici"
 affiliates:
   - label: "Compare preços de aluguel de carro pra chegar na serra"
-    url: "https://www.kayak.com.br/carros"
+    url: "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4"
     provider: "kayak"
   - label: "Itens de frio com frete rápido pelo Mercado Livre"
     url: "https://mercadolivre.com.br"

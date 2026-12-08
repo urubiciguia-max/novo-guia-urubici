@@ -62,7 +62,7 @@ Para quem gosta de caminhada, existe a opção de trekking desde pontos mais pr�
   "badgeText": "Só com Tração 4x4",
   "title": "Aluguel de SUV ou 4×4",
   "button1Text": "🚗 Ver Opções",
-  "button1Url": "https://www.kayak.com.br/carros",
+  "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
   "button2Text": "",
   "button2Url": "",
