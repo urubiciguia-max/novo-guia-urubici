@@ -46,9 +46,10 @@ A explicação é basicamente física. Urubici está entre os municípios de mai
   "badgeIcon": "carro",
   "badgeText": "Aluguel Recomendado",
   "title": "Aluguel de Carro pra Madrugar na Serra",
-  "button1Text": "🚗 Ver Preços",
+  "button1Text": "Ver Preços",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
+  "button1Provider": "kayak",
   "button2Text": "",
   "button2Url": "",
   "tip": "Recomendo alugar o carro direto no aeroporto de Floripa — sair de madrugada pros mirantes é mais tranquilo com carro próprio, sem depender de ninguém."

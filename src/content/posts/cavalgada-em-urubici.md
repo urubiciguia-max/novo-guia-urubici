@@ -70,9 +70,10 @@ O maior erro do iniciante é ir de bermuda ou calça jeans muito grossa. O atrit
   "badgeIcon": "escudo",
   "badgeText": "Essencial para o Frio",
   "title": "Roupa Térmica e Bota de Trilha",
-  "button1Text": "🥾 Ver Roupa Térmica",
+  "button1Text": "Ver Roupa Térmica",
   "button1Url": "https://www.amazon.com.br/s?k=segunda+pele+termica&tag=guiadeurubici-20",
   "button1Color": "orange",
+  "button1Provider": "amazon",
   "button2Text": "Ver Botas",
   "button2Url": "https://www.amazon.com.br/s?k=bota+de+trilha+impermeavel&tag=guiadeurubici-20",
   "tip": "Sem uma segunda pele, o vento de altitude atravessa qualquer casaco na subida a cavalo. E uma bota de sola firme evita escorregão na hora de montar e descer — tênis de corrida não ajuda em nenhum dos dois casos."
@@ -100,6 +101,7 @@ Como as estradas de acesso a essas fazendas rurais podem ter trechos de terra ba
   "button1Text": "Ver Preços",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "red",
+  "button1Provider": "kayak",
   "button2Text": "Modelos",
   "button2Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "tip": "Recomendo alugar um SUV direto no Aeroporto de Floripa para subir a serra com estabilidade e conforto."

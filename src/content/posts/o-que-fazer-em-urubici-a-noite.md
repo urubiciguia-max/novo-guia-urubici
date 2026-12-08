@@ -141,9 +141,10 @@ Depois de um jantar regado a vinho ou fondue, dirigir de volta por estrada de se
   "badgeIcon": "cama",
   "badgeText": "Perto da Vida Noturna",
   "title": "Garanta sua Hospedagem no Centro",
-  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Ficar perto do centro evita dirigir de volta tarde da noite, com frio e neblina, depois de um jantar regado a vinho ou fondue."

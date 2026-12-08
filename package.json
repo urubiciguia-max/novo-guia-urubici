@@ -20,10 +20,10 @@
     "test:functions": "vitest run"
   },
   "dependencies": {
-    "astro": "^5.1.1",
     "@astrojs/sitemap": "^3.2.1",
-    "@fontsource/poppins": "^5.1.0",
     "@fontsource/inter": "^5.1.0",
+    "@fontsource/poppins": "^5.1.0",
+    "astro": "^5.1.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

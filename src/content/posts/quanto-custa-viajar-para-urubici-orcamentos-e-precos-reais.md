@@ -66,9 +66,10 @@ Urubici não tem resort de luxo — isso é importante deixar claro, porque o ar
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Compare Preços de Hospedagem em Urubici",
-  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Comparar os três perfis antes de reservar evita pagar preço de alta temporada por engano — principalmente se sua data cair perto de julho ou feriado prolongado."
@@ -97,9 +98,10 @@ Urubici não tem aplicativo de transporte rodando, e as atrações ficam espalha
   "badgeIcon": "carro",
   "badgeText": "Essencial pra Serra",
   "title": "Compare Preços de Aluguel de Carro",
-  "button1Text": "🚗 Comparar Preços",
+  "button1Text": "Comparar Preços",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
+  "button1Provider": "kayak",
   "button2Text": "",
   "button2Url": "",
   "tip": "Não tem locadora dentro de Urubici — a retirada costuma ser em Florianópolis ou em Lages. Reservar com antecedência evita ficar sem carro justo na época de maior procura."

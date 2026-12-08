@@ -78,9 +78,10 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
   "badgeIcon": "carro",
   "badgeText": "Recomendado pra Chuva",
   "title": "Aluguel de SUV ou 4×4",
-  "button1Text": "🚗 Comparar Preços",
+  "button1Text": "Comparar Preços",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
+  "button1Provider": "kayak",
   "tip": "Pneu mais alto ajuda bastante nos trechos de chão que alagam depois de chuva forte."
 }
 ```
@@ -93,9 +94,10 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
   "badgeIcon": "escudo",
   "badgeText": "Equipamento",
   "title": "Capa de Chuva Impermeável",
-  "button1Text": "🛒 Ver na Amazon",
+  "button1Text": "Ver na Amazon",
   "button1Url": "https://www.amazon.com.br/s?k=capa+de+chuva+impermeavel&tag=guiadeurubici-20",
   "button1Color": "green",
+  "button1Provider": "amazon",
   "tip": "Compacta o suficiente pra caber na mochila — útil até nos dias que começam com sol."
 }
 ```
@@ -108,9 +110,10 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
   "badgeIcon": "cama",
   "badgeText": "Pra Dia de Chuva",
   "title": "Cabanas com Lareira em Urubici",
-  "button1Text": "🏨 Comparar no Booking",
+  "button1Text": "Comparar no Booking",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "green",
+  "button1Provider": "booking",
   "tip": "Lareira e banheira de hidromassagem fazem toda a diferença num dia sem trilha."
 }
 ```

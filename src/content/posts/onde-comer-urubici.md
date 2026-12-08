@@ -276,9 +276,10 @@ Na alta temporada de inverno (junho a agosto) e em qualquer fim de semana, reser
   "badgeIcon": "cama",
   "badgeText": "Perto dos Restaurantes",
   "title": "Hospedagem a Poucos Minutos da Mesa",
-  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Ficar perto do centro evita dirigir de volta tarde da noite depois de um jantar regado a vinho ou fondue."

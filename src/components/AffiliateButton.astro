@@ -1,4 +1,6 @@
 ---
+import { affiliateIconHtml } from '../lib/affiliate-icons.mjs';
+
 /**
  * Botao padrao pra qualquer link de afiliado do site (Booking, Rentcars,
  * Amazon, Mercado Livre...). Centraliza o rel/target corretos pra nunca
@@ -10,17 +12,32 @@
  * admin-app/web/src/lib/affiliateCardShared.ts: `verde` reusa a variant
  * `green` já existente, as outras 3 são novas). Hex em
  * `src/styles/tokens.css` (`--blue-dark`/`--orange`, `--red` já existia).
+ *
+ * `kayak` (2026-12-08, polish de cor/ícone oficial por provider) -- antes
+ * KAYAK reusava a variant `green` genérica (ver `AffiliateBox.astro`), agora
+ * tem cor própria (`--kayak-orange`).
+ *
+ * `icon` (2026-12-08) -- opcional, injeta o glifo oficial da marca (ver
+ * `src/lib/affiliate-icons.mjs`, fonte única de verdade compartilhada com
+ * `remark-affiliate-card.mjs`) ao lado do texto do botão. Só aceita os 4
+ * providers com glifo cadastrado -- os demais (`green`/`charcoal`/
+ * `blue-dark`/`orange`/`red`) não têm ícone de marca associado, por isso
+ * `icon` é independente de `variant`, não existe mapeamento 1:1 entre os
+ * dois.
  */
-type Variant = 'green' | 'charcoal' | 'booking' | 'amazon' | 'ml' | 'blue-dark' | 'orange' | 'red';
+type Variant = 'green' | 'charcoal' | 'booking' | 'amazon' | 'ml' | 'kayak' | 'blue-dark' | 'orange' | 'red';
+type BrandIcon = 'amazon' | 'booking' | 'mercadolivre' | 'kayak';
 
 interface Props {
   href: string;
   variant?: Variant;
   size?: 'sm' | 'md';
   class?: string;
+  icon?: BrandIcon;
 }
 
-const { href, variant = 'green', size = 'md', class: className = '' } = Astro.props;
+const { href, variant = 'green', size = 'md', class: className = '', icon } = Astro.props;
+const iconHtml = icon ? affiliateIconHtml(icon) : '';
 ---
 
 <a
@@ -29,6 +46,7 @@ const { href, variant = 'green', size = 'md', class: className = '' } = Astro.pr
   rel="sponsored noopener noreferrer"
   target="_blank"
 >
+  {iconHtml && <Fragment set:html={iconHtml} />}
   <slot />
 </a>
 
@@ -65,14 +83,51 @@ const { href, variant = 'green', size = 'md', class: className = '' } = Astro.pr
     color: #fff;
   }
 
+  .affiliate-btn--booking:hover {
+    filter: brightness(1.2);
+  }
+
+  .affiliate-icon {
+    flex: 0 0 auto;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  .affiliate-icon--flat {
+    width: 1.05em;
+    height: 1.05em;
+  }
+
+  .affiliate-icon--badge {
+    width: 1.3em;
+    height: 1.3em;
+  }
+
   .affiliate-btn--amazon {
     background: var(--amazon-orange);
-    color: var(--ink);
+    color: var(--amazon-navy);
+  }
+
+  .affiliate-btn--amazon:hover {
+    filter: brightness(0.94);
   }
 
   .affiliate-btn--ml {
     background: var(--ml-yellow);
     color: var(--ink);
+  }
+
+  .affiliate-btn--ml:hover {
+    filter: brightness(0.94);
+  }
+
+  .affiliate-btn--kayak {
+    background: var(--kayak-orange);
+    color: var(--ink);
+  }
+
+  .affiliate-btn--kayak:hover {
+    filter: brightness(0.92);
   }
 
   .affiliate-btn--blue-dark {

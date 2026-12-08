@@ -76,9 +76,10 @@ Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai que
   "badgeIcon": "escudo",
   "badgeText": "Pra Trilhas Mais Longas",
   "title": "Equipamento de Trilha e Roupa Térmica",
-  "button1Text": "🥾 Ver Opções na Amazon",
+  "button1Text": "Ver Opções na Amazon",
   "button1Url": "https://www.amazon.com.br/s?k=equipamento+de+trilha&tag=guiadeurubici-20",
   "button1Color": "orange",
+  "button1Provider": "amazon",
   "button2Text": "",
   "button2Url": "",
   "tip": "Bota de sola firme e roupa em camadas fazem diferença real nos trechos sem passarela, como o Espraiado e o Rio dos Bugres."
@@ -111,9 +112,10 @@ Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocíni
   "badgeIcon": "cama",
   "badgeText": "Perto das Trilhas",
   "title": "Hospedagem em Urubici",
-  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Dormir perto dos passeios que você escolheu economiza até 1h de estrada por dia — e permite voltar antes da neblina fechar à noite."

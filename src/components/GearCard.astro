@@ -15,10 +15,10 @@ const { icon, name, amazonUrl, mercadoLivreUrl } = Astro.props;
   <span class="gear-card-icon" aria-hidden="true">{icon}</span>
   <h3 class="gear-card-title">{name}</h3>
   <div class="gear-card-actions">
-    <AffiliateButton href={amazonUrl} variant="amazon" size="sm" class="gear-card-btn">
+    <AffiliateButton href={amazonUrl} variant="amazon" icon="amazon" size="sm" class="gear-card-btn">
       Amazon
     </AffiliateButton>
-    <AffiliateButton href={mercadoLivreUrl} variant="ml" size="sm" class="gear-card-btn">
+    <AffiliateButton href={mercadoLivreUrl} variant="ml" icon="mercadolivre" size="sm" class="gear-card-btn">
       Mercado Livre
     </AffiliateButton>
   </div>

@@ -80,9 +80,10 @@ Urubici sem carro é outra viagem — e não no bom sentido. As atrações ficam
   "badgeIcon": "carro",
   "badgeText": "Essencial pra Subir a Serra",
   "title": "Compare Preços de Aluguel de Carro",
-  "button1Text": "🚗 Comparar Preços",
+  "button1Text": "Comparar Preços",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
+  "button1Provider": "kayak",
   "button2Text": "",
   "button2Url": "",
   "tip": "Quem reserva com antecedência sobe a serra sem depender de vaga de última hora — e ainda consegue parar no Nono Banana sem pressa no caminho."
@@ -124,9 +125,10 @@ Com a rota resolvida, o resto do planejamento — o que levar na mala, como paga
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Garanta sua Hospedagem em Urubici",
-  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Pousada no centro lota rápido em fim de semana de inverno — reservar com cancelamento grátis garante o quarto sem travar o resto do roteiro."

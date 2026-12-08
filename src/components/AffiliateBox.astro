@@ -21,16 +21,23 @@ interface Props {
 
 const { label, url, provider } = Astro.props;
 
-const PROVIDER_META: Record<Provider, { icon: string; name: string; variant: 'amazon' | 'booking' | 'ml' | 'green' | 'charcoal' }> = {
+const PROVIDER_META: Record<Provider, { icon: string; name: string; variant: 'amazon' | 'booking' | 'ml' | 'kayak' | 'green' | 'charcoal' }> = {
   amazon: { icon: '📦', name: 'Amazon', variant: 'amazon' },
   booking: { icon: '🏨', name: 'Booking.com', variant: 'booking' },
   rentcars: { icon: '🚗', name: 'Rentcars', variant: 'green' },
-  kayak: { icon: '🚗', name: 'KAYAK', variant: 'green' },
+  // KAYAK reusava a variant `green` genérica -- agora tem cor oficial
+  // própria (polish 2026-12-08, ver AffiliateButton.astro/tokens.css).
+  kayak: { icon: '🚗', name: 'KAYAK', variant: 'kayak' },
   mercadolivre: { icon: '🛍️', name: 'Mercado Livre', variant: 'ml' },
   outro: { icon: '🔗', name: 'Parceiro', variant: 'charcoal' },
 };
 
+// Só os 4 providers com glifo de marca cadastrado em `affiliate-icons.mjs`
+// ganham o ícone dentro do BOTÃO (`rentcars`/`outro` não têm logo oficial
+// definido pro escopo deste polish, mantêm só o emoji decorativo acima).
+const BRAND_ICON_PROVIDERS = new Set(['amazon', 'booking', 'mercadolivre', 'kayak']);
 const meta = PROVIDER_META[provider];
+const brandIcon = BRAND_ICON_PROVIDERS.has(provider) ? (provider as 'amazon' | 'booking' | 'mercadolivre' | 'kayak') : undefined;
 ---
 
 <div class="affiliate-box">
@@ -39,7 +46,7 @@ const meta = PROVIDER_META[provider];
     <p class="affiliate-box-provider">{meta.name}</p>
     <p class="affiliate-box-label">{label}</p>
   </div>
-  <AffiliateButton href={url} variant={meta.variant} size="sm" class="affiliate-box-cta">
+  <AffiliateButton href={url} variant={meta.variant} size="sm" icon={brandIcon} class="affiliate-box-cta">
     Ver oferta
   </AffiliateButton>
 </div>

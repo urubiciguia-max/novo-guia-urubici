@@ -51,9 +51,10 @@ Os grupos são pequenos de propósito, então agendar com antecedência é obrig
   "badgeIcon": "carro",
   "badgeText": "Pras Estradas da Serra",
   "title": "Aluguel de SUV ou 4×4",
-  "button1Text": "🚗 Ver Opções",
+  "button1Text": "Ver Opções",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
+  "button1Provider": "kayak",
   "button2Text": "",
   "button2Url": "",
   "tip": "As estradas entre as vinícolas são sinuosas e, no inverno, podem formar gelo em trechos sombreados. Um carro com mais estabilidade faz diferença, principalmente se alguém no grupo for degustar vinho."
@@ -90,9 +91,10 @@ Também em São Joaquim, a Leone di Venezia cultiva treze castas italianas em ci
   "badgeIcon": "cama",
   "badgeText": "Pertinho do Roteiro",
   "title": "Hospedagem em Urubici",
-  "button1Text": "🏠 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Se o seu roteiro incluir mais de uma vinícola, vale escolher uma pousada entre Urubici e São Joaquim pra não rodar demais no mesmo dia."

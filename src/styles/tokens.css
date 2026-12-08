@@ -27,10 +27,20 @@
   --blue-dark: #1d3557;
   --orange: #c2410c;
 
-  /* cores de parceiros/afiliados (usar so no contexto do CTA deles) */
+  /* cores de parceiros/afiliados (usar so no contexto do CTA deles) --
+     oficiais de cada marca, ver handoff de polish de ícones/cor por
+     provider (2026-12-08). Contraste calculado contra texto do botão:
+     --amazon-navy sobre --amazon-orange 9.5:1; --ink sobre --ml-yellow
+     (já existia) ~15:1; branco sobre --booking-blue (já existia) ~16:1;
+     --ink sobre --kayak-orange 5.4:1 -- os quatro acima do mínimo AA
+     (4.5:1) pra texto normal. Branco sobre --kayak-orange FALHA (2.9:1),
+     por isso o botão KAYAK usa texto escuro, não branco (igual
+     amazon/mercadolivre). */
   --booking-blue: #003580;
   --amazon-orange: #ff9900;
+  --amazon-navy: #131a22;
   --ml-yellow: #ffe600;
+  --kayak-orange: #ff690f;
 
   /* tipografia */
   --font-display: 'Poppins', system-ui, sans-serif;
@@ -380,6 +390,30 @@ button {
    precisa do mesmo contain (sem isso, o cover padrão dava zoom e cortava a
    foto no celular). */
 .affiliate-card--horizontal .affiliate-card__media img {
+  object-fit: contain;
+  padding: 20px;
+}
+
+/* `mediaFit` (bug 2026-12-08): o `contain`+padding acima foi calibrado só
+   pra "product shot" isolado -- cards de HOSPEDAGEM/lugar real no layout
+   horizontal (ex. "Pousada Jardim do Buda", e os 11 cards de
+   `onde-ficar-urubici.md`) têm foto de ambiente de verdade, não produto
+   isolado, e ficavam pequenos sobrando moldura branca. Campo opcional no
+   JSON do fence (`src/lib/remark-affiliate-card.mjs`), retrocompatível --
+   sem o campo, nada muda (continua `contain` no horizontal). Especificidade
+   do seletor horizontal-específico é de propósito (precisa vencer a regra
+   acima, que já é `.affiliate-card--horizontal .affiliate-card__media img`). */
+.affiliate-card__media--fit-cover img {
+  object-fit: cover;
+  padding: 0;
+}
+
+.affiliate-card--horizontal .affiliate-card__media--fit-cover img {
+  object-fit: cover;
+  padding: 0;
+}
+
+.affiliate-card__media--fit-contain img {
   object-fit: contain;
   padding: 20px;
 }

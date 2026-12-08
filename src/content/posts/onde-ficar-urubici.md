@@ -41,6 +41,7 @@ Pra quem está na primeira viagem ou não quer depender de carro pra jantar fora
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-urubici-park-hotel.webp",
   "imageAlt": "Quarto de mansarda do Urubici Park Hotel",
   "badgeIcon": "local",
@@ -60,6 +61,7 @@ O **Urubici Park Hotel** fica na avenida principal, recém-reformado, com estilo
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-flor-de-tuna.png",
   "imageAlt": "Fachada da Pousada Flor de Tuna, em Urubici",
   "badgeIcon": "coracao",
@@ -83,6 +85,7 @@ Pra quem prioriza paisagem e silêncio, e não se importa de dirigir um pouco at
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-serra-bela.webp",
   "imageAlt": "Fachada da Serra Bela Hospedaria Rural, em Urubici",
   "badgeIcon": "estrela",
@@ -102,6 +105,7 @@ A **Serra Bela Hospedaria Rural** é uma das mais antigas da região, com lago p
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-lago-da-colina.webp",
   "imageAlt": "Chalé superior da Pousada Lago da Colina, em Urubici",
   "badgeIcon": "local",
@@ -121,6 +125,7 @@ A **Pousada Lago da Colina** tem chalés de madeira com vista pro lago da propri
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-jardim-do-buda.webp",
   "imageAlt": "Cabana no Jardim do Buda, em Urubici",
   "badgeIcon": "coracao",
@@ -140,6 +145,7 @@ A **Pousada Jardim do Buda** aposta em jardins de inspiração oriental e silên
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-estalagem-corvo-branco.webp",
   "imageAlt": "Vista do quarto da Estalagem Corvo Branco, em Urubici",
   "badgeIcon": "local",
@@ -159,6 +165,7 @@ A **Estalagem Corvo Branco** fica literalmente a caminho do mirante da Serra do 
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-eco-invernador.webp",
   "imageAlt": "Quarto da Eco Pousada Invernador, em Urubici",
   "badgeIcon": "estrela",
@@ -182,6 +189,7 @@ Pra viagem a dois ou data comemorativa, três endereços se destacam pelo clima.
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-la-mansarda.webp",
   "imageAlt": "Interior de chalé do La Mansarda Hotel, em Urubici",
   "badgeIcon": "coracao",
@@ -201,6 +209,7 @@ O **La Mansarda Hotel** é lembrado principalmente pelo isolamento acústico dos
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-fogo-eterno.webp",
   "imageAlt": "Quarto romântico da Pousada Fogo Eterno, em Urubici",
   "badgeIcon": "coracao",
@@ -220,6 +229,7 @@ A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração vo
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-pedra-preta.png",
   "imageAlt": "Chalé de madeira da Pousada Pedra Preta, em Urubici",
   "badgeIcon": "estrela",
@@ -241,6 +251,7 @@ A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outr
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-zion-bubble.webp",
   "imageAlt": "Domo transparente do Zion Bubble Glamping, em Urubici",
   "badgeIcon": "estrela",
@@ -262,6 +273,7 @@ O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes vol
 ```affiliate-card
 {
   "layout": "horizontal",
+  "mediaFit": "cover",
   "image": "./onde-ficar-terras-do-sul.webp",
   "imageAlt": "Cabana no Terras do Sul Hostel e Camping, em Urubici",
   "badgeIcon": "local",
@@ -298,9 +310,10 @@ Fora da alta temporada (fora de junho a agosto e fora de feriados prolongados), 
   "badgeIcon": "carro",
   "badgeText": "Pra Chegar nas Mais Afastadas",
   "title": "Compare Preços de Aluguel de Carro",
-  "button1Text": "🚗 Comparar Preços",
+  "button1Text": "Comparar Preços",
   "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
   "button1Color": "green",
+  "button1Provider": "kayak",
   "button2Text": "",
   "button2Url": "",
   "tip": "Chalés e pousadas da área rural ficam de 15 a 30 minutos do centro, em trecho que às vezes inclui estrada de chão — carro próprio dá liberdade de horário que nenhum app de transporte oferece aqui."

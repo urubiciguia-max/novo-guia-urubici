@@ -67,9 +67,10 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
   "badgeIcon": "estrela",
   "badgeText": "Pra Não Passar Frio",
   "title": "Roupa Térmica e Equipamento pra Serra",
-  "button1Text": "🧥 Ver Opções na Amazon",
+  "button1Text": "Ver Opções na Amazon",
   "button1Url": "https://www.amazon.com.br/s?k=roupa+t%C3%A9rmica&tag=guiadeurubici-20",
   "button1Color": "orange",
+  "button1Provider": "amazon",
   "button2Text": "",
   "button2Url": "",
   "tip": "Segunda pele, luvas e bota impermeável fazem diferença real na geada da manhã — principalmente se o seu roteiro incluir o Morro da Igreja."
@@ -107,9 +108,10 @@ Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual
   "badgeIcon": "cama",
   "badgeText": "Cancelamento Flexível",
   "title": "Garanta sua Hospedagem em Urubici",
-  "button1Text": "🏨 Ver Disponibilidade",
+  "button1Text": "Ver Disponibilidade",
   "button1Url": "https://www.booking.com/city/br/urubici.html",
   "button1Color": "blue-dark",
+  "button1Provider": "booking",
   "button2Text": "",
   "button2Url": "",
   "tip": "Com o planejamento resolvido, falta só o endereço: pousadas no centro e na área rural lotam rápido em fim de semana de inverno."
