@@ -20,7 +20,7 @@ faq:
   - question: Dá pra visitar o Morro do Campestre com chuva?
     answer: 'Não é recomendado. A escadaria de acesso fica escorregadia e a vista — que é o único motivo de ir até lá — desaparece na neblina. Deixe esse passeio pra um dia de céu aberto.'
   - question: A estrada da Serra do Corvo Branco fica perigosa com chuva?
-    answer: 'Fica, e bastante. O trecho final tem parte de chão, e chuva forte aumenta o risco de queda de barreira e deixa a pista escorregadia. Se o tempo estiver fechado, vale adiar esse passeio específico pro dia seguinte.'
+    answer: 'Menos do que antes — a estrada foi pavimentada a partir de 19/12/2026, o que reduz bastante o risco de barreira e pista escorregadia. Mas chuva forte ainda prejudica a visibilidade no mirante e deixa a neblina mais densa; se o tempo estiver fechado, vale adiar esse passeio pro dia seguinte.'
   - question: A chuva em Urubici costuma durar o dia inteiro?
     answer: 'Nem sempre. O tempo na serra é instável — é comum chover de manhã e abrir sol à tarde, ou o contrário. Vale acompanhar a previsão hora a hora em vez de decidir o roteiro do dia só pela manhã.'
 relatedSlugs:

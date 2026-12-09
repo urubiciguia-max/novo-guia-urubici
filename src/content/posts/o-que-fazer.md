@@ -45,7 +45,7 @@ Quem madruga encontra ali, em dias de céu limpo após noite fria, o mar de nuve
 ![Estrada de acesso à Serra do Corvo Branco, em Urubici](./o-que-fazer-corvo-branco.jpg)
 *Foto: Nivaldo Mianes/Wikimedia Commons (CC BY-SA 4.0)*
 
-A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pelo corte de aproximadamente 90 metros em rocha arenítica — o maior corte desse tipo no Brasil — aberto na serra que liga Urubici a Grão Pará, a 1.470 metros de altitude. A estrada principal até a fenda é asfaltada, mas o trecho final de acesso ao mirante dos cânions, um pouco mais à frente, tem partes de chão que pedem atenção redobrada em dia de chuva. O visual de dentro do corte — paredão de rocha dos dois lados, estrada estreita cortando o meio — é o motivo de a Serra do Corvo Branco aparecer em praticamente todo roteiro de quem vem a Urubici pela primeira vez.
+A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pelo corte de aproximadamente 90 metros em rocha arenítica — o maior corte desse tipo no Brasil — aberto na serra que liga Urubici a Grão Pará, a 1.470 metros de altitude. Até dezembro de 2026 a estrada tinha trecho de chão; a partir da reinauguração em 19/12/2026, a SC-370 fica pavimentada em toda a extensão entre Urubici e Grão Pará. Detalhes da obra e das duas atrações estão no [guia completo da Serra do Corvo Branco](/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia). O visual de dentro do corte — paredão de rocha dos dois lados, estrada estreita cortando o meio — é o motivo de a Serra do Corvo Branco aparecer em praticamente todo roteiro de quem vem a Urubici pela primeira vez.
 
 ## Cascata do Avencal
 
