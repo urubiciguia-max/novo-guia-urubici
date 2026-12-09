@@ -52,7 +52,7 @@ A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pe
 ![Cascata do Avencal, em Urubici](./o-que-fazer-cascata-avencal.jpg)
 *Foto: Elaine Alessio/Wikimedia Commons (CC BY-SA 4.0)*
 
-A 8 km do centro, pela SC-110, a Cascata do Avencal tem cerca de 100 metros de queda livre, formada pelo Riacho do Funil dentro do Parque Mundo Novo — propriedade particular que cobra entrada (o valor muda com frequência; confirme antes de ir). O acesso mais comum é pela parte de cima, onde uma passarela de vidro avança sobre o cânion e serve de mirante direto pra base da queda; também é possível descer até a parte inferior por outro trajeto dentro do parque. É o passeio de cachoeira mais estruturado da região — estacionamento, trilha curta e sinalização — e por isso costuma ser o primeiro indicado pra quem está em Urubici com pouco tempo de sobra.
+A 8 km do centro, pela SC-110, a Cascata do Avencal tem cerca de 100 metros de queda livre, formada pelo Riacho do Funil num cânion com acesso por dois parques particulares diferentes, em lados opostos — cada um com ingresso próprio. De um lado fica o Parque Mundo Novo, com o deck de vidro que avança sobre o cânion e serve de mirante direto pra queda; do outro lado, outro parque dá acesso à trilha inferior até a base da cachoeira. É o passeio de cachoeira mais estruturado da região — estacionamento, trilha curta e sinalização — e por isso costuma ser o primeiro indicado pra quem está em Urubici com pouco tempo de sobra. Preço, horário e como é a trilha de baixo estão no [guia completo da Cascata do Avencal](/cascata-avencal-urubici).
 
 ## Cachoeira do Rio dos Bugres
 
