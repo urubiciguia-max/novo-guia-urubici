@@ -85,18 +85,7 @@ Sobre internet: no centro da cidade o sinal é bom, com 4G e, dependendo da oper
 
 ## Como agendar a visita ao Morro da Igreja e à Pedra Furada
 
-Esse é o ponto que mais trava quem chega sem se informar: **o Morro da Igreja e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita exige agendamento prévio obrigatório** — sem ele, a guarita não deixa o carro passar, por mais que você já esteja ali na porta.
-
-O passo a passo real:
-
-1. **Agende no site oficial do ICMBio**, na página do Parque Nacional de São Joaquim (busque por "ICMBio Parna São Joaquim agendamento" ou acesse direto gov.br/icmbio). O agendamento é feito por formulário, e o link exato muda de acordo com o dia da semana escolhido — confirme o link do dia certo no site antes de preencher.
-2. **A visita é gratuita.** Não há cobrança de ingresso.
-3. **As vagas abrem com cerca de uma semana de antecedência** em relação à data da visita. Quem quer fim de semana, principalmente em alta temporada, costuma agendar no primeiro horário em que a vaga abre.
-4. **O agendamento vale pra uma única data e turno.** Se você preencher o formulário mais de uma vez pra turnos diferentes, o sistema cancela automaticamente os dois — então escolha o dia com calma antes de confirmar.
-5. **Depois de agendado, falta um passo: retirar o ingresso físico na sede do Parque Nacional, em Urubici, antes de subir ao mirante.** O agendamento online garante a vaga, mas não substitui esse papel — leve um documento de identificação. Confirme o horário de funcionamento da sede no mesmo site do agendamento, porque pode variar fora de temporada.
-6. **Animal de estimação e drone não entram.** É regra do parque, sem exceção.
-
-Uma dica de quem já fez esse trajeto algumas vezes: o fluxo de carros no estacionamento do mirante é controlado pelo próprio parque, então em dia de alta demanda (feriado, fim de semana de inverno) o tempo de permanência lá em cima pode ficar mais curto do que você imagina. Não é regra fixa documentada — varia com o movimento do dia —, então pergunte ao funcionário do parque na entrada qual é a janela de tempo esperada naquele dia específico, e planeje o resto do roteiro em volta disso, não o contrário.
+Esse é o ponto que mais trava quem chega sem se informar: **o Morro da Igreja e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita exige agendamento prévio obrigatório** — sem ele, a guarita não deixa o carro passar, por mais que você já esteja ali na porta. A visita é gratuita, as vagas abrem com cerca de uma semana de antecedência da data escolhida, e depois de agendado ainda falta retirar o ingresso físico na sede do parque, em Urubici, antes de subir. Veja o passo a passo completo, a diferença entre mirante e trilha, e as dicas de quem mora aqui no [guia completo do Morro da Igreja e Pedra Furada](/morro-da-igreja-pedra-furada-urubici).
 
 Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual trilha, qual mirante — fica pro [guia do que fazer em Urubici](/o-que-fazer).
 

@@ -36,7 +36,7 @@ Urubici tem mais de 80 cachoeiras catalogadas, um corte de 90 metros na rocha qu
 
 ## Morro da Igreja e Pedra Furada
 
-A 1.822 metros de altitude, é um dos pontos mais altos da Serra Catarinense e o mirante mais procurado da região. Fica dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita — gratuita — exige agendamento prévio obrigatório pelo site oficial do parque. Sem o agendamento feito e o ingresso retirado na sede, a guarita não deixa o carro passar. O passo a passo completo de como agendar, com prazo de antecedência e o que levar, está no [guia prático](/guia-pratico); aqui vale só o aviso: não dá pra improvisar esse passeio no dia.
+A 1.822 metros de altitude, é um dos pontos mais altos da Serra Catarinense e o mirante mais procurado da região. Fica dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita — gratuita — exige agendamento prévio obrigatório pelo site oficial do parque. Sem o agendamento feito e o ingresso retirado na sede, a guarita não deixa o carro passar. O passo a passo completo de como agendar, a diferença entre mirante e trilha completa, e as dicas de quem mora aqui estão no [guia completo do Morro da Igreja e Pedra Furada](/morro-da-igreja-pedra-furada-urubici).
 
 Quem madruga encontra ali, em dias de céu limpo após noite fria, o mar de nuvens cobrindo o vale — um dos motivos pelos quais o Morro da Igreja costuma ser o primeiro compromisso do roteiro, não o último. Separamos os horários por estação e outros mirantes de amanhecer no [guia do nascer do sol em Urubici](/nascer-do-sol-urubici).
 
