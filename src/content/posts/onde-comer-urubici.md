@@ -254,11 +254,11 @@ O **Paradouro Santo Antônio**, na saída pra Serra do Corvo Branco, serve café
   "badgeIcon": "coracao",
   "badgeText": "Pôr do Sol",
   "title": "Vinícola Thera",
-  "tip": "Sunset Experience de segunda a sexta às 16h. Reserva antecipada obrigatória."
+  "tip": "Funcionamento geral das 10h às 17h. Horário do pôr do sol é aproximado e varia por estação — confirme com a vinícola ao reservar. Reserva antecipada obrigatória."
 }
 ```
 
-Vale uma ressalva de endereço: a **Vinícola Thera** fica em Bom Retiro, cidade vizinha a Urubici, não dentro do perímetro urbano — mas é visita tão recorrente de quem está hospedado aqui que não dava pra deixar de fora. O ponto alto é a Sunset Experience: piquenique harmonizado servido num platô sob uma araucária, cronometrado pra coincidir com o pôr do sol. O piquenique pro casal fica entre **R$ 400 e R$ 450** (valor de referência, confirme ao reservar). Reserva antecipada é obrigatória — a casa trabalha com grupo pequeno e não recebe sem agendar. Se o seu roteiro inclui as vinícolas de Urubici propriamente ditas, como a Serra do Sol, os detalhes de visita estão no [guia do que fazer em Urubici](/o-que-fazer).
+Vale uma ressalva de endereço: a **Vinícola Thera** fica em Bom Retiro, cidade vizinha a Urubici, não dentro do perímetro urbano — mas é visita tão recorrente de quem está hospedado aqui que não dava pra deixar de fora. O ponto alto é um piquenique harmonizado servido num platô sob uma araucária, pensado pra aproveitar o fim de tarde — o horário exato muda com a estação do ano, então confirme direto com a vinícola antes de reservar. O piquenique pro casal fica entre **R$ 400 e R$ 450** (valor de referência, confirme ao reservar). Reserva antecipada é obrigatória — a casa trabalha com grupo pequeno e não recebe sem agendar. Se o seu roteiro inclui as vinícolas de Urubici propriamente ditas, como a Serra do Sol, os detalhes de visita estão no [guia do que fazer em Urubici](/o-que-fazer).
 
 ## Qual escolher conforme o momento
 
