@@ -254,7 +254,13 @@ O **Paradouro Santo Antônio**, na saída pra Serra do Corvo Branco, serve café
   "badgeIcon": "coracao",
   "badgeText": "Pôr do Sol",
   "title": "Vinícola Thera",
-  "tip": "Funcionamento geral das 10h às 17h. Horário do pôr do sol é aproximado e varia por estação — confirme com a vinícola ao reservar. Reserva antecipada obrigatória."
+  "button1Text": "Ver no Booking",
+  "button1Url": "https://www.booking.com/hotel/br/pousada-fazenda-bom-retiro-vinicola-thera.pt-br.html",
+  "button1Color": "blue-dark",
+  "button1Provider": "booking",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Funcionamento geral das 10h às 17h. Horário do pôr do sol é aproximado e varia por estação — confirme com a vinícola ao reservar. Reserva antecipada obrigatória. A vinícola também tem pousada própria no local, pra quem quiser esticar a estadia."
 }
 ```
 
