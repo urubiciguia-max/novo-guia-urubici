@@ -40,6 +40,8 @@ Urubici tem pelo menos quatro cafés coloniais que valem o desvio de rota, e cad
 ```affiliate-card
 {
   "layout": "horizontal",
+  "image": "./melhor-cafe-colonial-urubici-mesa.webp",
+  "imageAlt": "Imagem ilustrativa gerada por IA de uma mesa farta de café colonial",
   "badgeIcon": "estrela",
   "badgeText": "Vista pro Vale",
   "title": "Café Rural Vale da Neblina",
@@ -54,6 +56,8 @@ O **Café Rural Vale da Neblina** fica no caminho de quem sobe pra Serra do Corv
 ```affiliate-card
 {
   "layout": "horizontal",
+  "image": "./melhor-cafe-colonial-urubici-mesa.webp",
+  "imageAlt": "Imagem ilustrativa gerada por IA de uma mesa farta de café colonial",
   "badgeIcon": "local",
   "badgeText": "Centro de Urubici",
   "title": "Confeitaria e Panificadora Colonial",
@@ -68,6 +72,8 @@ Já a **Confeitaria e Panificadora Colonial** fica na Rua Cezario Amarante, no c
 ```affiliate-card
 {
   "layout": "horizontal",
+  "image": "./melhor-cafe-colonial-urubici-mesa.webp",
+  "imageAlt": "Imagem ilustrativa gerada por IA de uma mesa farta de café colonial",
   "badgeIcon": "local",
   "badgeText": "Só Fim de Semana",
   "title": "Café Colonial Rio dos Bugres",
@@ -82,6 +88,8 @@ O **Café Colonial Rio dos Bugres** fica na Estrada Geral Rio dos Bugres, bem em
 ```affiliate-card
 {
   "layout": "horizontal",
+  "image": "./melhor-cafe-colonial-urubici-mesa.webp",
+  "imageAlt": "Imagem ilustrativa gerada por IA de uma mesa farta de café colonial",
   "badgeIcon": "estrela",
   "badgeText": "Nota 4,6 no Tripadvisor",
   "title": "Café e Cabanas Lenha no Fogo",
@@ -104,6 +112,8 @@ Se o seu dia já inclui a Serra do Corvo Branco, o Vale da Neblina economiza um 
 ```affiliate-card
 {
   "layout": "horizontal",
+  "image": "./melhor-cafe-colonial-urubici-pousada.webp",
+  "imageAlt": "Imagem ilustrativa gerada por IA de uma pousada rural de madeira na serra",
   "badgeIcon": "cama",
   "badgeText": "Nota 9,8 no Booking",
   "title": "Hospedagem Família Cruz",
