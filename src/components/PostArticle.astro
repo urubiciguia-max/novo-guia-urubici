@@ -281,6 +281,53 @@ const approvedComments = commentsEntry?.data ?? [];
     text-underline-offset: 2px;
   }
 
+  /*
+   * Tabela markdown (ex: comparativo de trilhas). Markdown puro vira
+   * <table><thead><tbody> via remark/rehype padrão -- sem plugin
+   * customizado --, então o wrapper com scroll horizontal precisa mirar
+   * a própria tag `table`, não um container que o Astro não gera.
+   */
+  .post-body :global(table) {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 0 0 1.5em;
+    border-collapse: collapse;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-card);
+    font-size: 0.92rem;
+  }
+
+  .post-body :global(th),
+  .post-body :global(td) {
+    padding: 10px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  .post-body :global(th) {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--bg-soft);
+    white-space: nowrap;
+  }
+
+  .post-body :global(tbody tr:nth-child(even)) {
+    background: var(--bg-soft);
+  }
+
+  .post-body :global(tbody tr:last-child td) {
+    border-bottom: none;
+  }
+
+  .post-body :global(table a) {
+    color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
   .post-affiliates {
     margin-top: 24px;
   }

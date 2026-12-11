@@ -100,6 +100,8 @@ Nem todo passeio serve pra todo perfil de viagem, e isso evita decepção no mei
 
 Vale ainda lembrar que a Cascata do Avencal não é a única queda d'água da região: a cerca de 3 km da entrada do parque ficam as Cachoeiras Papuã, menos visitadas e sem a estrutura de passarela — boa opção pra quem já viu o Avencal numa viagem anterior e quer algo diferente no retorno.
 
+Se quiser comparar distância, tempo e dificuldade de cada trilha num lugar só — incluindo a Trilha das Sete Quedas, que ainda não tem seção própria aqui — o [guia técnico de trilhas em Urubici](/trilhas-urubici-guia-tecnico) reúne tudo numa tabela.
+
 ## Como organizar o seu roteiro
 
 Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocínio: durma perto dos passeios que mais te interessam pra não rodar a serra inteira todo dia, e separe pelo menos uma refeição campeira — é parte da experiência tanto quanto o mirante. Veja os restaurantes recomendados no [guia de onde comer em Urubici](/onde-comer-urubici).
