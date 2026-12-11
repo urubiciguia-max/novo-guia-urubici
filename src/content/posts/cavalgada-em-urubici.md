@@ -52,7 +52,7 @@ O formato mais comum envolve a recepção em uma sede campeira, onde os condutor
 
 Não, não é preciso ter experiência. A grande maioria das fazendas e operadoras de turismo em Urubici trabalha com animais mansos, acostumados com o terreno irregular da serra e habituados a caminhar em fila indiana.
 
-Antes de sair da cocheira, os [guias](/guia-pratico) dão uma breve instrução (o famoso *briefing*) de como segurar as rédeas, parar e virar o animal. Se você nunca montou, avise o guia para que ele selecione um cavalo mais tranquilo e experiente para você. A segurança vem sempre em primeiro lugar, por isso, verifique sempre se a operadora segue as normas básicas de condução e utiliza equipamentos de qualidade.
+Antes de sair da cocheira, os guias dão uma breve instrução (o famoso *briefing*) de como segurar as rédeas, parar e virar o animal. Se você nunca montou, avise o guia para que ele selecione um cavalo mais tranquilo e experiente para você. A segurança vem sempre em primeiro lugar, por isso, verifique sempre se a operadora segue as normas básicas de condução e utiliza equipamentos de qualidade.
 
 ### Qual é a ideal vestimenta para a cavalgada na serra?
 
