@@ -228,7 +228,7 @@ O **Moon Gastrobar** é a opção mais "balada" da lista: drinks autorais, petis
 
 ## Café da manhã, padaria e paradas na estrada
 
-Pra quem está hospedado sem café da manhã incluso, ou só quer um lanche no meio do passeio, a **Taipa Café** (Av. Adolfo Konder, 53) é a padaria mais citada do centro — pão artesanal, café coado e um movimento constante desde as 7h até as 20h.
+Pra quem está hospedado sem café da manhã incluso, ou só quer um lanche no meio do passeio, a **Taipa Café** (Av. Adolfo Konder, 53) é a padaria mais citada do centro — pão artesanal, café coado e um movimento constante desde as 7h até as 20h. Se o que você quer é o ritual completo de mesa farta — torta, geleia caseira, fogão a lenha —, isso é café colonial, não padaria: o [guia de café colonial em Urubici](/melhor-cafe-colonial-urubici) separa 4 endereços reais conforme a parte do roteiro em que você está.
 
 ```affiliate-card
 {
