@@ -292,7 +292,7 @@ O **Terras do Sul** é a opção mais em conta da região: cama em dormitório o
 
 ## Outras opções que valem ficar de olho
 
-Além das listadas acima, outros quatro endereços aparecem com frequência em quem já se hospedou em Urubici: **Pousada Valle do Avencal** (Estrada Geral Rio Capoeiras, na parte baixa da Cascata do Avencal, com boa avaliação em plataformas de reserva), **Pousada Caminhos da Natureza** (mesma estrada, chalés com cozinha completa e lareira), **Santa Vista Refúgio Astral** (vista elevada do vale) e **Sentiero Morro de Pedra** (design mais moderno). Não entramos no detalhe de cada uma ainda — se você já ficou numa delas, conta nos comentários como foi.
+Além das listadas acima, outros quatro endereços aparecem com frequência em quem já se hospedou em Urubici: **Pousada Valle do Avencal** (Estrada Geral Rio Capoeiras, na parte baixa da Cascata do Avencal, com boa avaliação em plataformas de reserva), **Pousada Caminhos da Natureza** (mesma estrada, chalés com cozinha completa e lareira), **Refúgio Astral** (vista elevada do vale, na Serra do Panelão) e **Sentiero Morro de Pedra** (design mais moderno). Não entramos no detalhe de cada uma ainda — se você já ficou numa delas, conta nos comentários como foi.
 
 ## Qual escolher conforme o perfil da viagem
 
