@@ -106,3 +106,5 @@ Algumas coisas que só quem já subiu várias vezes sabe de verdade, e que a pá
 ```
 
 Quem já resolveu o agendamento e quer aproveitar o frio da madrugada no mesmo passeio encontra o roteiro completo no nosso [guia do nascer do sol em Urubici](/nascer-do-sol-urubici), com o mar de nuvens visto do próprio Morro da Igreja. E pra organizar o resto da logística da viagem — como chegar, clima por estação e o que levar na mala — vale conferir o [guia prático de Urubici](/guia-pratico).
+
+Pra ver as outras atrações da serra e encaixar esse passeio no resto do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio. Depois da subida, uma refeição farta ajuda a espantar o frio — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. E pra decidir onde passar a noite antes ou depois da trilha, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região.

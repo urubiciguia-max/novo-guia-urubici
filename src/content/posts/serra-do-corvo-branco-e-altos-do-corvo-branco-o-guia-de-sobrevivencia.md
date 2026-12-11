@@ -105,4 +105,6 @@ Dentro do parque tem 5 mirantes, sendo 2 deles de vidro, suspensos sobre o câni
 }
 ```
 
+Depois de subir até o corte, uma refeição farta ajuda a espantar o frio — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região. E pra encaixar esse passeio com cachoeira, cânion e mirante no resto da viagem, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio.
+
 Pra fechar: se for organizar a logística completa da viagem — hospedagem, outras atrações, quando ir — o [guia prático de Urubici](/guia-pratico) tem essa visão geral. E se já estiver no roteiro de vários dias, o [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias) combina esse passeio com a Cascata do Avencal no mesmo turno, sem apertar o resto da viagem.

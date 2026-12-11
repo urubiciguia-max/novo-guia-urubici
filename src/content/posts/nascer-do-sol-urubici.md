@@ -91,5 +91,7 @@ Carro: é indispensável. Nenhum desses pontos tem transporte público disponív
 
 Esse amanhecer costuma ser só um dos momentos do roteiro — para organizar o resto dos dias em Urubici, com trilhas, cachoeiras e os outros mirantes da região, vale conferir o [guia definitivo de o que fazer em Urubici](/o-que-fazer).
 
+Depois de madrugar no frio, uma refeição farta ajuda a recuperar o ânimo — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra decidir onde passar a noite antes de sair tão cedo, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região, e o [guia prático de Urubici](/guia-pratico) cobre o resto da logística da viagem, como chegar e o que levar na mala.
+
 > [!DICA]
 > No inverno, as estradas de acesso aos mirantes podem formar gelo em trechos sombreados nas primeiras horas da manhã. Dirija com farol baixo nos trechos de neblina e reduza a velocidade nas curvas cegas.

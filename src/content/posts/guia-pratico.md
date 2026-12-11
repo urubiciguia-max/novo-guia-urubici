@@ -89,6 +89,8 @@ Esse é o ponto que mais trava quem chega sem se informar: **o Morro da Igreja e
 
 Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual trilha, qual mirante — fica pro [guia do que fazer em Urubici](/o-que-fazer).
 
+Pra matar a fome depois da trilha, o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções, e pra decidir onde dormir, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por perfil.
+
 ```affiliate-card
 {
   "layout": "vertical",

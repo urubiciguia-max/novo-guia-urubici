@@ -68,7 +68,7 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
 
 ## 7. O luxo de não fazer nada
 
-Às vezes o melhor programa de dia de chuva é não sair da pousada. Chalé com lareira, banheira de hidromassagem e café servido no quarto — vale encarar como parte da viagem, não como tempo perdido. Separamos as pousadas com esse perfil, incluindo as que têm hidromassagem e lareira no quarto, no [guia de onde ficar em Urubici](/onde-ficar-urubici).
+Às vezes o melhor programa de dia de chuva é não sair da pousada. Chalé com lareira, banheira de hidromassagem e café servido no quarto — vale encarar como parte da viagem, não como tempo perdido. Separamos as pousadas com esse perfil, incluindo as que têm hidromassagem e lareira no quarto, no [guia de onde ficar em Urubici](/onde-ficar).
 
 ```affiliate-card
 {
@@ -121,3 +121,5 @@ Na Praça Caetano Vieira de Souza, 50, no centro, o CIT é coberto, aquecido e v
 ## Qual programa escolher conforme o tempo
 
 Se a chuva for fraca e intermitente, a Cascata do Avencal e a Caverna do Rio dos Bugres continuam valendo a pena — são os dois programas com mais estrutura de proteção direta contra a água. Se for chuva forte e persistente o dia inteiro, foque em vinícola, café colonial e CIT: zero deslocamento por estrada de chão, zero exposição. E se o tempo fechar de vez, lembre que a pousada com lareira também é roteiro — não precisa forçar passeio pra aproveitar o dia.
+
+Pra outras dúvidas de logística — como chegar, o que levar na mala, como pagar as coisas — o [guia prático de Urubici](/guia-pratico) cobre o resto do planejamento da viagem.

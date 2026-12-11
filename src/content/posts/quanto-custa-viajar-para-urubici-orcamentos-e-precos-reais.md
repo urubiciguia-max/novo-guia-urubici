@@ -44,7 +44,7 @@ Antes de entrar em cada item, a régua geral: pra um casal, uma diária completa
 
 ## Hospedagem: quanto você vai gastar por noite
 
-Hospedagem é o item que mais varia em Urubici, porque a cidade tem de tudo — de camping simples a chalé com vista pra serra. Divido em três perfis reais, não em "econômico, médio, luxo" genérico que não corresponde ao que existe aqui.
+Hospedagem é o item que mais varia em Urubici, porque a cidade tem de tudo — de camping simples a chalé com vista pra serra. Divido em três perfis reais, não em "econômico, médio, luxo" genérico que não corresponde ao que existe aqui. Pra ver cada pousada com nome, endereço e faixa de diária real, o [guia completo de onde ficar em Urubici](/onde-ficar) detalha as opções por perfil.
 
 ### Econômico (hostel ou camping)
 
@@ -140,3 +140,5 @@ Três coisas realmente fazem diferença no orçamento, sem cortar o que torna a 
 - **Traga roupa térmica de casa.** Comprar casaco de frio de última hora em loja de turismo custa mais caro do que trazer o que você já tem — e Urubici é frio o suficiente pra isso pesar, mesmo fora do inverno.
 - **Inclua pelo menos uma atração gratuita de peso no roteiro.** O Morro da Igreja já é, por si só, uma das experiências mais marcantes da viagem — e não custa entrada. Cachoeira e mirante de acesso livre também existem, basta perguntar na pousada quais são os mais próximos da sua estadia.
 - **Evite fechar a viagem pra julho ou feriado prolongado se o orçamento for curto.** É quando hospedagem sobe mais, mesmo sem mudar nada no serviço oferecido. Meio de semana fora de alta temporada é onde a diferença de preço realmente aparece.
+
+Outros detalhes práticos da viagem — como chegar, documentos, agendamento do Morro da Igreja — estão reunidos no [guia prático de Urubici](/guia-pratico).

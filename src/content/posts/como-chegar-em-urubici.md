@@ -115,7 +115,7 @@ Se o seu dia de chegada já estiver com previsão de chuva ou neblina forte, nã
 
 ## Depois de chegar
 
-Com a rota resolvida, o resto do planejamento — o que levar na mala, como pagar as coisas, agendamento do Morro da Igreja — está no [guia prático completo](/guia-pratico). Pra fechar o roteiro, dá uma olhada em [onde comer](/onde-comer-urubici) e no [guia definitivo do que fazer](/o-que-fazer) na região.
+Com a rota resolvida, o resto do planejamento — o que levar na mala, como pagar as coisas, agendamento do Morro da Igreja — está no [guia prático completo](/guia-pratico). Pra fechar o roteiro, dá uma olhada em [onde comer](/onde-comer-urubici), no [guia completo de onde ficar em Urubici](/onde-ficar) pra já escolher a base da viagem, e no [guia definitivo do que fazer](/o-que-fazer) na região.
 
 ```affiliate-card
 {

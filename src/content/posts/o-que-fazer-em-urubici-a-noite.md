@@ -133,6 +133,8 @@ Sobre o que vestir: mesmo no verão, a temperatura cai bastante depois que o sol
 
 Depois de um jantar regado a vinho ou fondue, dirigir de volta por estrada de serra com neblina não é a forma mais tranquila de fechar a noite. Se o seu roteiro inclui o Château du Valle ou a La Man Bistrô, vale considerar ficar numa pousada mais perto do centro — você evita o trajeto mais longo no frio, de noite, depois de ter bebido alguma coisa.
 
+Veja mais opções de pousada perto do centro no [guia completo de onde ficar em Urubici](/onde-ficar).
+
 ```affiliate-card
 {
   "layout": "vertical",

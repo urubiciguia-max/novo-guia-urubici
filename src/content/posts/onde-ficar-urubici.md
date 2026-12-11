@@ -302,6 +302,8 @@ Pra primeira viagem ou família com criança, o centro (Urubici Park Hotel, Flor
 
 Fora da alta temporada (fora de junho a agosto e fora de feriados prolongados), reservar com 2 a 3 semanas de antecedência costuma ser suficiente. Nos fins de semana de julho — auge do frio e da procura — as pousadas mais charmeiras do centro e da área rural lotam bem antes; se o seu roteiro já está fechado nessa época, não deixe pra última hora. Detalhes sobre como chegar, o que levar na mala e outras dúvidas práticas da viagem estão no [guia prático de Urubici](/guia-pratico).
 
+Pra decidir quais passeios encaixar no roteiro antes de escolher a pousada certa, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de atração. E pra já planejar as refeições da estadia, o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre os restaurantes da região.
+
 ```affiliate-card
 {
   "layout": "horizontal",

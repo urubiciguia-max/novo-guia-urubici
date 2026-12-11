@@ -25,3 +25,27 @@ export const RESERVED_HUB_SLUGS = [
   'onde-comer-urubici',
   'onde-ficar',
 ] as const;
+
+/**
+ * Slugs de ARQUIVO de conteudo (src/content/posts/<slug>.md) cujo post e
+ * renderizado por uma hub page, mas cujo nome de arquivo NAO é igual ao
+ * slug da rota do hub em `RESERVED_HUB_SLUGS`.
+ *
+ * Caso real: `onde-ficar-urubici.md` (legacySlug `onde-ficar`, a URL
+ * original do WP) e o unico post do silo "Onde Ficar" -- quem renderiza ele
+ * e `src/pages/onde-ficar.astro` (que filtra por TAG, nao por slug de
+ * arquivo). Como o nome do arquivo e `onde-ficar-urubici` (diferente de
+ * `onde-ficar`), ele NAO caia no filtro de `RESERVED_HUB_SLUGS` -- e
+ * `[...slug].astro` gerava uma SEGUNDA rota em `/onde-ficar-urubici` com o
+ * MESMO conteudo de `/onde-ficar`, cada uma se autodeclarando
+ * `<link rel="canonical">` de si mesma (conteudo duplicado real pro Google).
+ *
+ * Por isso esses slugs de ARQUIVO entram aqui, numa lista separada de
+ * `RESERVED_HUB_SLUGS` (que sao slugs de ROTA) -- pra nao misturar os dois
+ * contratos. `src/pages/[...slug].astro` exclui ambas as listas do
+ * `getStaticPaths()`.
+ *
+ * NAO renomeia o arquivo pra `onde-ficar.md` de proposito: isso quebraria a
+ * convencao de `legacySlug` == nome do arquivo usada no resto do projeto.
+ */
+export const LEGACY_HUB_POST_SLUGS = ['onde-ficar-urubici'] as const;

@@ -71,7 +71,7 @@ A cerca de 5 km na mesma estrada que segue pra São Joaquim fica o **Sítio Arqu
 }
 ```
 
-À tarde, sem pressa, vale usar o tempo pra se instalar na pousada e já sentir o frio da serra antes do dia cheio de amanhã. Pra quem quer ficar perto justamente do Avencal, a [Pousada Jardim do Buda](/onde-ficar-urubici) fica na Estrada Geral Rio Capoeiras, a 3,8 km do centro e perto da cachoeira — boa opção de base pra quem prioriza os passeios do primeiro dia. O [guia completo de onde ficar em Urubici](/onde-ficar-urubici) tem as outras opções, por perfil de viagem.
+À tarde, sem pressa, vale usar o tempo pra se instalar na pousada e já sentir o frio da serra antes do dia cheio de amanhã. Pra quem quer ficar perto justamente do Avencal, a [Pousada Jardim do Buda](/onde-ficar) fica na Estrada Geral Rio Capoeiras, a 3,8 km do centro e perto da cachoeira — boa opção de base pra quem prioriza os passeios do primeiro dia. O [guia completo de onde ficar em Urubici](/onde-ficar) tem as outras opções, por perfil de viagem.
 
 ```affiliate-card
 {

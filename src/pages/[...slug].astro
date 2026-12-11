@@ -1,7 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import PostArticle from '../components/PostArticle.astro';
-import { RESERVED_HUB_SLUGS } from '../lib/reservedHubSlugs';
+import { RESERVED_HUB_SLUGS, LEGACY_HUB_POST_SLUGS } from '../lib/reservedHubSlugs';
 
 /**
  * Catch-all de posts — slug plano na raiz, sem prefixo de categoria (ex:
@@ -27,6 +27,12 @@ import { RESERVED_HUB_SLUGS } from '../lib/reservedHubSlugs';
  * inteiro (via `src/components/PostArticle.astro`), entao essa rota nunca
  * precisa competir por essa URL.
  *
+ * Alem disso, `LEGACY_HUB_POST_SLUGS` (mesmo arquivo) cobre o caso em que o
+ * slug do ARQUIVO de conteudo nao e igual ao slug da ROTA do hub (ex.:
+ * `onde-ficar-urubici.md` sendo renderizado em `/onde-ficar`) -- sem essa
+ * segunda lista, esse post gerava uma rota duplicada com conteudo idêntico
+ * e canonical proprio (bug real de SEO, confirmado em `dist/` antes do fix).
+ *
  * Gera paginas pra TODOS os outros posts, incluindo draft — e intencional
  * nesta fase de scaffold (so existe conteudo de exemplo, nada linkado de
  * verdade nas hub pages/nav, que ja filtram draft). Antes do go-live com
@@ -37,6 +43,7 @@ export async function getStaticPaths() {
   const posts = await getCollection('posts');
   return posts
     .filter((post) => !RESERVED_HUB_SLUGS.includes(post.slug as (typeof RESERVED_HUB_SLUGS)[number]))
+    .filter((post) => !LEGACY_HUB_POST_SLUGS.includes(post.slug as (typeof LEGACY_HUB_POST_SLUGS)[number]))
     .map((post) => ({
       params: { slug: post.slug },
       props: { post },

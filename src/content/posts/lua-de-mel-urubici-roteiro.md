@@ -46,6 +46,8 @@ Todo roteiro de lua de mel que cai na mão de quem vai pra Urubici costuma mistu
 
 Serve pra lua de mel, aniversário de casamento ou só uma viagem a dois sem motivo especial — a sequência não muda. A versão de 2 dias cobre o essencial (cachoeira, mirante, vinícola, uma noite de hospedagem romântica); a de 3 dias soma um fim de tarde de pôr do sol antes de pegar a estrada de volta. Nenhuma das duas exige preparo físico de trilha pesada — é passeio de carro entre pontos estruturados, não expedição.
 
+Se o casal quiser esticar a viagem com mais passeios além dessa sequência, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) reúne todas as atrações da serra, organizadas por tipo.
+
 ## Antes de ir: carro, distâncias e quando vir
 
 Carro de passeio comum resolve o trajeto inteiro deste roteiro — a serra sobe e desce bastante, mas isso não exige 4x4, só um motor que não sofra demais na subida. O [guia prático da viagem](/guia-pratico) já corrige esse mito com mais detalhe, inclusive sobre neblina e farol baixo. Quem vem de avião, o aeroporto mais próximo é o de Florianópolis (Hercílio Luz); os detalhes de rota, incluindo o trecho mais sinuoso, estão no [guia de como chegar em Urubici](/como-chegar-em-urubici).
@@ -115,7 +117,7 @@ Quem tiver um terceiro dia sobrando fecha a viagem com o Morro do Campestre, poi
 
 ## Onde ficar: a pousada certa pra casal
 
-Pra viagem a dois, três endereços já verificados se destacam pelo clima — descrição completa de cada um, incluindo mais opções de hospedagem, está no [guia completo de onde ficar em Urubici](/onde-ficar-urubici).
+Pra viagem a dois, três endereços já verificados se destacam pelo clima — descrição completa de cada um, incluindo mais opções de hospedagem, está no [guia completo de onde ficar em Urubici](/onde-ficar).
 
 ```affiliate-card
 {

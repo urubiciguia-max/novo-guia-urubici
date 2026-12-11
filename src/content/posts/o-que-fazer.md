@@ -104,7 +104,7 @@ Se quiser comparar distância, tempo e dificuldade de cada trilha num lugar só 
 
 ## Como organizar o seu roteiro
 
-Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocínio: durma perto dos passeios que mais te interessam pra não rodar a serra inteira todo dia, e separe pelo menos uma refeição campeira — é parte da experiência tanto quanto o mirante. Veja os restaurantes recomendados no [guia de onde comer em Urubici](/onde-comer-urubici).
+Com o que fazer decidido, falta encaixar hospedagem e comida no mesmo raciocínio: durma perto dos passeios que mais te interessam pra não rodar a serra inteira todo dia, e separe pelo menos uma refeição campeira — é parte da experiência tanto quanto o mirante. Veja os restaurantes recomendados no [guia de onde comer em Urubici](/onde-comer-urubici), e as opções de pousada por região e perfil de viagem no [guia completo de onde ficar em Urubici](/onde-ficar).
 
 ```affiliate-card
 {

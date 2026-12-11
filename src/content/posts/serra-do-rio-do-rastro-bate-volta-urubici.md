@@ -104,7 +104,7 @@ O clima no alto da serra muda rápido, mesmo em dia de sol em Urubici. Antes de 
 
 ## Onde ficar hospedado
 
-Pra esse passeio, a recomendação é simples: fique hospedado em Urubici e faça o bate-volta no mesmo dia, em vez de dormir em Bom Jardim da Serra. Urubici tem muito mais opção de pousada, restaurante e estrutura pro resto do roteiro, e a distância até o mirante não justifica trocar de base só por essa visita. Pra ver as opções reais de hospedagem na cidade, dá uma olhada no nosso [guia de onde ficar em Urubici](/onde-ficar-urubici).
+Pra esse passeio, a recomendação é simples: fique hospedado em Urubici e faça o bate-volta no mesmo dia, em vez de dormir em Bom Jardim da Serra. Urubici tem muito mais opção de pousada, restaurante e estrutura pro resto do roteiro, e a distância até o mirante não justifica trocar de base só por essa visita. Pra ver as opções reais de hospedagem na cidade, dá uma olhada no nosso [guia de onde ficar em Urubici](/onde-ficar).
 
 ```affiliate-card
 {
@@ -126,6 +126,8 @@ Pra esse passeio, a recomendação é simples: fique hospedado em Urubici e faç
 
 ## Como encaixar no roteiro
 
-Reserve um dia cheio só pra esse bate-volta — entre ida, tempo no mirante e volta, ele consome boa parte das horas de luz. Se você ainda está decidindo a rota pra chegar à cidade, o [guia de como chegar em Urubici](/como-chegar-em-urubici) explica a rota cênica pela mesma serra pra quem vem de fora. Pra fechar a base da viagem, veja as opções no [guia de onde ficar em Urubici](/onde-ficar-urubici), e pra organizar o resto dos dias, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) ajuda a distribuir os passeios sem sufoco.
+Reserve um dia cheio só pra esse bate-volta — entre ida, tempo no mirante e volta, ele consome boa parte das horas de luz. Se você ainda está decidindo a rota pra chegar à cidade, o [guia de como chegar em Urubici](/como-chegar-em-urubici) explica a rota cênica pela mesma serra pra quem vem de fora. Pra fechar a base da viagem, veja as opções no [guia de onde ficar em Urubici](/onde-ficar), e pra organizar o resto dos dias, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) ajuda a distribuir os passeios sem sufoco. Outras dúvidas práticas, como o que levar na mala e como pagar as coisas na serra, estão no [guia prático de Urubici](/guia-pratico).
+
+Depois de um dia inteiro de estrada, recuperar a energia com uma boa refeição também é parte do roteiro — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções.
 
 Quem gosta de outro programa de um dia inteiro com paredão e vista de tirar o fôlego também encontra isso dentro da própria Urubici, sem precisar sair da cidade — vale conferir o nosso [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).

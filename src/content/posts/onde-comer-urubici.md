@@ -274,6 +274,8 @@ Pra romance ou comemoração, a ordem de preferência é La Man Bistrô, Châtea
 
 Na alta temporada de inverno (junho a agosto) e em qualquer fim de semana, reserve com antecedência — os restaurantes menores, como a Casa Negra e a La Fondue Müller, têm poucas mesas e enchem rápido. Preste atenção nos dias de fechamento: a La Fondue Müller não abre aos domingos, a Casa Negra fecha segunda e terça, e o Château du Valle só funciona à noite. Pix é aceito em praticamente todo lugar — os detalhes de pagamento e outras dúvidas práticas de quem está chegando em Urubici pela primeira vez estão no [guia prático da viagem](/guia-pratico).
 
+Pra ver outras opções de pousada por perfil e região, o [guia completo de onde ficar em Urubici](/onde-ficar) cobre o resto da hospedagem.
+
 ```affiliate-card
 {
   "layout": "vertical",

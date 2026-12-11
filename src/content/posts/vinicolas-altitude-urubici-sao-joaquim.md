@@ -115,5 +115,7 @@ Cada tour completo, com degustação, costuma levar entre 1h30 e 2h30. Se o plan
 
 Pra fechar o restante do roteiro, confira o [guia prático da viagem](/guia-pratico) pra saber como chegar e se organizar na serra, e o [guia definitivo de o que fazer em Urubici](/o-que-fazer) pra intercalar o dia do vinho com trilha, cachoeira e cânion. Depois da degustação, nada melhor do que fechar o dia com uma boa refeição — veja as recomendações no [guia de onde comer em Urubici](/onde-comer-urubici).
 
+E se o seu roteiro incluir mais de uma vinícola, vale escolher bem a pousada antes — o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a decidir a base entre Urubici e São Joaquim.
+
 > [!DICA]
 > Reserve as vinícolas com pelo menos uma semana de antecedência na alta temporada (inverno e feriados prolongados). As mais procuradas, como Serra do Sol e Villa Francioni, trabalham com grupos pequenos e esgotam vaga rápido nesses períodos.

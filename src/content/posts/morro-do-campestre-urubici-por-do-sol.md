@@ -138,3 +138,5 @@ Pets costumam ser aceitos com guia ou coleira, mas como é propriedade particula
 ```
 
 O Morro do Campestre entra bem no fechamento de um dia de viagem — é o programa de fim de tarde do terceiro dia no nosso [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias). Pra organizar o resto da logística, clima por estação e o que levar na mala, o [guia prático de Urubici](/guia-pratico) cobre o que falta.
+
+Pra ver as outras atrações da serra e montar o restante do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio. Depois do pôr do sol, uma refeição mais robusta cai bem — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. E pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região.
