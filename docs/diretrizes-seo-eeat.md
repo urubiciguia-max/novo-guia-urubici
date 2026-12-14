@@ -89,6 +89,44 @@ Documento mais técnico, específico sobre AI Overviews/AI Mode do Google. Concl
 
 **Resumo em uma frase:** otimizar pra "AI search"/GEO é só continuar fazendo SEO de verdade (conteúdo original, preciso, estruturado) — qualquer "hack" específico de IA que não seja isso é, na melhor das hipóteses, perda de tempo.
 
+## SEO Semântico (regra obrigatória)
+Fonte: Regra ditada pelo Moises (2026-12-14), não um doc externo do Google — mas 100% compatível e complementar aos 3 docs já incorporados acima (reforça cobertura de tópico, intenção de busca e E-E-A-T).
+
+**Isso é regra, não sugestão.** Vale pra 100% dos artigos novos e pra toda revisão de artigo existente, sem exceção. Se qualquer item da checklist no fim desta seção falhar, o artigo **não está pronto pra publicação**.
+
+**Antes de escrever:**
+- Identificar a **entidade dominante** do artigo — o conceito central único que a página representa (nunca é "palavra-chave", é conceito — ex: não é "trilha urubici", é "Trilha do Espraiado").
+- Listar 8 a 15 **entidades relacionadas** (subtemas, sinônimos, conceitos adjacentes, perguntas que um especialista responderia) que devem aparecer naturalmente no texto.
+- Listar as **intenções de busca** que o artigo precisa satisfazer — informacional, comparativa, transacional, navegacional. Cobrir todas as plausíveis, não só a principal.
+
+**Ao escrever:**
+- Nunca otimizar por densidade de palavra-chave ou repetição de frase exata. Escrever pra significado e cobertura de tópico, com variação natural de linguagem.
+- Cobrir o tópico com profundidade real — contexto, exceções, comparações, dados concretos, exemplos — virar a referência mais completa disponível sobre a entidade dominante.
+- Estruturar H2/H3 como perguntas ou declarações diretas (facilita extração por buscadores e por IA — AI Overviews, ChatGPT, Perplexity, Gemini).
+- Responder a pergunta principal de cada seção já nas 1-2 primeiras frases do parágrafo; detalhamento vem depois.
+- Links internos com texto âncora descritivo pra entidades relacionadas — nunca "clique aqui".
+- Usar listas/tabelas/dados estruturados pra fatos comparáveis, quando fizer sentido.
+- Antecipar e responder variações/desdobramentos da pergunta principal — sinônimos de intenção, perguntas relacionadas mais longas/específicas, cenários hipotéticos, comparações. (O Google decompõe buscas em subconsultas e prioriza quem cobre consultas complexas, não só a pergunta óbvia.)
+
+**Sinais de confiança (E-E-A-T):**
+- Incluir evidência de experiência real — exemplo prático, dado próprio, caso, metodologia — sempre que possível. Nunca só teoria genérica.
+- Citar fontes confiáveis e atualizadas ao usar dado, estatística ou afirmação factual.
+- Sinalizar quando algo precisa de verificação de data/ano (ex: preço, horário de funcionamento, situação de estrada).
+
+**Dados estruturados e metadados:**
+- Pra cada artigo, sugerir o Schema.org apropriado (Article, FAQPage, HowTo, conforme o tipo de conteúdo).
+- H1 e meta description em linguagem natural centrada na entidade dominante — não só na palavra-chave exata.
+
+### Checklist de SEO Semântico (aplicar junto com a checklist geral acima, antes de publicar)
+- [ ] Entidade dominante clara nas primeiras 100 palavras.
+- [ ] Cobertura mais completa que a concorrência, incluindo as entidades relacionadas listadas.
+- [ ] Sem repetição artificial de palavra-chave.
+- [ ] Links internos pra conteúdo semanticamente relacionado, com âncora descritiva.
+- [ ] Seções respondem perguntas reais de forma direta (resposta nas 1-2 primeiras frases).
+- [ ] Cobre variações/desdobramentos da pergunta principal, não só a óbvia.
+- [ ] Dados estruturados (Schema.org) sugeridos pro tipo de conteúdo.
+- [ ] Demonstra experiência e confiabilidade (E-E-A-T) — não é só teoria genérica.
+
 ## Pendente / próximos links a incorporar
 - Qualquer doc específico de "spam policies", ou atualização futura que o Moises for mandar.
 
