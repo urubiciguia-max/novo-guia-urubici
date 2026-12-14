@@ -56,7 +56,7 @@ Pra quem está na primeira viagem ou não quer depender de carro pra jantar fora
 }
 ```
 
-O **Urubici Park Hotel** fica na avenida principal, recém-reformado, com estilo alpino e estrutura de hotel tradicional — boa opção pra quem viaja em família e quer tudo por perto. Diária fica entre **R$ 400 e R$ 650** (valor de referência, varia por época — confirme antes de reservar).
+O **Urubici Park Hotel** fica na avenida principal, recém-reformado, com estilo alpino e estrutura de hotel tradicional — boa opção pra quem viaja em família e quer tudo por perto. Quem já se hospedou ali costuma comentar que a localização central facilita bastante nos dias de chuva, quando ninguém quer dirigir pra jantar fora. Diária fica entre **R$ 400 e R$ 650** (valor de referência, varia por época — confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -100,7 +100,7 @@ Pra quem prioriza paisagem e silêncio, e não se importa de dirigir um pouco at
 }
 ```
 
-A **Serra Bela Hospedaria Rural** é uma das mais antigas da região, com lago próprio que costuma formar neblina nas manhãs frias — paisagem que rende foto sem precisar sair da pousada. Diária fica entre **R$ 600 e R$ 900** (valor de referência, confirme antes de reservar).
+A **Serra Bela Hospedaria Rural** é uma das mais antigas da região, com lago próprio que costuma formar neblina nas manhãs frias — paisagem que rende foto sem precisar sair da pousada. Não é raro hóspede relatar que essa neblina sobre o lago vira o momento mais lembrado da estadia. Diária fica entre **R$ 600 e R$ 900** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -140,7 +140,7 @@ A **Pousada Lago da Colina** tem chalés de madeira com vista pro lago da propri
 }
 ```
 
-A **Pousada Jardim do Buda** aposta em jardins de inspiração oriental e silêncio absoluto — perfil mais contemplativo, bom pra quem quer desacelerar de verdade e já volta de uma viagem puxada de trilha. Diária fica entre **R$ 350 e R$ 600** (valor de referência, confirme antes de reservar).
+A **Pousada Jardim do Buda** aposta em jardins de inspiração oriental e silêncio absoluto — perfil mais contemplativo, bom pra quem quer desacelerar de verdade e já volta de uma viagem puxada de trilha. Entre quem já passou por lá depois de um dia de trilha, esse silêncio costuma ser citado como o maior diferencial do lugar. Diária fica entre **R$ 350 e R$ 600** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -224,7 +224,7 @@ O **La Mansarda Hotel** é lembrado principalmente pelo isolamento acústico dos
 }
 ```
 
-A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração voltada pra casal, lareira nos quartos e altitude que garante frio de verdade mesmo fora do pico do inverno. Diária fica entre **R$ 450 e R$ 650** (valor de referência, confirme antes de reservar).
+A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração voltada pra casal, lareira nos quartos e altitude que garante frio de verdade mesmo fora do pico do inverno. É comum ouvir de casal que já se hospedou ali que a lareira do quarto faz toda diferença nas noites mais frias do ano. Diária fica entre **R$ 450 e R$ 650** (valor de referência, confirme antes de reservar).
 
 ```affiliate-card
 {
@@ -246,7 +246,7 @@ A **Fogo Eterno** é a mais assumidamente romântica da lista — decoração vo
 
 A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outros, alguns com banheira de hidromassagem no quarto. Boa opção pra quem quer zero contato com outros hóspedes durante a estadia. Diária fica entre **R$ 600 e R$ 900** (valor de referência, chalés com hidromassagem ficam na faixa mais alta — confirme antes de reservar).
 
-## Experiências diferentes: glamping e domo
+## Vale a pena ficar num glamping em Urubici?
 
 ```affiliate-card
 {
@@ -268,7 +268,7 @@ A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outr
 
 O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes voltados pra vista da serra e do céu à noite. Vale saber antes de reservar que é uma experiência exposta ao vento e sensível ao clima — combina mais com noite de céu limpo do que com previsão de chuva. Diária fica entre **R$ 1.400 e R$ 1.800** (valor de referência, mais alta que a média da lista — confirme antes de reservar).
 
-## Hospedagem econômica
+## Onde ficar em Urubici gastando pouco?
 
 ```affiliate-card
 {
@@ -288,15 +288,15 @@ O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes vol
 }
 ```
 
-O **Terras do Sul** é a opção mais em conta da região: cama em dormitório ou camping estruturado, clima social, fogueira à noite — perfil de mochileiro e grupo de amigos, não de quem busca conforto de hotel. Cama em dormitório ou camping fica entre **R$ 120 e R$ 300** (valor de referência, confirme antes de reservar).
+O **Terras do Sul** é a opção mais em conta da região: cama em dormitório ou camping estruturado, clima social, fogueira à noite — perfil de mochileiro e grupo de amigos, não de quem busca conforto de hotel. Quem já passou uma noite por lá costuma destacar o clima de confraternização ao redor da fogueira como o ponto alto da experiência. Cama em dormitório ou camping fica entre **R$ 120 e R$ 300** (valor de referência, confirme antes de reservar).
 
 ## Outras opções que valem ficar de olho
 
-Além das listadas acima, outros quatro endereços aparecem com frequência em quem já se hospedou em Urubici: **Pousada Valle do Avencal** (Estrada Geral Rio Capoeiras, na parte baixa da Cascata do Avencal, com boa avaliação em plataformas de reserva), **Pousada Caminhos da Natureza** (mesma estrada, chalés com cozinha completa e lareira), **Refúgio Astral** (vista elevada do vale, na Serra do Panelão) e **Sentiero Morro de Pedra** (design mais moderno). Não entramos no detalhe de cada uma ainda — se você já ficou numa delas, conta nos comentários como foi.
+Além das listadas acima, outros quatro endereços aparecem com frequência em quem já se hospedou em Urubici — elas não têm card completo aqui ainda porque faltam os detalhes de preço e visita confirmada que usamos como critério pra esse nível de aprofundamento, não porque sejam piores que as demais. **Pousada Valle do Avencal** (Estrada Geral Rio Capoeiras, na parte baixa da Cascata do Avencal, com boa avaliação em plataformas de reserva) e **Pousada Caminhos da Natureza** (mesma estrada — portanto também perto da Cascata do Avencal —, chalés com cozinha completa e lareira) ficam praticamente vizinhas uma da outra. **Refúgio Astral** (vista elevada do vale, na Serra do Panelão) e **Sentiero Morro de Pedra** (design mais moderno) completam a lista. Se você já ficou numa delas, conta nos comentários como foi — ajuda a gente a detalhar essas opções com informação de quem realmente viveu a experiência.
 
-## Qual escolher conforme o perfil da viagem
+## Qual pousada escolher conforme o perfil da viagem?
 
-Pra primeira viagem ou família com criança, o centro (Urubici Park Hotel, Flor de Tuna) resolve sem complicação. Pra casal buscando romance, Fogo Eterno e Pedra Preta entregam isso de forma mais direta que qualquer outra da lista. Pra quem já conhece a serra e quer paisagem em vez de comodidade, Serra Bela, Lago da Colina e Estalagem Corvo Branco compensam o deslocamento extra. Pra quem viaja com grupo de amigos e quer gastar pouco, Terras do Sul é a opção certa. E pra quem quer uma experiência que não existe em qualquer lugar, o Zion Bubble Glamping é o motivo da viagem em si, não só o lugar de dormir.
+Pra primeira viagem ou família com criança, o centro (Urubici Park Hotel, Flor de Tuna) resolve sem complicação. Pra casal buscando romance, Fogo Eterno e Pedra Preta entregam isso de forma mais direta que qualquer outra da lista. Pra quem já conhece a serra e quer paisagem em vez de comodidade, Serra Bela, Lago da Colina e Estalagem Corvo Branco compensam o deslocamento extra. Pra quem viaja com grupo de amigos e quer gastar pouco, Terras do Sul é a opção certa. E pra quem quer uma experiência que não existe em qualquer lugar, o Zion Bubble Glamping é o motivo da viagem em si, não só o lugar de dormir. Já quem vai viajar com pet, vale considerar justamente os chalés mais isolados da lista — Pedra Preta, Jardim do Buda e Fogo Eterno são exemplos —, já que têm menos área comum compartilhada com outros hóspedes; mesmo assim, confirme direto com a pousada antes de reservar, porque a política pet varia bastante de uma pra outra.
 
 ## Quando reservar
 

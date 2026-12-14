@@ -142,7 +142,7 @@ O **Império Café e Bistrô** (Av. Adolfo Konder, 2575) serve café da manhã e
 }
 ```
 
-A **Quinta das Bromélias** (Felicíssimo Rodrigues Sobrinho, 923) tem uma criação própria que vale a visita por si só: cuscuz de pinhão com calabresa, palmito, azeitona preta e queijos, servido com entrecot grelhado. Prato individual fica entre **R$ 85 e R$ 140** (valor de referência, confirme no cardápio).
+A **Quinta das Bromélias** (Felicíssimo Rodrigues Sobrinho, 923) tem uma criação própria que vale a visita por si só: cuscuz de pinhão com calabresa, palmito, azeitona preta e queijo serrano, servido com entrecot grelhado. Prato individual fica entre **R$ 85 e R$ 140** (valor de referência, confirme no cardápio).
 
 ```affiliate-card
 {
@@ -158,7 +158,7 @@ A **Quinta das Bromélias** (Felicíssimo Rodrigues Sobrinho, 923) tem uma cria�
 
 O **Manali Bistrô** mistura hambúrguer artesanal feito na churrasqueira com massas, risotos e truta — um meio-termo entre bistrô e gastropub, com cerveja artesanal na carta. Hambúrgueres e sanduíches ficam entre **R$ 25 e R$ 52** (valor de referência, confirme no cardápio).
 
-## Pizza em Urubici
+## Onde comer a melhor pizza em Urubici?
 
 ```affiliate-card
 {
@@ -180,7 +180,7 @@ Depois de uma manhã de trilha, ninguém quer esperar meia hora por prato à la 
 
 O próprio **Império Café e Bistrô** vira opção de almoço rápido, com o mesmo buffet já citado acima. A **Churrascaria Tradição** (Av. Adolfo Konder, 2310, com uma segunda unidade na SC-370, km 79, em Santo Antônio) trabalha com buffet por peso, livre e rodízio de carnes — entre **R$ 40 e R$ 68 por pessoa** (valor de referência, confirme no local) — a opção mais em conta pra grupo grande com fome de verdade.
 
-## Cerveja artesanal e vida noturna
+## Onde beber uma cerveja boa depois da trilha?
 
 Depois do jantar, estes endereços concentram a vida noturna mais informal da cidade.
 
@@ -226,7 +226,7 @@ Já o **Rota 370** (SC-370) é hamburgueria e parrilla com música ao vivo nos f
 
 O **Moon Gastrobar** é a opção mais "balada" da lista: drinks autorais, petiscos de boteco e karaokê num salão com decoração neon. Os drinks autorais ficam entre **R$ 14 e R$ 40** (valor de referência, confirme no cardápio).
 
-## Café da manhã, padaria e paradas na estrada
+## Onde tomar café da manhã em Urubici?
 
 Pra quem está hospedado sem café da manhã incluso, ou só quer um lanche no meio do passeio, a **Taipa Café** (Av. Adolfo Konder, 53) é a padaria mais citada do centro — pão artesanal, café coado e um movimento constante desde as 7h até as 20h. Se o que você quer é o ritual completo de mesa farta — torta, geleia caseira, fogão a lenha —, isso é café colonial, não padaria: o [guia de café colonial em Urubici](/melhor-cafe-colonial-urubici) separa 4 endereços reais conforme a parte do roteiro em que você está.
 

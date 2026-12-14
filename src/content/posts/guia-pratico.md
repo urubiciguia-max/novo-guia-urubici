@@ -47,7 +47,25 @@ Dentro de fazendas, RPPNs e acessos a cânions específicos (parte dos passeios 
 
 Se você vem de avião, o aeroporto mais próximo é o de Florianópolis (Hercílio Luz); dali, o trajeto é de carro — alugar com antecedência evita ficar na mão, porque a oferta de locadoras na própria Urubici é pequena.
 
-## Clima por estação e o que levar na mala
+```affiliate-card
+{
+  "layout": "horizontal",
+  "image": "./urubici-aluguel-carro.jpg",
+  "imageAlt": "Carro hatch popular, modelo comum de aluguel no Brasil",
+  "badgeIcon": "carro",
+  "badgeText": "Pra Vir de Avião",
+  "title": "Compare Preços de Aluguel de Carro",
+  "button1Text": "Comparar Preços",
+  "button1Url": "https://kayak.stay22.com/guiadeurubici/4ZQ3pQl8I4",
+  "button1Color": "green",
+  "button1Provider": "kayak",
+  "button2Text": "",
+  "button2Url": "",
+  "tip": "Chegando pelo aeroporto de Florianópolis, alugar com antecedência evita ficar na mão — a oferta de locadoras na própria Urubici é pequena."
+}
+```
+
+## Que roupa levar pra Urubici em cada estação do ano?
 
 Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da mala: aqui o que define o que você vai vestir não é só "verão ou inverno", é a diferença de temperatura entre o dia e a noite, que é grande em qualquer mês do ano.
 
@@ -82,6 +100,8 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
 Pix é aceito na maioria dos lugares — pousada, restaurante, loja de artesanato no centro. Mesmo assim, vale guardar uma reserva em dinheiro (algo como R$ 100 a R$ 200): barraca de produtor rural, pedágio de acesso a algumas fazendas e pontos mais afastados do centro às vezes ainda só operam em espécie, e caixa eletrônico na área rural não existe.
 
 Sobre internet: no centro da cidade o sinal é bom, com 4G e, dependendo da operadora, já com 5G também. O problema é fora do perímetro urbano — dentro de cânions, na base de cachoeiras e em trechos isolados de serra o sinal cai ou some por completo, inclusive pra ligação de voz. Antes de saír do centro pra qualquer trilha ou mirante, baixe o mapa offline (o Google Maps tem a opção) e avise alguém do seu roteiro do dia e horário estimado de volta.
+
+Isso vale também pra emergência: SAMU (192), Bombeiros (193) e Polícia (190) são números que funcionam em qualquer lugar do Brasil, mas uma ligação só completa se tiver sinal — e, como vimos, é exatamente nesses trechos isolados que o sinal pode não chegar. Por isso avisar alguém do roteiro e do horário de volta antes de sair do centro não é só precaução, é a rede de segurança que realmente funciona quando não dá pra contar com uma chamada no meio do mato.
 
 ## Como agendar a visita ao Morro da Igreja e à Pedra Furada
 

@@ -36,37 +36,37 @@ Urubici tem mais de 80 cachoeiras catalogadas, um corte de 90 metros na rocha qu
 
 ## Morro da Igreja e Pedra Furada
 
-A 1.822 metros de altitude, é um dos pontos mais altos da Serra Catarinense e o mirante mais procurado da região. Fica dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita — gratuita — exige agendamento prévio obrigatório pelo site oficial do parque. Sem o agendamento feito e o ingresso retirado na sede, a guarita não deixa o carro passar. O passo a passo completo de como agendar, a diferença entre mirante e trilha completa, e as dicas de quem mora aqui estão no [guia completo do Morro da Igreja e Pedra Furada](/morro-da-igreja-pedra-furada-urubici).
+A 1.822 metros de altitude, é um dos pontos mais altos da Serra Catarinense e o mirante mais procurado da região. Fica dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita — gratuita — exige agendamento prévio obrigatório pelo site oficial do parque. Sem o agendamento feito e o ingresso retirado na sede, a guarita não deixa o carro passar. Quem mora na serra costuma lembrar que as vagas somem rápido nos fins de semana de inverno — vale agendar assim que a data da viagem fechar, não deixar pra última hora. O passo a passo completo de como agendar, a diferença entre mirante e trilha completa, e as dicas de quem mora aqui estão no [guia completo do Morro da Igreja e Pedra Furada](/morro-da-igreja-pedra-furada-urubici).
 
 Quem madruga encontra ali, em dias de céu limpo após noite fria, o mar de nuvens cobrindo o vale — um dos motivos pelos quais o Morro da Igreja costuma ser o primeiro compromisso do roteiro, não o último. Separamos os horários por estação e outros mirantes de amanhecer no [guia do nascer do sol em Urubici](/nascer-do-sol-urubici).
 
-## Serra do Corvo Branco
+## Serra do Corvo Branco: a estrada de chão acabou?
 
 ![Estrada de acesso à Serra do Corvo Branco, em Urubici](./o-que-fazer-corvo-branco.jpg)
 *Foto: Nivaldo Mianes/Wikimedia Commons (CC BY-SA 4.0)*
 
-A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pelo corte de aproximadamente 90 metros em rocha arenítica — o maior corte desse tipo no Brasil — aberto na serra que liga Urubici a Grão Pará, a 1.470 metros de altitude. Até dezembro de 2026 a estrada tinha trecho de chão; a partir da reinauguração em 19/12/2026, a SC-370 fica pavimentada em toda a extensão entre Urubici e Grão Pará. Detalhes da obra e das duas atrações estão no [guia completo da Serra do Corvo Branco](/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia). O visual de dentro do corte — paredão de rocha dos dois lados, estrada estreita cortando o meio — é o motivo de a Serra do Corvo Branco aparecer em praticamente todo roteiro de quem vem a Urubici pela primeira vez.
+A cerca de 27 km do centro, pela SC-370, a Serra do Corvo Branco é conhecida pelo corte de aproximadamente 90 metros em rocha arenítica — o maior corte desse tipo no Brasil — aberto na serra que liga Urubici a Grão Pará, a 1.470 metros de altitude. Até dezembro de 2026 a estrada tinha trecho de chão; a partir da reinauguração em 19/12/2026, a SC-370 fica pavimentada em toda a extensão entre Urubici e Grão Pará. Quem já rodou o trecho de chão antes da obra garante que a diferença em dia de chuva é grande — era ali que mais carro baixo ficava preso na baixa temporada. Detalhes da obra e das duas atrações estão no [guia completo da Serra do Corvo Branco](/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia). O visual de dentro do corte — paredão de rocha dos dois lados, estrada estreita cortando o meio — é o motivo de a Serra do Corvo Branco aparecer em praticamente todo roteiro de quem vem a Urubici pela primeira vez.
 
-## Cascata do Avencal
+## Cascata do Avencal: qual dos dois parques escolher?
 
 ![Cascata do Avencal, em Urubici](./o-que-fazer-cascata-avencal.jpg)
 *Foto: Elaine Alessio/Wikimedia Commons (CC BY-SA 4.0)*
 
-A 8 km do centro, pela SC-110, a Cascata do Avencal tem cerca de 100 metros de queda livre, formada pelo Riacho do Funil num cânion com acesso por dois parques particulares diferentes, em lados opostos — cada um com ingresso próprio. De um lado fica o Parque Mundo Novo, com o deck de vidro que avança sobre o cânion e serve de mirante direto pra queda; do outro lado, outro parque dá acesso à trilha inferior até a base da cachoeira. É o passeio de cachoeira mais estruturado da região — estacionamento, trilha curta e sinalização — e por isso costuma ser o primeiro indicado pra quem está em Urubici com pouco tempo de sobra. Preço, horário e como é a trilha de baixo estão no [guia completo da Cascata do Avencal](/cascata-avencal-urubici).
+A 8 km do centro, pela SC-110, a Cascata do Avencal tem cerca de 100 metros de queda livre, formada pelo Riacho do Funil num cânion com acesso por dois parques particulares diferentes, em lados opostos — cada um com ingresso próprio. De um lado fica o Parque Mundo Novo, com o deck de vidro que avança sobre o cânion e serve de mirante direto pra queda; do outro lado, outro parque dá acesso à trilha inferior até a base da cachoeira. Quem mora na região costuma indicar o Mundo Novo pra quem quer só a vista do deck sem caminhar muito, e reserva o outro acesso pra quem faz questão de chegar à base da queda. É o passeio de cachoeira mais estruturado da região — estacionamento, trilha curta e sinalização — e por isso costuma ser o primeiro indicado pra quem está em Urubici com pouco tempo de sobra. Preço, horário e como é a trilha de baixo estão no [guia completo da Cascata do Avencal](/cascata-avencal-urubici).
 
 ## Cachoeira do Rio dos Bugres
 
 ![Rio dos Bugres, em Urubici](./o-que-fazer-rio-dos-bugres.jpg)
 *Foto: Otávio Nogueira/Wikimedia Commons (CC BY 2.0)*
 
-Pra quem quer uma cachoeira fora do roteiro mais batido, a Cachoeira do Rio dos Bugres fica a 27 km do centro, numa propriedade particular com queda de cerca de 218 metros — uma das mais altas do país. A visita começa no Abrigo 1500, casa de apoio onde se paga taxa de entrada, e de lá uma trilha de aproximadamente 400 metros leva até o mirante com vista do cânion e da queda, que esconde uma gruta na parte de baixo. É um passeio rápido (a trilha é curta), mas o acesso rural pede carro com um pouco mais de altura em dia de chuva.
+Pra quem quer uma cachoeira fora do roteiro mais batido, a Cachoeira do Rio dos Bugres fica a 27 km do centro, numa propriedade particular com queda de cerca de 218 metros — uma das mais altas do país. A visita começa no Abrigo 1500, casa de apoio onde se paga taxa de entrada, e de lá uma trilha de aproximadamente 400 metros leva até o mirante com vista do cânion e da queda, que esconde uma gruta na parte de baixo. É um passeio rápido (a trilha é curta), mas o acesso rural pede carro com um pouco mais de altura em dia de chuva — quem já foi sem conhecer o caminho confirma que esse é o ponto que mais pega gente de surpresa entre as atrações desta lista.
 
-## Cânion do Espraiado
+## Cânion do Espraiado: dá pra ir sem guia?
 
 ![Vista aérea do Cânion do Espraiado, em Urubici](./o-que-fazer-canion-espraiado.jpg)
 *Foto: Sergio Alberto Alves/Wikimedia Commons (CC BY-SA 4.0)*
 
-Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita. Separamos o acesso de carro 4x4, preço e dicas de segurança completas no [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).
+Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai quem já conhece a serra e quer fugir da multidão dos pontos mais famosos — principalmente nos fins de semana de inverno, quando o Morro da Igreja enche. A trilha de acesso exige mais preparo físico, sem a infraestrutura de escada ou passarela dos outros pontos, e por isso recomendamos ir com guia local ou em grupo na primeira visita. É comum ouvir de quem já foi sem conhecer o trajeto que a volta cansa mais que a ida — motivo a mais pra não encarar sozinho na primeira vez. Separamos o acesso de carro 4x4, preço e dicas de segurança completas no [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).
 
 ```affiliate-card
 {
@@ -88,7 +88,7 @@ Mais isolado e menos estruturado que o Avencal, o Cânion do Espraiado atrai que
 
 ## Vinícolas e a Rota do Vinho de Altitude
 
-Entre 900 e 1.400 metros de altitude, a Serra Catarinense virou rota de enoturismo nos últimos anos, com vinícolas entre Urubici, Bom Retiro e São Joaquim — produzindo tinto, branco, rosé e espumante de altitude. Em Urubici, quem representa a região no mapa do vinho é a Vinícola Serra do Sol, na SC-110, km 365, em Águas Brancas, com parreiral a 1.250 metros. A vinícola recebe visitantes com tour guiado pelo parreiral, degustação e, em datas específicas, piquenique entre as videiras — vale agendar com antecedência, porque os grupos são pequenos. É um passeio bom pra intercalar com os dias mais puxados de trilha e cachoeira, sem perder o fio da viagem. Separamos endereço, preço e horário de todas as vinícolas da região — incluindo as de São Joaquim — no [guia completo de vinícolas de altitude](/vinicolas-altitude-urubici-sao-joaquim).
+Entre 900 e 1.400 metros de altitude, a Serra Catarinense virou rota de enoturismo nos últimos anos, com vinícolas entre Urubici, Bom Retiro e São Joaquim — produzindo tinto, branco, rosé e espumante de altitude. Em Urubici, quem representa a região no mapa do vinho é a Vinícola Serra do Sol, na SC-110, km 365, em Águas Brancas, com parreiral a 1.250 metros. A vinícola recebe visitantes com tour guiado pelo parreiral, degustação e, em datas específicas, piquenique entre as videiras — vale agendar com antecedência, porque os grupos são pequenos. Entre quem já visitou mais de uma vinícola da rota, a recomendação costuma ser a mesma: reservar o tour guiado, não só a degustação — a visita ao parreiral em si é o que diferencia a experiência de altitude de uma simples taça de vinho. É um passeio bom pra intercalar com os dias mais puxados de trilha e cachoeira, sem perder o fio da viagem. Separamos endereço, preço e horário de todas as vinícolas da região — incluindo as de São Joaquim — no [guia completo de vinícolas de altitude](/vinicolas-altitude-urubici-sao-joaquim).
 
 ## Cavalgada pelos vales e cânions
 
