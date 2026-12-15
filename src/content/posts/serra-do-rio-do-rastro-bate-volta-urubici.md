@@ -23,6 +23,10 @@ faq:
     answer: 'Pra neblina, a janela mais recomendada é entre 11h e 15h — de manhã ela costuma estar mais presente e tende a abrir depois das 9h-11h. Pra lotação, ir em dia de semana é bom senso, já que o estacionamento do mirante é limitado e enche mais rápido em fim de semana. De vez em quando há eventos automobilísticos pontuais na serra com fechamento programado, então vale checar o canal oficial do município antes de ir, principalmente se a viagem cair num fim de semana.'
   - question: Preciso de SUV ou carro 1.6+ pra fazer o passeio?
     answer: 'Não precisa — isso é um mito comum sobre a Serra do Rio do Rastro. A SC-390 é totalmente asfaltada e carro popular sobe sem problema, confirmado por relatos de viajantes comuns e até de quem faz o trajeto de moto. Um motor um pouco mais forte ajuda nas ultrapassagens em dia de movimento, nas curvas fechadas, mas não é exigência pra completar o passeio.'
+  - question: Quanto tempo leva a parada no mirante da Serra do Rio do Rastro?
+    answer: 'Não existe um tempo fixo, mas a maioria dos visitantes fica entre 30 minutos e 1 hora no mirante clássico — o suficiente pra fotos, uma caminhada curta e observar o paredão de ângulos diferentes. Quem decide visitar também o Mirante Serra Parque, bem ao lado, costuma somar mais 30 a 45 minutos à parada.'
+  - question: Dá pra combinar esse bate-volta com outro passeio no mesmo dia?
+    answer: 'Não é recomendado. Só a estrada de ida e volta já consome cerca de 3h30, fora o tempo parado no mirante — tentar emendar outro passeio de um dia inteiro, como uma trilha ou o Cânion do Espraiado, deixa a viagem corrida e cansativa. O ideal é reservar um dia só pra esse bate-volta e deixar o outro passeio grande pra outro dia do roteiro.'
 relatedSlugs:
   - como-chegar-em-urubici
   - onde-ficar-urubici
@@ -41,6 +45,16 @@ Se você ainda está decidindo a rota pra CHEGAR em Urubici e pensando em subir 
 
 Vale, e é um dos passeios de um dia inteiro que mais vale a pena de Urubici — mas exige disposição pra dirigir boa parte do dia só de ida e volta. O mirante fica a cerca de 1.460 metros de altitude, com uma vista de tirar o fôlego sobre o paredão da serra. Se o seu roteiro já está cheio de trilha ou cachoeira no mesmo dia, pense duas vezes antes de encaixar esse passeio também — ele consome a maior parte de um dia de viagem.
 
+| O que você precisa saber | Resposta rápida |
+|---|---|
+| Distância saindo de Urubici | ~80 km (SC-110 → São Joaquim → Bom Jardim da Serra → SC-390) |
+| Tempo de carro (só ida) | ~1h45, sem contar paradas |
+| Altitude do mirante | ~1.460 m |
+| Entrada no mirante clássico | Gratuita |
+| Precisa de SUV ou 4x4? | Não — pista 100% asfaltada |
+| Melhor horário pra fugir da neblina | Entre 11h e 15h |
+| Tempo médio de parada no mirante | 30 min a 1h |
+
 ## Como chegar da Urubici até o mirante
 
 O trajeto mais comum é pela **SC-110 até São Joaquim**, seguindo depois por **Bom Jardim da Serra** e entrando na **SC-390** até o mirante. No total são aproximadamente **80 km e 1h45 de carro**, sem contar paradas — dá pra fazer ida e volta no mesmo dia com tranquilidade, desde que você saia com tempo de sobra.
@@ -48,6 +62,8 @@ O trajeto mais comum é pela **SC-110 até São Joaquim**, seguindo depois por *
 O mirante clássico, o do cartão-postal que todo mundo já viu em foto, é **gratuito** e fica na SC-390, entre Bom Jardim da Serra e Lauro Müller. Tem estacionamento (pequeno, então chegar mais cedo ajuda a conseguir vaga), banheiro público e um posto da polícia rodoviária. É esse o destino principal do bate-volta.
 
 Separado dele, bem próximo, existe um atrativo particular chamado **Mirante Serra Parque**, pago (hoje em torno de R$ 30 por pessoa, valor que pode mudar — confirme antes de ir), com decks e balanços de vista pro Cânion da Ronda. É um extra opcional, não o mirante principal — vale a visita se der tempo, mas não é obrigatório pra quem só quer ver a serra.
+
+Não existe cronômetro oficial, mas a maioria dos visitantes fica entre 30 minutos e 1 hora no mirante clássico — tempo suficiente pra fotos, uma caminhada curta pelo deck de observação e pra ver o paredão por ângulos diferentes. Quem decide incluir o Mirante Serra Parque na mesma parada costuma somar mais 30 a 45 minutos.
 
 Sobre o carro: não precisa de SUV nem de motor 1.6+. A SC-390 é toda asfaltada e carro popular sobe sem complicação — a recomendação de 4x4 que você vê por aí é mais exagero do que necessidade real. Um motor um pouco mais forte só ajuda nas ultrapassagens das curvas fechadas em dia de movimento.
 
@@ -130,4 +146,4 @@ Reserve um dia cheio só pra esse bate-volta — entre ida, tempo no mirante e v
 
 Depois de um dia inteiro de estrada, recuperar a energia com uma boa refeição também é parte do roteiro — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções.
 
-Quem gosta de outro programa de um dia inteiro com paredão e vista de tirar o fôlego também encontra isso dentro da própria Urubici, sem precisar sair da cidade — vale conferir o nosso [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).
+Dá pra combinar esse bate-volta com outro passeio grande no mesmo dia? Não é recomendado. Só a estrada de ida e volta já soma cerca de 3h30, fora o tempo parado no mirante — tentar emendar outro passeio de um dia inteiro deixa a viagem corrida e tira o prazer da vista. Melhor separar um dia só pra isso e guardar o outro programa de peso pra outro dia do roteiro. Quem gosta de um programa com paredão e vista de tirar o fôlego também encontra isso dentro da própria Urubici, sem precisar sair da cidade — vale conferir o nosso [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).

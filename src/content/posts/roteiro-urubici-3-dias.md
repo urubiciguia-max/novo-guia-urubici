@@ -23,6 +23,8 @@ faq:
     answer: 'Não, pra nenhuma das atrações citadas aqui. A estrada principal até o Avencal e até o Morro da Igreja é asfaltada ou bem cuidada, e a Serra do Corvo Branco fica pavimentada em toda a extensão a partir de 19/12/2026 — antes dessa data, o trecho final de acesso ao mirante dos cânions tinha partes de chão, e um carro um pouco mais alto ajudava em dia de chuva forte. A única ressalva que continua valendo é o acesso ao Morro do Campestre, que tem trecho de estrada de chão (com tratamento anti-pó).'
   - question: Preciso agendar alguma coisa antes de viajar?
     answer: 'Sim, uma: o Morro da Igreja e a Pedra Furada exigem agendamento prévio obrigatório pelo site do ICMBio, mesmo sendo passeio gratuito — sem isso, a guarita não deixa o carro passar. O passo a passo completo está no guia prático. As outras atrações do roteiro (Avencal, Corvo Branco, Véu de Noiva, Campestre) são de acesso livre na hora, sem reserva prévia.'
+  - question: Dá pra esticar esse roteiro pra 4 ou 5 dias em Urubici?
+    answer: 'Dá, e sobra passeio novo pra não repetir nada do que já foi visto nos 3 primeiros dias. O quarto e o quinto dia costumam entrar com o Cânion do Espraiado, cavalgada, vinícola de altitude ou um bate-volta até o mirante clássico da Serra do Rio do Rastro — esse último consome boa parte das horas de luz sozinho, então reserve um dia só pra ele, sem tentar encaixar outro passeio no mesmo turno.'
 relatedSlugs:
   - guia-pratico
   - o-que-fazer
@@ -36,7 +38,7 @@ ctaComentarios: |-
 legacySlug: roteiro-urubici-3-dias
 ---
 
-Quem me pergunta "dá pra ver Urubici em 3 dias?" costuma esperar uma resposta enrolada. Não precisa: dá, e sobra tempo pra não correr feito turista de ônibus. A chave é não tentar encaixar tudo no mesmo dia — cada mirante e cada cachoeira daqui pede deslocamento, portão de acesso e um tempo parado só olhando, e um roteiro espremido estraga isso. Organizei esse plano de 3 dias na ordem que funciona melhor na prática: um dia mais leve de chegada, um dia cheio de mirante, e um terceiro dia fechando com cachoeira de manhã e pôr do sol à tarde.
+Quem me pergunta "dá pra ver Urubici em 3 dias?" costuma esperar uma resposta enrolada. Não precisa: dá, e sobra tempo pra não correr feito turista de ônibus. A chave é não tentar encaixar tudo no mesmo dia — cada mirante e cada cachoeira daqui pede deslocamento, portão de acesso e um tempo parado só olhando, e um roteiro espremido estraga isso. Organizei esse roteiro de 3 dias em Urubici na ordem que funciona melhor na prática: um dia mais leve de chegada, um dia cheio de mirante, e um terceiro dia fechando com cachoeira de manhã e pôr do sol à tarde.
 
 ### Esse roteiro de 3 dias é pra quem?
 
@@ -107,7 +109,7 @@ Reserve a manhã inteira pra esse passeio: entre deslocamento, portão de acesso
 ![Estrada de acesso à Serra do Corvo Branco, em Urubici](./o-que-fazer-corvo-branco.jpg)
 *Foto: Nivaldo Mianes/Wikimedia Commons (CC BY-SA 4.0)*
 
-À tarde, siga pra **Serra do Corvo Branco**, a cerca de 27 km do centro pela SC-370 — outra direção, então não dá pra combinar os dois no mesmo turno sem apertar o horário. O destaque é o corte de aproximadamente 90 metros em rocha arenítica, o maior desse tipo no Brasil, a 1.470 metros de altitude. A estrada é pavimentada em toda a extensão a partir de 19/12/2026 — antes disso, o trecho final de acesso ao mirante dos cânions tinha partes de chão. Quem quiser esticar o passeio até o mirante privado **Alto do Corvo Branco** paga entrada à parte — o valor mais estável que já vimos é em torno de R$ 80 por pessoa, mas confirme antes, como em qualquer atração particular da região.
+À tarde, siga pra **Serra do Corvo Branco**, a cerca de 27 km do centro pela SC-370 — outra direção, então não dá pra combinar os dois no mesmo turno sem apertar o horário. O destaque é o corte de aproximadamente 90 metros em rocha arenítica, o maior desse tipo no Brasil, a 1.470 metros de altitude. A estrada é pavimentada em toda a extensão a partir de 19/12/2026 — antes disso, o trecho final de acesso ao mirante dos cânions tinha partes de chão. Quem quiser esticar o passeio até o mirante privado **Alto do Corvo Branco** paga entrada à parte — o valor mais estável que já vimos é em torno de R$ 80 por pessoa, mas confirme antes, como em qualquer atração particular da região. Detalhe de trecho a pé, horário de melhor luz e o que esperar da estrada após a pavimentação estão no [guia completo da Serra do Corvo Branco](/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia).
 
 ```affiliate-card
 {
@@ -159,8 +161,16 @@ Pra se situar no mapa antes de sair da pousada:
 
 Nenhuma dessas distâncias é longa isoladamente, mas elas puxam pra direções diferentes da cidade — por isso o roteiro agrupa Avencal e Inscrições Rupestres num dia, Morro da Igreja e Corvo Branco em outro, e deixa Véu de Noiva e Campestre pro fechamento, sem fazer a serra inteira de ida e volta no mesmo dia mais de uma vez.
 
-## Como adaptar esse roteiro
+## Esse roteiro dá pra encurtar pra 2 dias, ou esticar pra 4-5?
 
-Com um fim de semana só (2 dias), priorize Morro da Igreja, Avencal e Corvo Branco — são os três passeios mais estruturados e com acesso mais rápido. Se sobrar um quarto dia, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) tem cavalgada, Cânion do Espraiado e vinícola de altitude pra completar a viagem sem repetir o que já foi visto aqui. E se o seu roteiro incluir um bate-volta até o mirante clássico da Serra do Rio do Rastro, isso é um programa à parte — reserve um quarto ou quinto dia só pra ele, porque consome boa parte das horas de luz sozinho.
+Dá pra encurtar e dá pra esticar — a base de 3 dias é só o meio-termo que cobre o essencial sem apertar o passeio.
 
-Antes de fechar a mala, vale conferir o [guia prático de Urubici](/guia-pratico): clima por estação, o que levar e o passo a passo completo do agendamento do Morro da Igreja estão todos lá.
+| Duração | O que entra | Pra quem serve |
+| --- | --- | --- |
+| 2 dias (fim de semana) | Morro da Igreja e Pedra Furada + Cascata do Avencal + Serra do Corvo Branco | Quem tem só sábado e domingo e quer os três passeios mais estruturados, de acesso mais rápido |
+| 3 dias (este roteiro) | Os três acima + Inscrições Rupestres, Cascata Véu de Noiva e pôr do sol no Morro do Campestre | Primeira viagem, sem pressa, cobrindo cachoeira, mirante e pôr do sol |
+| 4-5 dias | Os seis acima + [Cânion do Espraiado](/canion-do-espraiado-urubici), cavalgada e vinícola de altitude (ver [o que fazer em Urubici](/o-que-fazer)) | Quem quer repetir a serra sem repetir passeio, ou incluir o bate-volta até a Serra do Rio do Rastro |
+
+Com um fim de semana só, priorize Morro da Igreja, Avencal e Corvo Branco, nessa ordem de prioridade. Se sobrar um quarto dia, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) tem cavalgada, Cânion do Espraiado e vinícola de altitude pra completar a viagem sem repetir o que já foi visto aqui. E se o seu roteiro incluir um bate-volta até o mirante clássico da Serra do Rio do Rastro, isso é um programa à parte — reserve um quarto ou quinto dia só pra ele, porque consome boa parte das horas de luz sozinho.
+
+Antes de fechar a mala, vale conferir o [guia prático de Urubici](/guia-pratico): clima por estação, melhor época pra visitar, o que levar e o passo a passo completo do agendamento do Morro da Igreja estão todos lá. A serra muda de temperatura rápido e fora de hora, independente da estação — por isso casaco entra na mala mesmo em viagem de verão.

@@ -19,6 +19,10 @@ faq:
     answer: 'É a mais exigente entre as atrações estruturadas de Urubici. Não tem escada nem passarela como no Morro da Igreja ou na Cascata do Avencal — o piso alterna entre pedra solta, lama e grama encharcada, com trechos de subida que pedem preparo físico razoável. Quem nunca caminhou em trilha de serra costuma sentir a diferença logo nos primeiros quilômetros.'
   - question: Qual o melhor horário para visitar o Cânion do Espraiado?
     answer: 'Comece a subida pela manhã, idealmente entre 8h e 11h. Depois desse horário é comum fechar neblina sobre os paredões, o que reduz a visibilidade e a graça da visita — além de deixar as pedras do trajeto ainda mais escorregadias. Chegar cedo também garante mais tempo de luz pra fazer a volta com segurança.'
+  - question: Quanto tempo dura o passeio ao Cânion do Espraiado?
+    answer: 'Conte o dia quase inteiro, principalmente se for a pé: a trilha de 9 a 12 km, somando ida e volta, costuma ocupar da manhã até o fim da tarde. Quem sobe de 4x4 economiza o tempo de caminhada, mas ainda gasta boa parte do dia entre o deslocamento até o Baú, a trilha mais curta até o balanço e a volta — por isso não compensa encaixar outra atração grande na mesma data.'
+  - question: O Cânion do Espraiado é indicado para crianças ou idosos?
+    answer: 'Não é o passeio mais indicado pra esse perfil. O terreno irregular, sem escada nem corrimão, e o trecho final de caminhada pedem um preparo físico que criança pequena e pessoa com mobilidade reduzida dificilmente têm. Se esse é o seu grupo, vale trocar pelo Morro da Igreja ou pela Cascata do Avencal, que têm estrutura de acesso mais simples, ou pela cavalgada, que chega perto de paisagens parecidas sem exigir caminhada.'
 relatedSlugs:
   - guia-pratico
   - o-que-fazer
@@ -51,7 +55,7 @@ Várias agências e guias de Urubici oferecem transfer até a entrada da proprie
 
 ### A pé, pela trilha
 
-Para quem gosta de caminhada, existe a opção de trekking desde pontos mais próximos do centro, com a trilha somando entre 9 e 12 km (ida e volta, dependendo do trajeto combinado com o guia). É um programa de dia cheio, puxado fisicamente, que também pede acompanhamento de quem conhece o caminho.
+Quem não tem 4x4 e não quer contratar transfer ainda chega lá — só precisa estar disposto a caminhar bem mais. Existe a opção de trekking desde pontos mais próximos do centro, com a trilha somando entre 9 e 12 km (ida e volta, dependendo do trajeto combinado com o guia). É um programa de dia cheio, puxado fisicamente, que também pede acompanhamento de quem conhece o caminho.
 
 ```affiliate-card
 {
@@ -83,6 +87,8 @@ Esqueça a ideia de trilha preparada. O piso alterna entre pedra solta, trechos 
 
 A recompensa no topo é o balanço instalado na borda do cânion, suspenso sobre paredões que despencam várias centenas de metros até o fundo do vale. É a foto mais compartilhada de quem visita o lugar — e também o ponto que exige mais atenção: o vento ali costuma ser forte, e o chão em volta do balanço é de pedra lisa.
 
+Reserve o dia quase inteiro pra esse passeio. Quem sobe de 4x4 e caminha só o trecho final resolve em poucas horas; quem encara a trilha completa a pé costuma sair de manhã cedo e só voltar no fim da tarde. Em nenhum dos dois casos dá pra emendar com outra atração grande no mesmo roteiro.
+
 ```affiliate-card
 {
   "layout": "horizontal",
@@ -104,6 +110,8 @@ A recompensa no topo é o balanço instalado na borda do cânion, suspenso sobre
 ## Melhor horário para visitar (e fugir da neblina)
 
 Comece a subida entre 8h e 11h da manhã. Depois desse horário, é comum a neblina ("ruço", como os moradores da serra chamam) fechar sobre os paredões, reduzindo a visibilidade e tirando a graça das fotos no balanço. Chegar cedo também deixa uma margem de luz maior pra fazer a volta com calma, sem pressa contra o fim da tarde.
+
+Se o seu forte é madrugar, dá pra render ainda mais a saída cedo: confira os [melhores pontos pra ver o nascer do sol em Urubici](/nascer-do-sol-urubici) antes de pegar a estrada rumo ao Baú.
 
 ## O que levar e cuidados de segurança
 
