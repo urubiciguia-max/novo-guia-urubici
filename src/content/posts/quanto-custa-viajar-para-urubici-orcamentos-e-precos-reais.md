@@ -24,6 +24,10 @@ faq:
     answer: 'Não. O acesso ao Morro da Igreja e à Pedra Furada é gratuito — é área do Parque Nacional de São Joaquim, administrado pelo ICMBio, e não existe taxa de entrada nem taxa de agendamento. O que é obrigatório é o agendamento prévio (sem custo) e a retirada do ingresso físico na sede do ICMBio em Urubici antes de subir. Pra quem quer ir até a ponta da Pedra Furada especificamente, aí sim existe custo — mas é o serviço do condutor credenciado, obrigatório por segurança, não uma taxa de entrada do parque.'
   - question: Qual a época mais cara pra viajar pra Urubici?
     answer: 'Os meses de frio mais forte (principalmente julho, com as férias de inverno) são historicamente os de maior procura, e junto com a procura sobe o preço de hospedagem — às vezes bem acima do que você paga no mesmo chalé em março ou maio. Fins de semana prolongados e véspera de feriado também encarecem, mesmo fora do inverno. Se o seu orçamento é mais curto, viajar em meio de semana ou fora de julho já faz diferença real na conta final.'
+  - question: Dá pra viajar pra Urubici gastando pouco, tipo mochilão?
+    answer: 'Dá, mas exige abrir mão de conforto em pelo menos um item. Camping fica perto de R$ 50 por pessoa por noite e hostel em dormitório parte de R$ 60 — bem abaixo do perfil intermediário de pousada. Do lado das atrações, o Morro da Igreja é gratuito e sozinho já sustenta um dia inteiro de roteiro, então dá pra montar uma viagem enxuta sem abrir mão da atração mais marcante da cidade. O item que não encolhe tanto é o carro: sem ele, a maior parte da serra fica fora de alcance, então rachar o aluguel com mais gente no grupo é o jeito mais realista de economizar nesse ponto.'
+  - question: Quanto custa uma viagem de 3 dias pra Urubici, em vez de um fim de semana?
+    answer: 'A conta sobe principalmente na hospedagem, porque você paga uma diária a mais. No perfil intermediário (R$ 200 a R$ 350 por diária), isso significa de R$ 400 a R$ 700 só pra dormir ao longo dos 3 dias, fora alimentação de um dia extra e pelo menos mais uma atração paga no roteiro. O guia de roteiro de 3 dias em Urubici organiza dia a dia o que costuma caber nesse tempo, o que ajuda a estimar quantas atrações entram na conta final.'
 ctaComentarios: |-
   Acabou de voltar de Urubici ou tá montando o orçamento da sua viagem?
 
@@ -33,10 +37,11 @@ relatedSlugs:
   - onde-ficar-urubici
   - onde-comer-urubici
   - como-chegar-em-urubici
+  - roteiro-urubici-3-dias
 legacySlug: quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais
 ---
 
-Toda semana alguém me pergunta a mesma coisa antes de fechar a viagem: "quanto eu preciso levar pra Urubici?" E toda vez eu respondo a mesma coisa: depende de três decisões — onde você dorme, se você vai de carro próprio ou alugado, e quantas atrações pagas você quer incluir. O resto é detalhe. Esse artigo é a conta aberta dessas três decisões, com faixas reais de preço, não um número redondo inventado pra caber numa manchete.
+Toda semana alguém me pergunta a mesma coisa antes de fechar a viagem: "quanto eu preciso levar pra Urubici?" E toda vez eu respondo a mesma coisa: o orçamento de viagem pra Urubici depende de três decisões — onde você dorme, se você vai de carro próprio ou alugado, e quantas atrações pagas você quer incluir. O resto é detalhe. Esse artigo é a conta aberta dessas três decisões, com faixas reais de preço pra hospedagem, alimentação, transporte e passeios, não um número redondo inventado pra caber numa manchete. Serve tanto pra quem quer gastar o mínimo possível quanto pra quem viaja em família e prefere mais conforto — as faixas abaixo cobrem os dois perfis.
 
 ## Quanto custa viajar pra Urubici, em resumo
 
@@ -132,6 +137,16 @@ Pra sair do abstrato, monto aqui uma conta real de dois dias, perfil intermediá
 - **1 atração paga** (Alto do Corvo Branco, 2 pessoas): R$ 160
 
 Somando: **cerca de R$ 900 pra um fim de semana de 2 pessoas**, sem contar o aluguel do carro em si (que varia conforme quantos dias você já usa o veículo antes de chegar). Essa conta sobe se você trocar a hospedagem pro perfil "conforto alto", trocar a refeição simples por fondue, ou visitar em julho — e cai se você viajar em meio de semana fora de temporada. É um exemplo, não uma garantia de preço pra sua data.
+
+## O orçamento muda bastante conforme o perfil de quem viaja
+
+As faixas acima servem de base, mas três perfis de viagem puxam a conta pra direções diferentes — e são as dúvidas que mais aparecem depois das faixas gerais.
+
+**Mochileiro ou quem quer economia máxima:** a combinação mais enxuta é camping ou hostel em dormitório (R$ 50 a R$ 250 por pessoa, como mostrado acima), evitar fazer café colonial e fondue no mesmo dia — escolher um dos dois, não os dois — e montar o roteiro em torno de atrações gratuitas. O Morro da Igreja sozinho já sustenta um dia inteiro sem custo de ingresso. O carro continua pesando na conta, mas dividir a locação com mais gente no grupo reduz o valor por pessoa.
+
+**Família com criança:** o ajuste maior não costuma ser no tipo de hospedagem — pousada com quarto família ou chalé simples já cabe no perfil intermediário descrito acima — e sim nas atrações pagas, porque a maioria cobra por pessoa. Um passeio de R$ 80 (caso do Alto do Corvo Branco) multiplica rápido quando duas crianças entram na conta. Vale perguntar direto na pousada ou na bilheteria da atração se existe isenção ou valor reduzido pra criança: não encontrei um padrão único e confiável pra generalizar isso aqui, então essa é uma confirmação que compensa fazer antes de fechar o roteiro.
+
+**Viagem de 3 dias em vez de fim de semana:** dobrar a estadia dobra, no mínimo, a conta de hospedagem. No perfil intermediário (R$ 200 a R$ 350 por diária), duas diárias em vez de uma já somam de R$ 400 a R$ 700 só nesse item, mais um dia extra de alimentação e pelo menos mais uma atração paga no roteiro. O [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias) organiza dia a dia o que costuma caber nesse tempo, o que ajuda a estimar quantas atrações pagas entram na conta total antes de fechar o orçamento.
 
 ## Como economizar sem perder a experiência
 

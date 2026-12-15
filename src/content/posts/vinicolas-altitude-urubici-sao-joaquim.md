@@ -19,6 +19,10 @@ faq:
     answer: 'Em geral sim. A maioria oferece suco de uva integral pras crianças e tem área externa ampla pra caminhar enquanto os adultos degustam. Vale confirmar na reserva, porque algumas experiências mais específicas (como piquenique entre as videiras) podem ter formato pensado pra casais ou grupos de adultos.'
   - question: Dá pra visitar vinícolas de Urubici e São Joaquim no mesmo dia?
     answer: 'Dá, mas exige organização. Urubici e São Joaquim ficam a cerca de 45 minutos a 1 hora de distância um do outro pela serra, então visitar uma vinícola em cada cidade no mesmo dia significa reservar os dois tours com intervalo suficiente e definir com antecedência quem vai dirigir — nada de degustar vinho e pegar estrada de serra depois.'
+  - question: Qual vinícola escolher se eu só tiver meio dia disponível?
+    answer: 'Depende de onde você está. Em Urubici, a escolha é simples: a Serra do Sol é a única vinícola do município e não exige deslocamento até São Joaquim. Já em São Joaquim, a Villa Francioni é a aposta mais segura pra quem quer um tour completo num só lugar, e a Pericó é a alternativa pra quem prefere algo mais rápido e intimista, com foco no espumante.'
+  - question: Qual a diferença entre vinho de altitude e vinho tradicional?
+    answer: 'O vinho de altitude vem de parreirais entre 900 e 1.400 metros, onde o clima frio e a amplitude térmica (dias quentes, noites frias) atrasam a maturação da uva e concentram açúcar, acidez e aroma. O vinho tradicional brasileiro geralmente vem de baixada e de uva americana. Na prática, o de altitude costuma ter mais corpo, mais acidez e menos açúcar residual, o que explica os prêmios recentes da Serra Catarinense em concursos de vinho e espumante.'
 relatedSlugs:
   - guia-pratico
   - o-que-fazer
@@ -35,7 +39,7 @@ Nas minhas últimas viagens a Urubici, reservei pelo menos uma tarde pra trocar 
 
 ### Por que o vinho de altitude é diferente
 
-O que torna esses vinhos especiais é a altitude — a maioria dos parreirais da região fica entre 900 e 1.400 metros. O clima frio atrasa a maturação da uva, concentrando açúcar, acidez e aroma de um jeito que não acontece nas vinícolas tradicionais de baixada. É por isso que a Serra Catarinense vem ganhando prêmio em concurso de vinho e espumante nos últimos anos, com destaque pra produção de espumantes da região.
+O que torna esses vinhos especiais é a altitude — a maioria dos parreirais da região fica entre 900 e 1.400 metros, bem acima da faixa onde o Brasil historicamente produzia vinho. O clima frio atrasa a maturação da uva, concentrando açúcar, acidez e aroma de um jeito que não acontece nas vinícolas tradicionais de baixada, que no Brasil costumam trabalhar com uva americana. A amplitude térmica da serra — dias ainda quentes e noites frias, com inversão térmica em algumas madrugadas — ajuda a preservar a acidez da uva vinífera (a mesma família usada nos grandes vinhos europeus) e reforça os taninos, resultando em vinhos de altitude com mais corpo e menos açúcar residual do que o vinho de mesa tradicional. É por isso que a Serra Catarinense vem ganhando prêmio em concurso de vinho e espumante nos últimos anos, com destaque pra produção de espumantes da região — o clima frio favorece especialmente as bolhas.
 
 ## A vinícola de Urubici: Serra do Sol
 
@@ -83,6 +87,20 @@ A Pericó tem parreirais entre Urubici e São Joaquim e é conhecida por produzi
 
 Também em São Joaquim, a Leone di Venezia cultiva treze castas italianas em cinco hectares e já venceu prêmio nacional na categoria Montepulciano. É uma boa opção pra fechar o passeio com almoço harmonizado, num clima que remete mais à Itália do que à Serra Catarinense.
 
+### Quanto custa cada vinícola e qual escolher
+
+Os valores e a experiência variam bastante entre as cinco, então vale comparar antes de reservar:
+
+| Vinícola | Cidade | Altitude do parreiral | Preço aproximado do tour | Boa escolha pra |
+|---|---|---|---|---|
+| Serra do Sol | Urubici | 1.250 m | Sob consulta (grupos pequenos, reserva obrigatória) | Quem está em Urubici e não quer se deslocar até São Joaquim |
+| Thera | Bom Retiro | 900 m | Cerca de R$ 110 por pessoa | Quem quer wine bar e pousada própria no mesmo lugar |
+| Villa Francioni | São Joaquim | Não divulgado | A partir de R$ 150 por pessoa | Quem tem pouco tempo e quer o tour mais completo e estruturado |
+| Pericó | Entre Urubici e São Joaquim | Não divulgado | Sob consulta | Quem já visitou a mais turística e quer algo mais intimista, com foco no espumante |
+| Leone di Venezia | São Joaquim | Não divulgado | Sob consulta | Quem quer fechar o passeio com almoço harmonizado |
+
+Preços e horários mudam com frequência e variam por temporada — confirme direto com cada vinícola antes de fechar o roteiro.
+
 ```affiliate-card
 {
   "layout": "vertical",
@@ -108,6 +126,10 @@ Pensar no dia do vinho exige um pouco mais de planejamento do que o resto do rot
 ### Se beber, não dirija
 
 As estradas que ligam as vinícolas são sinuosas, sobem e descem a serra o tempo todo, e a fiscalização na região tem ficado mais rigorosa nos últimos anos. Defina antes quem vai dirigir no grupo, ou contrate um transfer local só pro dia das vinícolas — é mais barato do que parece quando se divide o custo entre o grupo, e tira o peso de decidir "quem bebe menos" na hora.
+
+### Só tenho meio dia: qual vinícola escolher
+
+Depende de onde você está. Em Urubici, fica fácil: a Serra do Sol é a única vinícola dentro do município e não exige deslocamento até São Joaquim, o que cabe tranquilamente numa tarde livre no meio do roteiro de trilha. Já em São Joaquim, a Villa Francioni é a aposta mais segura pra quem quer tour, prédio e degustação completos sem precisar escolher entre várias vinícolas — e a Pericó é a alternativa pra quem prefere algo mais rápido e intimista, com foco no espumante em vez da estrutura.
 
 ### Quanto tempo reservar
 

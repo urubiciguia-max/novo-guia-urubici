@@ -37,6 +37,12 @@ Urubici à noite não é a noite de cidade de praia que você talvez esteja imag
 
 Separamos cinco programas de noite genuinamente diferentes entre si, cada um pra um tipo de noite. Não forçamos uma lista maior só pra parecer mais completa — esses são os endereços que de fato valem a visita.
 
+## Tem programa noturno em Urubici além de comer e beber?
+
+Não tem — e é melhor saber disso antes de montar o roteiro. Não existe tour noturno, mirante com ingresso pra visitar à noite ou observatório aberto ao público na cidade. A vida noturna daqui se resume a sentar bem, comer bem e beber bem, que é exatamente o que organizamos a seguir.
+
+O que compensa é o cenário gratuito: longe da iluminação de cidade grande, o céu estrelado da serra catarinense aparece sozinho assim que você sai de um ambiente iluminado — sem precisar de passeio organizado pra isso.
+
 ## Pra começar a noite mais animada: Moon Gastrobar
 
 ```affiliate-card
@@ -121,9 +127,14 @@ A **La Man Bistrô e Wine Bar** (SC-110, km 363, anexa ao La Mansarda Hotel) é 
 }
 ```
 
-O **Château du Valle** (SC-110, km 385, a 10 km do centro) é construído em pedra no alto de uma colina, com vista das luzes da cidade sumindo na neblina — o tipo de lugar que combina mais com aniversário, pedido de casamento ou aquela data que você quer marcar do que com jantar corrido de terça-feira. Abre só à noite, a partir das 18h30. A sequência de fondue fica entre **R$ 130 e R$ 230 por pessoa**, dependendo da opção escolhida (valor de referência, confirme ao reservar).
+O **Château du Valle** (SC-110, km 385, a 10 km do centro) é construído em pedra no alto de uma colina, com vista das luzes da cidade sumindo na neblina — o tipo de lugar que combina mais com jantar romântico de aniversário, pedido de casamento ou aquela data que você quer marcar do que com jantar corrido de terça-feira. Abre só à noite, a partir das 18h30. A sequência de fondue fica entre **R$ 130 e R$ 230 por pessoa**, dependendo da opção escolhida (valor de referência, confirme ao reservar).
 
-## Dirigir à noite na serra: o que você precisa saber antes de sair pro jantar
+## Dá pra ir a pé entre os bares, ou precisa de carro pra sair à noite em Urubici?
+
+Depende de qual dos cinco você escolher:
+
+- **A pé, saindo do centro:** Moon Gastrobar, Manali Bistrô e Traçado Cervejaria — todos na Av. Adolfo Konder, a avenida central.
+- **De carro, sem alternativa:** Rota 370, La Man Bistrô e Château du Valle — ficam fora do núcleo central, em trecho de estrada sem a mesma estrutura da avenida.
 
 Nenhum desses cinco lugares fica a mais de 10 km do centro, mas em Urubici isso não é garantia de trajeto fácil. A neblina que aqui chamam de "ruço" pode descer rápido depois do sol se pôr, e a estrada até o Château du Valle, por exemplo, não tem a mesma iluminação da avenida central. Reduza a velocidade, use farol baixo — o alto reflete na neblina e piora a visão — e, se a visibilidade cair muito, prefira encostar num ponto seguro e esperar abrir. Separamos o assunto com mais detalhe no [guia de como chegar em Urubici](/como-chegar-em-urubici), vale a leitura antes da primeira noite na serra.
 
