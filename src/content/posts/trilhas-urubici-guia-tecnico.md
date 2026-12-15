@@ -22,6 +22,10 @@ faq:
     answer: 'Pra andar dentro do rio na Trilha das Sete Quedas ou pisar em pedra solta no Espraiado, tênis comum não dá conta — a sola lisa escorrega e a estrutura não protege o pé da água fria. Nos mirantes de piso preparado (Morro da Igreja, Morro do Campestre), tênis fechado resolve. Na dúvida, bota de trilha impermeável serve pra qualquer uma das seis.'
   - question: Dá pra fazer mais de uma trilha no mesmo dia?
     answer: 'Dá, mas só combinando as mais curtas. Mirante do Morro da Igreja (2h) e trilha inferior do Avencal (passeio rápido) cabem no mesmo dia sem problema. Já o Espraiado e a trilha completa da Pedra Furada tomam o dia inteiro cada um — não combine nenhum dos dois com outra trilha longa na mesma data.'
+  - question: Qual trilha tem a vista mais bonita?
+    answer: 'Depende do tipo de vista. Pra cânion visto de cima, o mirante do Morro da Igreja entrega isso em só 20 metros de caminhada — é a vista mais rápida de alcançar da lista. Pra pôr do sol, o Morro do Campestre tem o horizonte aberto sobre o Vale do Rio Canoas. Já pra quem topa um dia inteiro de trekking, o Cânion do Espraiado entrega paredões de rocha e vale cobertos pela Serra Catarinense — mas é a vista que mais cobra esforço pra alcançar, entre as seis.'
+  - question: Qual é a trilha mais fácil pra ver uma cachoeira?
+    answer: 'Entre as seis, duas trilhas levam direto a cachoeira, mas com propostas opostas. A trilha inferior da Cascata do Avencal é a mais rápida: trajeto curto até a base de uma única queda. Já a Trilha das Sete Quedas pede mais tempo — cerca de 1h20min andando dentro do rio — mas entrega sete cachoeiras no mesmo passeio em vez de uma só. Pra esforço mínimo, Avencal vence; pra ver mais paisagem na mesma caminhada, Sete Quedas entrega mais.'
 relatedSlugs:
   - o-que-fazer
   - guia-pratico
@@ -34,7 +38,7 @@ ctaComentarios: |-
 legacySlug: trilhas-urubici-guia-tecnico
 ---
 
-Pesquisa "trilhas em Urubici" e a maioria dos resultados mistura passeio de 20 minutos com trekking de dia inteiro na mesma lista, sem separar esforço real. Este guia faz o contrário: compara distância, tempo e dificuldade de cada trilha real da região lado a lado, numa tabela só, e linka pro guia completo de quem já conhece o trajeto quando ele existe. Pra trilha que ainda não tem guia próprio no site, o parágrafo completo está aqui mesmo.
+Pesquisa "trilhas em Urubici" e a maioria dos resultados mistura passeio de 20 minutos com trekking de dia inteiro na mesma lista, sem separar esforço real. Este guia faz o contrário: compara distância, tempo e dificuldade das seis trilhas estruturadas da Serra Catarinense em Urubici, lado a lado, numa tabela só, e linka pro guia completo de quem já conhece o trajeto quando ele existe. Pra trilha que ainda não tem guia próprio no site, o parágrafo completo está aqui mesmo.
 
 ## As trilhas de Urubici, comparadas
 
@@ -142,5 +146,11 @@ Calçado muda conforme a trilha: bota de trilha impermeável resolve pra qualque
 ## Qual trilha escolher conforme o seu grupo
 
 Se o grupo tem criança pequena, idoso ou alguém sem preparo físico, fique no mirante do Morro da Igreja — é a única das seis sem esforço nenhum. Pra quem quer caminhar um pouco sem exagerar, a escadaria do Morro do Campestre e a trilha inferior do Avencal entregam isso em menos de uma hora de esforço. A Trilha das Sete Quedas fica no meio do caminho: pede disposição pra andar na água, mas não exige preparo físico de trilha longa. Deixe o Espraiado e a trilha completa da Pedra Furada pra quando o grupo já tiver testado terreno de serra antes — são as duas que tomam o dia inteiro e pedem guia credenciado ou local.
+
+## Vista mais bonita e cachoeira mais fácil: como escolher além do esforço
+
+Distância e dificuldade não contam a história toda — muita gente escolhe trilha pela paisagem que ela entrega no final, não só pelo esforço que exige. Entre as seis, a vista mais rápida de alcançar é a do mirante do Morro da Igreja: o cânion aparece logo depois de 20 metros de caminhada. Pra pôr do sol, o Morro do Campestre tem o horizonte aberto sobre o Vale do Rio Canoas. Já pra quem topa caminhar o dia inteiro, o Cânion do Espraiado entrega paredões de rocha e vale cobertos pela Serra Catarinense — mas é a vista que mais cobra esforço pra chegar, entre as seis.
+
+Se o critério é cachoeira, a escolha é entre duas trilhas com propostas opostas. A trilha inferior da Cascata do Avencal leva até a base de uma única queda num trajeto curto — é a forma mais rápida de ver cachoeira de perto na lista. Já a Trilha das Sete Quedas troca a rapidez pela quantidade: cerca de 1h20min andando dentro do rio pra ver sete cachoeiras seguidas no mesmo passeio, não só uma.
 
 Depois de qualquer uma dessas trilhas, principalmente as mais puxadas, um café colonial ou um prato mais robusto ajuda a repor energia — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra organizar o resto da logística, o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a escolher pousada perto de cada trilha, e o [guia prático de Urubici](/guia-pratico) cobre estrada e o que levar na mala. Já o [guia completo de o que fazer em Urubici](/o-que-fazer) mostra como encaixar essas trilhas junto com cachoeira, vinícola e cavalgada no mesmo roteiro.

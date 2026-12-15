@@ -27,6 +27,10 @@ faq:
     answer: 'Sim. A Thera trabalha com grupo pequeno e não recebe visitante sem reserva prévia, direto pelo site ou WhatsApp da vinícola. Confirme o horário e o que está disponível no dia da sua visita antes de fechar essa etapa do roteiro — o funcionamento geral é das 10h às 17h, e o horário ideal pra luz de fim de tarde muda com a estação do ano.'
   - question: Qual a melhor época pra uma viagem romântica em Urubici?
     answer: 'Depende do clima que o casal busca. Inverno (junho a agosto) traz geada, frio de verdade e a desculpa perfeita pra ficar perto da lareira do quarto. Primavera e início do verão trazem a cachoeira mais cheia, melhor pra quem prioriza o visual do Avencal. O detalhe de mala e clima por estação, mês a mês, está completo no guia prático da viagem.'
+  - question: Dá pra fazer esse roteiro de lua de mel sem carro próprio?
+    answer: 'Não é recomendável. A sequência deste roteiro liga pontos a dezenas de quilômetros de distância um do outro — caso dos 31 km entre o Morro da Igreja e a Vinícola Thera — e Urubici não tem linha de ônibus regular nem oferta garantida de aplicativo de transporte cobrindo esse trajeto, como numa cidade grande. Pra esse roteiro funcionar do jeito descrito, o mais prático é ter carro, próprio ou alugado — sem precisar de 4x4, como já explicado na seção de antes de ir.'
+  - question: Dá pra pedir casamento em algum lugar desse roteiro?
+    answer: 'Em teoria sim — o Château du Valle, com vista das luzes da cidade, o Mirante do Morro da Igreja e o piquenique da Vinícola Thera ao pôr do sol têm o tipo de cenário comum nesse tipo de pedido. Mas nenhum desses lugares divulga um pacote estruturado pra isso dentro do que está descrito aqui: se for esse o plano, o caminho é ligar direto pro restaurante, pousada ou vinícola escolhida com antecedência e combinar horário e um canto mais reservado.'
 relatedSlugs:
   - roteiro-urubici-3-dias
   - onde-ficar-urubici
@@ -175,9 +179,9 @@ Pra viagem a dois, três endereços já verificados se destacam pelo clima — d
 
 ## Quanto custa uma viagem romântica de 2 a 3 dias em Urubici
 
-Hospedagem pesa mais que qualquer outro item, e a faixa muda bastante conforme a pousada: as três acima vão de **R$ 450 a R$ 1.000 por casal, por diária** — a Fogo Eterno é a mais em conta, a La Mansarda a mais cara. Se o casal topar subir pro padrão mais alto do mercado (chalés boutique tipo Sentiero ou Benta Rosa), a diária sobe pra **R$ 845 a mais de R$ 1.600**, segundo o [guia completo de orçamento](/quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais) — Urubici não tem resort de luxo, esse é o teto real do mercado.
+Na versão enxuta de 2 dias, a conta fica entre **R$ 1.150 e R$ 1.900 por casal**, somando hospedagem, jantar, ingresso do Avencal e o piquenique da Thera. Hospedagem pesa mais que qualquer outro item, e a faixa muda bastante conforme a pousada: as três acima vão de **R$ 450 a R$ 1.000 por casal, por diária** — a Fogo Eterno é a mais em conta, a La Mansarda a mais cara. Se o casal topar subir pro padrão mais alto do mercado (chalés boutique tipo Sentiero ou Benta Rosa), a diária sobe pra **R$ 845 a mais de R$ 1.600**, segundo o [guia completo de orçamento](/quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais) — Urubici não tem resort de luxo, esse é o teto real do mercado.
 
-Somando o resto, na versão de 2 dias:
+Esse total se divide assim, na versão de 2 dias:
 
 - **Hospedagem** (1 diária, perfil romântico): R$ 450 a R$ 1.000
 - **Jantar romântico** no Dia 1: R$ 100 a R$ 230 por casal
@@ -186,7 +190,7 @@ Somando o resto, na versão de 2 dias:
 - **Piquenique na Vinícola Thera:** R$ 400 a R$ 450 por casal
 - **Carro + combustível** (1-2 dias): a partir de R$ 90 por dia, mais combustível
 
-Somando: um casal fecha os 2 dias desse roteiro entre **R$ 1.150 e R$ 1.900**, sem contar diária extra de carro antes de chegar na serra. É mais caro que o exemplo genérico de fim de semana pra 2 pessoas do guia de orçamento (ali em torno de R$ 900) — a diferença é a pousada romântica e as duas experiências pagas específicas de casal, que pesam mais que o perfil básico. É uma conta de referência, não uma garantia de preço pra sua data — confirme cada item antes de fechar a viagem.
+Sem contar diária extra de carro antes de chegar na serra, é essa a soma dos dois dias. É mais caro que o exemplo genérico de fim de semana pra 2 pessoas do guia de orçamento (ali em torno de R$ 900) — a diferença é a pousada romântica e as duas experiências pagas específicas de casal, que pesam mais que o perfil básico. É uma conta de referência, não uma garantia de preço pra sua data — confirme cada item antes de fechar a viagem.
 
 ## Dicas que só valem pra casal
 

@@ -22,6 +22,8 @@ faq:
     answer: 'Dentro do Altos do Corvo Branco, o parque particular pago que fica logo acima do corte da estrada. Não é o mesmo lugar que a Serra do Corvo Branco em si, que é a via pública gratuita — são dois passeios diferentes, um ao lado do outro.'
   - question: Precisa de carro 4x4 pra Serra do Corvo Branco?
     answer: 'Não, a partir de 19/12/2026 — com a pista pavimentada em toda a extensão, qualquer carro de passeio sobe sem dificuldade. Antes dessa data, um carro mais alto ajudava no trecho de chão, mas isso já é fase histórica da estrada.'
+  - question: Qual a diferença entre a vista do corte na estrada e a vista dos mirantes do Altos do Corvo Branco?
+    answer: 'São dois ângulos da mesma paisagem. No corte da SC-370, que é gratuito, você fica dentro do paredão, olhando a rocha arenítica de perto e pra cima. Nos mirantes do Altos do Corvo Branco, que são pagos, você sobe acima do corte e olha o cânion de cima pra baixo — inclusive pelos 2 mirantes com piso de vidro suspenso.'
 relatedSlugs:
   - o-que-fazer
   - guia-pratico
@@ -59,6 +61,19 @@ O corte tem aproximadamente 90 metros de extensão em rocha arenítica e é o ma
 Logo acima do corte, o Altos do Corvo Branco cobra entrada — o valor mais estável que já vimos fica em torno de **R$ 80 por pessoa** (referência, confirme antes de ir, preço de atração particular muda com frequência). O parque funciona das **8h30 às 17h**, com permanência liberada até as 18h, e fecha em dia de chuva forte ou neblina densa, porque sem visibilidade o passeio perde a graça e fica inseguro nos decks.
 
 Dentro do parque tem 5 mirantes, sendo 2 deles de vidro, suspensos sobre o cânion. A estrutura inclui estacionamento, transporte interno até os mirantes mais distantes e uma cafeteria com vista panorâmica pra quem quiser esticar a visita. É pet-friendly, então não precisa deixar o cachorro no carro.
+
+## A vista do corte e a vista dos mirantes não são a mesma coisa
+
+Quem para no corte da SC-370 fica dentro do paredão, olhando a rocha arenítica de perto e pra cima — é a vista gratuita, de quem só está de passagem pela estrada pública. Quem paga ingresso no Altos do Corvo Branco sobe acima desse mesmo corte e olha o cânion de cima pra baixo, a partir dos mirantes — incluindo os 2 com piso de vidro suspenso. São dois ângulos da mesma serra, não um substituto do outro.
+
+| | Corte da estrada (SC-370) | Mirantes do Altos do Corvo Branco |
+|---|---|---|
+| Custo | Gratuito | Pago (referência em torno de R$ 80/pessoa) |
+| Ângulo da vista | De dentro do paredão, olhando pra cima | De cima do cânion, olhando pra baixo |
+| Acesso | Carro, moto ou bicicleta, sem hora marcada | Ingresso + horário de funcionamento (8h30 às 17h) |
+| Tempo típico | Minutos, parada rápida no acostamento | Passeio de horas, com 5 mirantes e cafeteria |
+
+Pra quem vai com o tempo curto, dá pra fazer só o corte e seguir viagem. Pra quem quer ver o cânion aberto e passar pelos decks de vidro, o passeio dentro do Altos do Corvo Branco é o complemento — não a substituição.
 
 ## Dicas de quem mora na serra
 

@@ -29,6 +29,10 @@ faq:
     answer: 'O Mirante do Morro da Igreja não exige guia. Já a trilha completa até a Pedra Furada só é permitida com guia credenciado pelo ICMBio em Urubici — é regra de acesso a área de segurança, não apenas recomendação.'
   - question: Com quanto tempo de antecedência preciso retirar o ingresso físico?
     answer: 'Não dá pra retirar com dias de antecedência. O ingresso físico é retirado no próprio dia da visita, na sede do parque em Urubici, antes de subir ao mirante.'
+  - question: O que acontece se eu perder o horário do meu turno agendado?
+    answer: 'O agendamento vale só pra data e turno escolhidos, não existe reserva "flexível" que cobre outro horário. A página oficial do ICMBio não publica uma regra de tolerância pra atraso, então o mais seguro é chegar à guarita com folga em relação ao turno confirmado no seu e-mail — principalmente em dia de alta procura, quando ainda tem fila pra retirar o ingresso físico antes de subir.'
+  - question: Dá pra reagendar a visita se a previsão fechar pra chuva?
+    answer: 'Não existe reagendamento automático por chuva no sistema do ICMBio. Como o agendamento vale só pra uma data e turno — e fazer um segundo "por garantia" cancela os dois, como explicamos no passo a passo — a decisão de ir ou não com previsão ruim é sua. Vale lembrar que o vento no topo costuma abrir a neblina em poucos minutos, mas isso não é garantia de dia claro.'
 relatedSlugs:
   - nascer-do-sol-urubici
   - guia-pratico
@@ -42,7 +46,7 @@ legacySlug: morro-da-igreja-e-pedra-furada-em-urubici-como-agendar-e-dicas-de-qu
 
 Entre tudo que a gente já escreveu sobre Urubici, nenhum outro passeio gera tanta busca — e tanta confusão — quanto o Morro da Igreja e a Pedra Furada. Boa parte dessa confusão não é sobre o passeio em si, é sobre o agendamento: gente que chega à guarita sem reserva e não entra, gente que confunde o mirante rápido com a trilha de um dia inteiro, gente que faz dois agendamentos "pra garantir" e perde os dois. Este guia resolve as duas pontas: o que é o lugar e como agendar sem travar.
 
-## Morro da Igreja e a Pedra Furada
+## O que são o Morro da Igreja e a Pedra Furada?
 
 A 1.822 metros de altitude, o Morro da Igreja é um dos pontos mais altos da Serra Catarinense — no topo, aliás, funciona uma estação de radar do CINDACTA II, que monitora o espaço aéreo da região. O morro e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, unidade de conservação federal administrada pelo ICMBio, e a visita é gratuita, mas com agendamento prévio obrigatório.
 
@@ -55,6 +59,14 @@ A Pedra Furada é a formação que dá nome ao cartão-postal: um paredão de ro
 
 Essa é a confusão mais comum de quem pesquisa esse passeio antes de viajar: existem **duas experiências separadas** no mesmo lugar, e elas não têm nada a ver em esforço, tempo ou liberação de acesso.
 
+| | Mirante do Morro da Igreja | Trilha completa da Pedra Furada |
+| --- | --- | --- |
+| Distância | ~20 m do estacionamento até a borda do cânion | ~8 km de ida e volta |
+| Tempo total | ~2 horas, com deslocamento | 5 a 6 horas de caminhada |
+| Dificuldade | Nenhuma, piso preparado | Média a média-alta |
+| Exige guia credenciado pelo ICMBio | Não | Sim, obrigatório |
+| O que você vê | Pedra Furada e o paredão de frente | O interior da fenda da Pedra Furada + Cânion Três Barras |
+
 ### Mirante do Morro da Igreja
 
 É o passeio rápido e estruturado: do estacionamento até a borda do cânion são só uns 20 metros de caminhada, em piso preparado, sem exigir preparo físico nem guia. Contando o deslocamento de ida e volta e o tempo parado admirando a vista, o programa todo consome cerca de 2 horas. É o que a maioria de quem visita Urubici faz, e é suficiente pra ver a Pedra Furada e o paredão de frente.
@@ -66,6 +78,8 @@ Já a trilha completa é outra categoria de passeio: você caminha pela crista d
 O detalhe que pouco site menciona: **essa trilha só é permitida com guia credenciado pelo ICMBio em Urubici.** Não é recomendação de segurança, é regra de acesso — a área fica próxima de instalação militar (o radar do CINDACTA já citado), e o controle de quem entra ali é restrito por esse motivo, não só pelo risco natural do terreno. Sem guia credenciado, você não consegue sequer iniciar esse trecho.
 
 O acesso a ambos — mirante e início da trilha — é pela SC-370, a cerca de 25 km do centro de Urubici, uns 40 minutos de carro.
+
+Pra ver como essa subida se compara em distância e dificuldade com as outras trilhas da região, o [guia técnico de trilhas de Urubici](/trilhas-urubici-guia-tecnico) coloca todas lado a lado.
 
 ## Como agendar: o passo a passo real
 
