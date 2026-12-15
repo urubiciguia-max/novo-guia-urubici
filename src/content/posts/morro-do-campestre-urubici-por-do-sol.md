@@ -26,6 +26,10 @@ faq:
     answer: 'Tem. O Paradouro Morro do Campestre funciona na propriedade com recepção, banheiros, café e restaurante — dá pra fazer um lanche ou uma refeição completa antes ou depois do pôr do sol, sem precisar voltar direto pro centro com fome.'
   - question: Posso levar meu cachorro?
     answer: 'Geralmente sim, desde que esteja com guia ou coleira. Como é propriedade particular (não é unidade de conservação federal, como o Morro da Igreja), a regra pode variar — confirme ao comprar o ingresso se você for viajar com pet.'
+  - question: Dá pra ver o nascer do sol no Morro do Campestre?
+    answer: 'Não é o indicado. O lugar foi pensado pro pôr do sol — a vista principal olha pro poente, sobre o Vale do Rio Canoas. Quem busca nascer do sol e mar de nuvens tem um roteiro separado, geralmente do outro lado da cidade, no Morro da Igreja.'
+  - question: Tem sinal de celular no Morro do Campestre?
+    answer: 'O sinal costuma ser tão instável no topo quanto já é na estrada de acesso. Se você depende de internet pra pagar com Pix ou avisar alguém do horário de descida, resolva isso ainda no centro de Urubici.'
 relatedSlugs:
   - roteiro-urubici-3-dias
   - o-que-fazer
@@ -49,21 +53,21 @@ São dois mirantes diferentes, em lados diferentes de Urubici, e cada um tem sua
 
 A vista de cima mostra o Vale do Rio Canoas tomando tons de rosa e laranja conforme o sol desce — é essa moldura que faz o lugar valer o deslocamento, mesmo sendo menor e menos conhecido que o Morro da Igreja.
 
-## Como chegar
+## Como chegar ao Morro do Campestre
 
 A saída é pela estrada que liga Urubici a Rio Rufino e Urupema (BR-475), rumo contrário ao Morro da Igreja. O trecho até a entrada da fazenda é de chão batido — tranquilo de dirigir, sem exigir carro alto ou 4x4, dá pra fazer até com carro 1.0. Dentro da propriedade, o último trecho de subida (cerca de 1,3 km) já está concretado, o que facilita bastante em dia de chuva.
 
 Quem não quer encarar a subida dirigindo tem outra opção: a recepção do próprio parque oferece serviço de transfer até o topo.
 
-## Quanto custa a entrada
+## Quanto custa a entrada no Morro do Campestre
 
 A faixa mais comum fica entre **R$ 25 e R$ 40 por pessoa** — como em qualquer atração particular da serra, o preço varia e muda com frequência, então confirme antes de ir em vez de confiar num valor fixo. Aceitam Pix e cartão, mas vale guardar uma reserva em dinheiro: o sinal de internet nesse trecho de estrada rural costuma cair.
 
-## A escadaria até o mirante
+## A escadaria: 124 degraus até o mirante
 
 Pra chegar no ponto mais alto, o caminho é por rampas e escadaria de concreto — cerca de 124 degraus. É esforço moderado, nada que exija preparo físico de trilha pesada, mas calçado fechado e de sola firme ajuda, principalmente se você for ficar até a luz baixar de verdade.
 
-## Melhor horário pro pôr do sol
+## Melhor horário para o pôr do sol no Morro do Campestre
 
 A dica mais repetida por quem já foi: chegue de 30 a 60 minutos antes do horário oficial do pôr do sol do seu dia. A luz boa — aquela que pinta o Vale do Rio Canoas em tons de rosa e laranja — acontece antes do que qualquer previsão de app indica, e quem chega "na hora" geralmente vê só o fim da festa. O local funciona todos os dias, geralmente das 9h às 18h, então vale checar se o pôr do sol da sua data cabe dentro desse horário, principalmente no verão, quando o sol se põe mais tarde.
 
@@ -88,6 +92,10 @@ O vento no topo também costuma surpreender quem sentiu só o friozinho ameno da
 }
 ```
 
+## Dá pra ver o nascer do sol no Morro do Campestre também?
+
+Não é o indicado. O Morro do Campestre foi pensado pro **pôr do sol** — a vista principal olha pro poente, sobre o Vale do Rio Canoas, e é nesse fim de tarde que o lugar entrega o que promete. Quem procura nascer do sol e mar de nuvens tem um roteiro diferente: o [guia de nascer do sol em Urubici](/nascer-do-sol-urubici) explica onde e como ver, geralmente do outro lado da cidade, no Morro da Igreja — vale tratar os dois mirantes como passeios separados, em dias (ou pelo menos turnos) diferentes.
+
 ## Depois que o sol se põe: a volta no escuro
 
 Boa parte de quem vai embora insatisfeito não é por causa da vista — é por descer os 124 degraus e andar até o carro já sem luz nenhuma, sem ter levado nada pra iluminar o caminho. Esse trecho não tem iluminação própria, e o celular no modo lanterna não dura nem ilumina bem o suficiente pra escada de concreto. Uma lanterna de cabeça resolve isso sem ocupar as mãos, que você vai precisar livres pro corrimão.
@@ -111,13 +119,19 @@ Boa parte de quem vai embora insatisfeito não é por causa da vista — é por 
 }
 ```
 
-## Infraestrutura: tem onde comer e banheiro
+## Infraestrutura: restaurante, banheiro e recepção no Paradouro Morro do Campestre
 
 O Paradouro Morro do Campestre funciona na própria propriedade, com recepção, banheiros, café e restaurante — dá pra fazer um lanche ou uma refeição completa antes ou depois do pôr do sol, sem precisar voltar com fome pro centro.
 
-## Pets, chuva e outras dúvidas práticas
+## Pets, sinal de celular e outras dúvidas práticas
 
-Pets costumam ser aceitos com guia ou coleira, mas como é propriedade particular — não é unidade de conservação federal — a regra pode variar; confirme ao comprar o ingresso se estiver viajando com animal. Em dia de chuva ou neblina fechada, pense bem antes de ir: é exatamente o tipo de passeio que perde a graça quando a vista do vale desaparece, e a escada de concreto fica mais traiçoeira molhada.
+Pets costumam ser aceitos com guia ou coleira, mas como é propriedade particular — não é unidade de conservação federal — a regra pode variar; confirme ao comprar o ingresso se estiver viajando com animal.
+
+Sinal de celular no topo costuma ser tão instável quanto o da estrada de acesso — se for contar com internet pra pagar por Pix ou avisar alguém do horário de descida, resolva isso ainda no centro de Urubici, onde a conexão é mais confiável.
+
+Quanto tempo ficar no local varia de visitante pra visitante: tem quem suba, veja a formação da "janela" e o início do pôr do sol e já desça, e tem quem fique até o céu escurecer de verdade, depois do horário de pico citado acima, pra ver as primeiras estrelas sobre o Vale do Rio Canoas.
+
+Em dia de chuva ou neblina fechada, pense bem antes de ir: é exatamente o tipo de passeio que perde a graça quando a vista do vale desaparece, e a escada de concreto fica mais traiçoeira molhada.
 
 ```affiliate-card
 {

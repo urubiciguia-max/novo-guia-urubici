@@ -48,6 +48,14 @@ A Cascata do Avencal tem cerca de 100 metros de queda, formada pelo Riacho do Fu
 
 Do outro lado do cânion fica o Parque Cascata do Avencal (também chamado Parque Quedas do Avencal), com ingresso próprio e separado do Mundo Novo. É dali que sai a trilha inferior, a única forma de ver a queda de baixo, de frente, em vez de olhar de cima pelo deck.
 
+## Qual parque vale mais a pena, se eu só puder escolher um?
+
+Depende do que pesa mais pra você: ver a queda de cima, com estrutura e deck de vidro, ou ver de baixo, caminhando até a base. Quem prioriza foto, conforto e pouco esforço físico sai ganhando no Parque Mundo Novo — o deck avança sobre o cânion, tem elevador pra quem não quer subir a pé e add-ons como a tirolesa. Quem prioriza contato com a mata e quer ver a queda de frente, sem vidro nem distância do mirante de cima, sai ganhando no Parque Cascata do Avencal, mesmo topando com uma trilha de nível moderado e pedras escorregadias pelo caminho. Com calma e o dia inteiro, dá pra fechar os dois; com o tempo curto, escolha pelo que você mais valoriza — vista estruturada de cima ou experiência de trilha até a base.
+
+## Dá pra visitar os dois parques no mesmo dia?
+
+Dá, sim. Os dois ficam em lados opostos do mesmo cânion — não são passeios em cidades diferentes, então o deslocamento entre eles não toma a viagem toda. Reserve um bloco de tempo pra cada um: no Mundo Novo, o passeio pelo deck e os add-ons que você escolher (elevador, tirolesa) tomam um tempo; na trilha até a base, a descida, a volta com cuidado nas pedras molhadas e o tempo parado curtindo a queda de frente também pedem calma, sem pressa. Com o dia inteiro livre e dentro da janela de luz boa (10h às 14h), dá pra encaixar os dois sem correria.
+
 ## A trilha inferior: o que esperar
 
 O caminho desce entre mata fechada até a base da cachoeira, com spray de água gelada no ar o trajeto todo — e é justamente esse spray que deixa as pedras do caminho lisas e escorregadias. Nível moderado, não recomendado pra quem tem mobilidade reduzida. Em compensação, é a única perspectiva que mostra a queda inteira de frente, sem o vidro nem a distância do mirante de cima.

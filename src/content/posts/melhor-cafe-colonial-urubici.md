@@ -21,7 +21,11 @@ faq:
   - question: Tem opção vegana, sem lactose ou sem glúten?
     answer: 'O Café Rural Vale da Neblina avisa que tem opção sem glúten e sem lactose, desde que você avise na chegada — a mesa é farta, mas nem todo item serve pra quem tem restrição, então vale perguntar item por item antes de se servir. Nos outros três, pergunte direto no local antes de sentar: café colonial de interior costuma ter mais pão, embutido e queijo do que opção vegana de verdade.'
   - question: Qual a diferença entre café colonial e padaria colonial comum?
-    answer: 'Café colonial é um evento: mesa farta por peso fixo, servida num horário determinado, com torta, bolo, pão, frio, geleia e queijo numa sequência só, geralmente numa propriedade rural ou num salão temático. Padaria colonial é outra coisa — você compra o pão ou o bolo avulso, no balcão, e sai andando. A Confeitaria e Panificadora Beckhauser, também no centro de Urubici, é desse segundo tipo: resolve rápido e custa bem menos, mas não é a experiência completa de mesa farta.'
+    answer: 'Café colonial é um evento: mesa farta por peso fixo, servida num horário determinado, com torta, bolo, pão, frio, geleia e queijo numa sequência só, geralmente numa propriedade rural ou num salão temático. Padaria colonial é outra coisa — você compra o pão ou o bolo avulso, no balcão, e sai andando. A Confeitaria e Panificadora Beckhauser, também no centro de Urubici, é desse segundo tipo: resolve rápido e custa bem menos, mas não é a experiência completa de mesa farta. O formato "mesa farta" tem raiz na tradição de colônia alemã e italiana do Sul do Brasil — o mesmo tipo de serviço que você encontra em polos como Gramado e o Vale do Itajaí — e na serra catarinense ele ganhou cara rural, com fogão à lenha e produção própria.'
+  - question: Café colonial dá pra substituir o almoço, ou é só café da manhã?
+    answer: 'Dá, sim. Nos quatro endereços deste guia o horário de funcionamento é amplo — alguns abrem às 7h30 e vão até as 18h —, então a mesa farta cobre tanto quem chega de manhã quanto quem só consegue parar no começo da tarde. Não existe um horário único de "café da manhã"; é mais parecido com um almoço prolongado em formato de mesa farta, por isso costuma render o dia todo sem precisar de outra refeição pesada depois.'
+  - question: Quanto tempo dura a experiência de café colonial?
+    answer: 'Não tem hora marcada pra levantar da mesa — a lógica do café colonial é servir à vontade, sem pressa, até você decidir que já repetiu o suficiente. Como o horário de funcionamento dos quatro endereços deste guia é amplo, dá pra se programar com calma; só vale ficar de olho no horário de fechamento se você for um dos últimos grupos do dia, pra não ser pego de surpresa.'
 relatedSlugs:
   - onde-comer-urubici
   - onde-ficar-urubici
@@ -33,7 +37,7 @@ ctaComentarios: |-
 legacySlug: melhor-cafe-colonial-urubici
 ---
 
-Urubici tem pelo menos quatro cafés coloniais que valem o desvio de rota, e cada um serve melhor um momento diferente de viagem — não existe "o melhor" isolado, existe o que combina com o seu dia. Este guia separa por lugar no roteiro: quem vai pra Serra do Corvo Branco de manhã, quem está no centro sem carro, quem só pode ir no fim de semana e quem vai ficar hospedado perto do Morro da Igreja. No fim, uma hospedagem de clima colonial de verdade, pra fechar o pacote.
+Urubici tem pelo menos quatro cafés coloniais que valem o desvio de rota, e cada um serve melhor um momento diferente de viagem — não existe "o melhor" isolado, existe o que combina com o seu dia. Café colonial, nesse formato de serra, é mesa farta por valor fixo por pessoa: pão, frio, geleia, bolo e torta na mesma mesa, servida num horário amplo que costuma ir da manhã ao fim da tarde — dá pra substituir o almoço sem problema, sem hora marcada pra levantar da mesa. Este guia separa por lugar no roteiro: quem vai pra Serra do Corvo Branco de manhã, quem está no centro sem carro, quem só pode ir no fim de semana e quem vai ficar hospedado perto do Morro da Igreja. No fim, uma hospedagem de clima colonial de verdade, pra fechar o pacote.
 
 ## No caminho da Serra do Corvo Branco: Café Rural Vale da Neblina
 
