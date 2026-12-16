@@ -165,7 +165,7 @@ Travessia de rio raso e trecho de lama fazem parte do roteiro em boa parte dos p
   "button1Color": "orange",
   "button1Provider": "amazon",
   "button2Text": "Ver no Mercado Livre",
-  "button2Url": "https://meli.la/2HD7o3C",
+  "button2Url": "https://meli.la/1HCfWFJ",
   "button2Provider": "mercadolivre",
   "tip": "Protege celular, documentos e troca de roupa de respingo e de pancada de lama — útil tanto no 4x4 quanto na trilha a pé até o Espraiado."
 }
