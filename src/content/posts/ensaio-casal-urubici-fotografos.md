@@ -51,7 +51,7 @@ Quem quer fazer um **ensaio de casal em Urubici** tem quatro cenários concorren
 
 A combinação que atrai fotógrafo de casal pra Urubici é rara fora da Serra Catarinense: cânion aberto, araucária isolada no meio do campo e neblina subindo do vale em questão de minutos, dentro do mesmo fim de tarde. No inverno, geada e frio de verdade mudam o visual por completo — casaco pesado e vapor saindo da boca entram na composição sem precisar de efeito nenhum. Na primavera e no verão, o verde mais forte e o céu mais limpo dão outro tom pras mesmas fotos, com menos neblina e mais luz direta. É por isso que o mesmo casal às vezes volta duas vezes à serra: a estação muda a foto inteira. Quem já está organizando uma viagem romântica maior, não só o ensaio, encontra a sequência completa no [roteiro de lua de mel em Urubici](/lua-de-mel-urubici-roteiro).
 
-## Os 5 Melhores Fotógrafos de Urubici (Curadoria 2026)
+## Os 5 Melhores Fotógrafos de Urubici (Curadoria 2027)
 
 Nem todo fotógrafo listado por aí como "especialista em Urubici" tem, de fato, trabalho comprovado na serra — por isso, nesta curadoria, cada nome vem com o nível real de confirmação que encontramos, sem inventar portfólio ou perfil de rede social pra ninguém.
 

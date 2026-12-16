@@ -73,7 +73,7 @@ O [guia completo do Morro do Campestre](/morro-do-campestre-urubici-por-do-sol) 
 
 Esse é citado por quem viaja com pet como opção de trilha leve, com passarela de madeira — mas não encontramos endereço, preço nem política de pet atualizados em fonte independente confiável. Trate como "vale perguntar direto antes de ir", não como informação fechada — a mesma régua que já usamos pra esse mesmo lugar no guia de Urubici com crianças.
 
-## Pousadas que amam Pets (Seleção 2026)
+## Pousadas que amam Pets (Seleção 2027)
 
 O [guia completo de onde ficar em Urubici](/onde-ficar) já recomenda justamente estas três pra quem viaja com pet, por serem chalés isolados com menos área comum compartilhada com outros hóspedes:
 
