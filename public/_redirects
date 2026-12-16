@@ -2,9 +2,40 @@
 # Astro copia este arquivo de public/ pra dist/ automaticamente no build.
 # Docs: https://developers.cloudflare.com/pages/configuration/redirects/
 #
-# Ainda sem regras reais — não há conteúdo migrado de outro domínio até agora.
 # Exemplo de sintaxe pra quando precisar (ex: migrar URL antiga pra nova):
 # /pousadas-urubici   /onde-ficar   301
-/cachoeiras-secretas-urubici   /o-que-fazer   301
 /morro-da-igreja-e-pedra-furada-em-urubici-como-agendar-e-dicas-de-quem-mora-aqui-guia   /morro-da-igreja-pedra-furada-urubici   301
 /onde-ficar-urubici   /onde-ficar   301
+
+# Imagens de capa herdadas do WP antigo (guiadeurubici.com.br/wp-content/uploads/...).
+# Sem essas regras, no dia do cutover de DNS TODA imagem de capa dos artigos
+# migrados vira 404 de uma vez (o pipeline de imagem do Astro gera nome com
+# hash, nunca igual à URL antiga) — isso derruba o ranking acumulado em quase
+# 1 ano no Google Imagens (caso confirmado: a foto de neve já rankeia hoje).
+#
+# RESSALVA: o path /_astro/....HASH.webp muda sempre que o arquivo-fonte da
+# imagem for reprocessado/trocado (novo build = novo hash). Se isso acontecer,
+# a regra abaixo volta a 404 e precisa ser atualizada à mão. Alternativa mais
+# duradoura (não implementada agora): redirecionar a imagem antiga direto pra
+# URL da PÁGINA nova (301 imagem → página) em vez de imagem → imagem — nunca
+# quebra de novo, mas perde a granularidade de apontar pro arquivo exato.
+/wp-content/uploads/2026/06/cachoeiras-secretas-em-urubici.webp   /_astro/cachoeiras-secretas-urubici-capa.DELpTlQ9_Z2lVFB7.webp   301
+/wp-content/uploads/2026/06/Canion-do-Espraiado-em-Urubici.webp   /_astro/o-que-fazer-canion-espraiado.CiwFzWsm_2231EX.webp   301
+/wp-content/uploads/2026/06/O-Deck-de-Vidro.webp   /_astro/cascata-avencal-urubici-capa.CtQV3zPO_li5P3.webp   301
+/wp-content/uploads/2026/10/cavalgada-em-urubici-trilha-araucaria.webp   /_astro/cavalgada-em-urubici-capa.C8FOyB2U_4DspW.webp   301
+/wp-content/uploads/2026/02/estrada-br-282-urubici-nova.webp   /_astro/como-chegar-em-urubici-capa.M__U3NaK_Z1opRGl.webp   301
+/wp-content/uploads/2026/08/ensaio-fotografico-casal-urubici-canion.webp   /_astro/ensaio-casal-urubici-fotografos-capa.CSu0mFS3_Z1rHwd2.webp   301
+/wp-content/uploads/2026/06/lua-de-mel-urubici.webp   /_astro/lua-de-mel-urubici-roteiro-capa.ByyUoqRw_18aVrs.webp   301
+/wp-content/uploads/2026/06/cafe-colonial-em-Urubici.webp   /_astro/melhor-cafe-colonial-urubici-capa.Cto0gSAD_Z1ELUXC.webp   301
+/wp-content/uploads/2026/06/Pedra_furada_em_Urubici.webp   /_astro/morro-da-igreja-pedra-furada-urubici-capa.1m0COxfb_2rclay.webp   301
+/wp-content/uploads/2026/06/Morro_do_Campestre.webp   /_astro/roteiro-urubici-3-dias-morro-campestre.BoKMDclu_1Mxy6v.webp   301
+/wp-content/uploads/2026/11/nascer-do-sol-urubici-mar-de-nuvens.webp   /_astro/nascer-do-sol-urubici-capa.DASMnYqI_tOvEi.webp   301
+/wp-content/uploads/2026/06/Neve-em-Urubici-1.webp   /_astro/onde-ver-neve-urubici-capa.Cldm_hAf_Z13l8R4.webp   301
+/wp-content/uploads/2026/05/O-que-fazer-em-Urubici-a-NOITE-1.webp   /_astro/urubici-noite-capa.CiRvIFeb_Zb9IAw.webp   301
+/wp-content/uploads/2026/06/o-que-fazer-urubici-chuva-cabana.webp   /_astro/chuva-urubici-capa.CtXAEhqz_10ogBE.webp   301
+/wp-content/uploads/2026/06/planejamento-custos-viagem-urubici-2026.webp   /_astro/quanto-custa-viajar-urubici-capa.Dnt6jcMP_2pNOOY.webp   301
+/wp-content/uploads/2026/06/Estrada-da-Serra-do-Corvo-Branco-em-Urubici-com-neblina.webp   /_astro/o-que-fazer-capa.Dqgi5pLG_yD9DB.webp   301
+/wp-content/uploads/2026/06/Estrada-da-Serra-do-Corvo-Branco.webp   /_astro/serra-do-corvo-branco-guia-capa.Berw-Ajh_Z2opJkz.webp   301
+/wp-content/uploads/2026/06/A-Estrada-Epica-1.webp   /_astro/serra-do-rio-do-rastro-bate-volta-urubici-capa.CeOuOUcE_C9xLA.webp   301
+/wp-content/uploads/2026/06/trilhas-em-urubici-1.webp   /_astro/trilhas-urubici-guia-tecnico-capa.fLqDWO4o_iSCVC.webp   301
+/wp-content/uploads/2026/06/viniculas-guia.webp   /_astro/vinicolas-altitude-urubici-capa.wmWO4Ffp_1E6Hv7.webp   301
