@@ -42,6 +42,21 @@
   --ml-yellow: #ffe600;
   --kayak-orange: #ff690f;
 
+  /* --instagram-pink (2026-12-16, novo provider "instagram") -- a cor
+     "oficial" de hoje do Instagram é um gradiente de 5 pontas (amarelo
+     #feda75 -> laranja #fa7e1e -> rosa #d62976 -> roxo #962fbf -> azul
+     #4f5bd5). Calculei contraste de texto branco contra a ponta mais clara
+     (#feda75): ~1.2:1 -- falha AA catastroficamente, gradiente completo
+     inteiro atrás de texto branco está fora de cogitação. Testei também a
+     cor sólida mais citada como "Instagram pink" (#E1306C): branco sobre
+     ela dá 4.34:1, FICA ABAIXO do mínimo AA (4.5:1) por pouco -- também
+     descartada. Escolhi em vez disso `#C13584`, uma das 10 paradas
+     documentadas do gradiente oficial da marca (não inventada) com tom
+     ainda reconhecível como "rosa/magenta Instagram" -- branco sobre
+     --instagram-pink dá 5.11:1, acima do mínimo AA (4.5:1), com folga
+     comparável à do --kayak-orange (5.4:1) já aceita no projeto. */
+  --instagram-pink: #c13584;
+
   /* tipografia */
   --font-display: 'Poppins', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;

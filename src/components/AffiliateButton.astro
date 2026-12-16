@@ -19,14 +19,14 @@ import { affiliateIconHtml } from '../lib/affiliate-icons.mjs';
  *
  * `icon` (2026-12-08) -- opcional, injeta o glifo oficial da marca (ver
  * `src/lib/affiliate-icons.mjs`, fonte única de verdade compartilhada com
- * `remark-affiliate-card.mjs`) ao lado do texto do botão. Só aceita os 4
- * providers com glifo cadastrado -- os demais (`green`/`charcoal`/
- * `blue-dark`/`orange`/`red`) não têm ícone de marca associado, por isso
- * `icon` é independente de `variant`, não existe mapeamento 1:1 entre os
- * dois.
+ * `remark-affiliate-card.mjs`) ao lado do texto do botão. Só aceita os 5
+ * providers com glifo cadastrado (`instagram` entrou em 2026-12-16) -- os
+ * demais (`green`/`charcoal`/`blue-dark`/`orange`/`red`) não têm ícone de
+ * marca associado, por isso `icon` é independente de `variant`, não existe
+ * mapeamento 1:1 entre os dois.
  */
-type Variant = 'green' | 'charcoal' | 'booking' | 'amazon' | 'ml' | 'kayak' | 'blue-dark' | 'orange' | 'red';
-type BrandIcon = 'amazon' | 'booking' | 'mercadolivre' | 'kayak';
+type Variant = 'green' | 'charcoal' | 'booking' | 'amazon' | 'ml' | 'kayak' | 'instagram' | 'blue-dark' | 'orange' | 'red';
+type BrandIcon = 'amazon' | 'booking' | 'mercadolivre' | 'kayak' | 'instagram';
 
 interface Props {
   href: string;
@@ -128,6 +128,17 @@ const iconHtml = icon ? affiliateIconHtml(icon) : '';
 
   .affiliate-btn--kayak:hover {
     filter: brightness(0.92);
+  }
+
+  /* --instagram-pink escolhida (não o gradiente oficial de 5 cores) --
+     razão de contraste calculada em `tokens.css`, junto da variável. */
+  .affiliate-btn--instagram {
+    background: var(--instagram-pink);
+    color: #fff;
+  }
+
+  .affiliate-btn--instagram:hover {
+    filter: brightness(1.1);
   }
 
   .affiliate-btn--blue-dark {

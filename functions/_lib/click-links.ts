@@ -135,6 +135,14 @@ export const CLICK_LINKS: Record<string, ClickLink> = {
     label: 'Terras do Sul Hostel e Camping — Localização',
     url: 'https://www.google.com/maps/search/?api=1&query=Terras+do+Sul+Hostel+Camping+Estrada+Geral+Rio+do+Bispo+Urubici+SC',
   },
+  'vo-vicente-site': {
+    label: 'Vô Vicente — Instagram',
+    url: 'https://www.instagram.com/restaurantevovicente/?hl=pt-br',
+  },
+  'vo-vicente-mapa': {
+    label: 'Vô Vicente — Localização',
+    url: 'https://maps.app.goo.gl/1dx6smNJ7vTTZncF8',
+  },
 };
 
 export function resolveClickLink(slug: string): ClickLink | null {

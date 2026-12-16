@@ -108,6 +108,7 @@ const PROVIDER_TO_VARIANT = {
   booking: 'booking',
   mercadolivre: 'ml',
   kayak: 'kayak',
+  instagram: 'instagram',
 };
 const VALID_BUTTON_PROVIDERS = new Set(Object.keys(PROVIDER_TO_VARIANT));
 
