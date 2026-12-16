@@ -124,7 +124,7 @@ Os valores e a duração das cavalgadas em Urubici variam conforme a complexidad
 - **Passeios de meio período (2h a 4h):** Os mais populares. Incluem travessia de riachos e mirantes naturais. Os valores giram em torno de ***R$200 a R$350*** por pessoa.
 - **Cavalgadas de dia inteiro (com piquenique ou almoço campeiro):** Experiências imersivas que incluem paradas estratégicas para refeições típicas. Podem custar de ***R$450 a R$700*** por pessoa.
 
-Geralmente, grupos menores têm atendimento mais personalizado. Se você estiver viajando em alta temporada (inverno ou feriados prolongados), agendar com antecedência é obrigatório para não ficar sem vaga nas principais fazendas de turismo rural. Como cada fazenda ou agência define o próprio preço, vale sempre confirmar o valor atualizado diretamente com a operadora escolhida antes de fechar a reserva. Para evitar perrengues com horários e agendamentos, consulte nosso [guia de agências de passeios em Urubici](/o-que-fazer).
+Geralmente, grupos menores têm atendimento mais personalizado. Se você estiver viajando em alta temporada (inverno ou feriados prolongados), agendar com antecedência é obrigatório para não ficar sem vaga nas principais fazendas de turismo rural. Como cada fazenda ou agência define o próprio preço, vale sempre confirmar o valor atualizado diretamente com a operadora escolhida antes de fechar a reserva. Para evitar perrengues com horários e agendamentos, consulte nosso [guia de agências de passeios em Urubici](/agencias-passeios-urubici-guia).
 
 ## Dicas de segurança e bem-estar animal em Urubici
 
