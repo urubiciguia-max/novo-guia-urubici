@@ -143,6 +143,46 @@ export const CLICK_LINKS: Record<string, ClickLink> = {
     label: 'Vô Vicente — Localização',
     url: 'https://maps.app.goo.gl/1dx6smNJ7vTTZncF8',
   },
+
+  // Chalés A-Frame -- benta-rosa não tem "-site" porque o botão 1 vai
+  // direto pro Booking.com (fora do /ir/, pra não quebrar o LinkSwap da
+  // Stay22 -- ver nota em click-links.ts acima sobre Amazon/Kayak/Booking).
+  'hope-valley-site': {
+    label: 'Hope Valley Chalés — Instagram',
+    url: 'https://www.instagram.com/hopevalleyurubici/',
+  },
+  'hope-valley-mapa': {
+    label: 'Hope Valley Chalés — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Hope+Valley+Chales+Santa+Tereza+Estrada+do+Corvo+Branco+Urubici+SC',
+  },
+  'benta-rosa-mapa': {
+    label: 'Benta Rosa Chalés de Luxo — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Benta+Rosa+Chales+de+Luxo+Estrada+Geral+do+Morro+da+Igreja+Vacariano+Urubici+SC',
+  },
+  'avencal-afr-site': {
+    label: 'Cabanas do Avencal — Instagram',
+    url: 'https://www.instagram.com/cabanasdoavencal/',
+  },
+  'avencal-afr-mapa': {
+    label: 'Cabanas do Avencal — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Cabanas+do+Avencal+Estrada+Geral+Rio+Capoeiras+Urubici+SC',
+  },
+  'montanha-site': {
+    label: 'Cabana da Montanha — Instagram',
+    url: 'https://www.instagram.com/cabanadamontanha_urubici/',
+  },
+  'montanha-mapa': {
+    label: 'Cabana da Montanha — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Cabana+da+Montanha+Mundo+Novo+Urubici+SC',
+  },
+  'luar-serra-site': {
+    label: 'Chalé Luar da Serra — Site Oficial',
+    url: 'https://www.vempraserra.com.br/',
+  },
+  'luar-serra-mapa': {
+    label: 'Chalé Luar da Serra — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Chale+Luar+da+Serra+Rua+Jose+Rabelo+Flores+Aguas+Brancas+Urubici+SC',
+  },
 };
 
 export function resolveClickLink(slug: string): ClickLink | null {
