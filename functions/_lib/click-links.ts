@@ -183,6 +183,33 @@ export const CLICK_LINKS: Record<string, ClickLink> = {
     label: 'Chalé Luar da Serra — Localização',
     url: 'https://www.google.com/maps/search/?api=1&query=Chale+Luar+da+Serra+Rua+Jose+Rabelo+Flores+Aguas+Brancas+Urubici+SC',
   },
+
+  // Glamping -- velha-montanha e orion não têm "-site" porque o botão 1 vai
+  // direto pro Booking.com (fora do /ir/, mesma regra Stay22 do Benta Rosa).
+  'vale-corujas-site': {
+    label: 'Vale das Corujas — Site Oficial',
+    url: 'https://valedascorujas.com.br/',
+  },
+  'vale-corujas-mapa': {
+    label: 'Vale das Corujas — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Vale+das+Corujas+Urubici+SC',
+  },
+  'velha-montanha-mapa': {
+    label: 'Refúgio Velha Montanha — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Refugio+Velha+Montanha+Mundo+Novo+Urubici+SC',
+  },
+  'le-refuge-site': {
+    label: 'Le Refuge Urubici — Site Oficial',
+    url: 'https://www.lerefugeurubici.com.br/',
+  },
+  'le-refuge-mapa': {
+    label: 'Le Refuge Urubici — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Le+Refuge+Urubici+Estrada+Geral+dos+Bitus+6+Morro+da+Igreja+Urubici+SC',
+  },
+  'orion-mapa': {
+    label: 'Orion Glamping — Localização',
+    url: 'https://www.google.com/maps/search/?api=1&query=Orion+Glamping+Estrada+Geral+Santa+Tereza+Lote+6+Morro+da+Igreja+Urubici+SC',
+  },
 };
 
 export function resolveClickLink(slug: string): ClickLink | null {
