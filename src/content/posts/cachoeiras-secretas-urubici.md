@@ -14,7 +14,7 @@ coverAlt: 'Queda d''água alta despencando por paredão de rocha arenítica até
 coverCredit: 'Foto: Leomar Teichmann/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Quais são as cachoeiras secretas de Urubici?
     answer: 'São quatro, depois de checar contra fonte independente (Wikiloc, AllTrails, Tripadvisor, portal oficial de turismo): Cascata do Vacariano, Cachoeira da Neve, Trilha das Sete Quedas e Cachoeira do Rio dos Bugres. Listas que citam seis, sete ou oito nomes costumam incluir cachoeiras sem nenhuma fonte que confirme a existência fora do próprio anúncio — por isso ficamos só com as quatro verificadas.'
@@ -41,7 +41,7 @@ ctaComentarios: |-
 legacySlug: cachoeiras-secretas-urubici
 ---
 
-Procura "cachoeiras secretas em Urubici" e encontra lista de seis, sete, oito quedas — boa parte sem nenhuma fonte que confirme a existência fora do próprio anúncio. A gente checou contra fonte independente (Wikiloc, AllTrails, Tripadvisor, portal oficial de turismo de Urubici, Wikimedia Commons) e sobraram quatro cachoeiras que existem de verdade e ficam fora do roteiro mais batido: Cascata do Vacariano, Cachoeira da Neve, Trilha das Sete Quedas e Cachoeira do Rio dos Bugres. Nenhuma delas é a Cascata do Avencal — essa é a mais famosa da região, já tem [guia próprio no site](/o-que-fazer), e não entra nesta lista.
+Procura "cachoeiras secretas em Urubici" e encontra lista de seis, sete, oito quedas — boa parte sem nenhuma fonte que confirme a existência fora do próprio anúncio. A gente checou contra fonte independente (Wikiloc, AllTrails, Tripadvisor, portal oficial de turismo de Urubici, Wikimedia Commons) e sobraram quatro cachoeiras que existem de verdade e ficam fora do roteiro mais batido: Cascata do Vacariano, Cachoeira da Neve, Trilha das Sete Quedas e Cachoeira do Rio dos Bugres. Nenhuma delas é a Cascata do Avencal — essa é a mais famosa da região, já tem artigo próprio dentro do [guia completo de o que fazer em Urubici](/o-que-fazer), e não entra nesta lista.
 
 ## Cascata do Vacariano: a queda mais isolada da lista
 
@@ -164,4 +164,4 @@ Nenhuma das quatro fica perto da outra — Vacariano, Cachoeira da Neve e Rio do
 }
 ```
 
-Depois da trilha, uma refeição farta ajuda a repor energia — o [guia completo de onde comer em Urubici](/onde-comer-urubici) reúne as opções. E pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) organiza as pousadas por perfil de viagem.
+Depois da trilha, uma refeição farta ajuda a repor energia antes de seguir pro próximo ponto do roteiro. E pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) organiza as pousadas por perfil de viagem.

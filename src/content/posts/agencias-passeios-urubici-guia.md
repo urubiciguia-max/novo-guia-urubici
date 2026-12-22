@@ -14,7 +14,7 @@ coverAlt: 'Jipe 4x4 branco enlameado parado numa trilha de terra em Urubici, gui
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Preciso mesmo contratar uma agência pra andar em Urubici?
     answer: 'Não pra tudo. O centro da cidade, o Morro do Campestre e a Serra do Corvo Branco dá pra visitar com carro comum e sem guia. Mas pra Cânion do Espraiado, Pedra Furada e qualquer trilha técnica no Parque Nacional de São Joaquim, agência ou condutor credenciado deixa de ser conveniência e vira exigência de acesso ou de segurança real — não é venda forçada.'
@@ -42,7 +42,7 @@ ctaComentarios: |-
 legacySlug: agencias-passeios-urubici-guia
 ---
 
-A pergunta não é "preciso de agência em Urubici?" — é "pra qual passeio, especificamente?". Boa parte da cidade se visita de carro comum, sem guia e sem custo extra. Mas uma parte real da serra — o Cânion do Espraiado, a Pedra Furada, qualquer trilha técnica dentro do Parque Nacional de São Joaquim — só se visita com condutor credenciado ou 4x4 de agência, e aí vira regra de acesso ou de segurança, não capricho. Este guia separa claramente onde você economiza indo por conta própria, onde a agência é mesmo obrigatória, quanto isso custa de verdade e, principalmente, **quais agências reais operam em Urubici hoje** — com o que conseguimos confirmar de cada uma e o que ficou como critério geral por falta de confirmação.
+A pergunta não é "preciso de agência em Urubici?" — é "pra qual passeio, especificamente?". Boa parte da cidade se visita de carro comum, sem guia e sem custo extra. Mas uma parte real da serra — o Cânion do Espraiado, a Pedra Furada, qualquer trilha técnica dentro do Parque Nacional de São Joaquim — só se visita com condutor credenciado ou 4x4 de agência, e aí vira regra de acesso ou de segurança, não capricho. Este guia é um recorte do [guia completo de o que fazer em Urubici](/o-que-fazer) e separa claramente onde você economiza indo por conta própria, onde a agência é mesmo obrigatória, quanto isso custa de verdade e, principalmente, **quais agências reais operam em Urubici hoje** — com o que conseguimos confirmar de cada uma e o que ficou como critério geral por falta de confirmação.
 
 ## Quando o carro comum resolve, sem precisar de agência
 
@@ -173,4 +173,4 @@ Travessia de rio raso e trecho de lama fazem parte do roteiro em boa parte dos p
 
 ## Onde dormir e comer antes ou depois do passeio
 
-Quem fecha um dia inteiro de 4x4 ou trekking guiado costuma preferir dormir perto do ponto de encontro da agência, pra não rodar estrada de serra de madrugada. O [guia completo de onde ficar em Urubici](/onde-ficar) separa as opções por região, e o [guia de onde comer em Urubici](/onde-comer-urubici) ajuda a decidir entre um café reforçado antes de sair cedo ou um jantar mais completo depois de um dia de trilha. Pra fechar o roteiro da viagem inteira — clima, estrada, o que levar na mala — o [guia prático de Urubici](/guia-pratico) junta tudo isso num só lugar, e o [guia definitivo do que fazer em Urubici](/o-que-fazer) lista as atrações pra decidir quais encaixar com agência e quais fazer por conta própria.
+Quem fecha um dia inteiro de 4x4 ou trekking guiado costuma preferir dormir perto do ponto de encontro da agência, pra não rodar estrada de serra de madrugada — o [guia completo de onde ficar em Urubici](/onde-ficar) separa as opções por região. Pra fechar o roteiro da viagem inteira — clima, estrada, o que levar na mala — o [guia prático de Urubici](/guia-pratico) junta tudo isso num só lugar, e o [guia definitivo do que fazer em Urubici](/o-que-fazer) lista as outras atrações pra decidir quais encaixar com agência e quais fazer por conta própria.

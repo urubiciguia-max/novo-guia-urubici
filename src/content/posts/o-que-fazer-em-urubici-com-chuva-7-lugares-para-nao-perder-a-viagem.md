@@ -13,7 +13,7 @@ coverAlt: Pessoa segurando xícara de café em frente a janela com chuva e arauc
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: O que fazer em Urubici quando está chovendo?
     answer: 'O ideal é trocar mirante e trilha por programa coberto: vinícola, café colonial, caverna e o Centro de Informações Turísticas resolvem o dia sem depender de visibilidade. Evite especificamente o Morro da Igreja — com neblina, a visibilidade cai a praticamente zero e o passeio perde o sentido.'
@@ -37,7 +37,7 @@ ctaComentarios: |-
   Conta aqui nos comentários o que você fez pra aproveitar o dia mesmo com o tempo fechado — e se testou algum desses 7 lugares, me diz o que achou.
 ---
 
-Urubici com chuva pede outra estratégia. Mirantes como o [Morro da Igreja](/morro-da-igreja-pedra-furada-urubici) e o [Morro do Campestre](/morro-do-campestre-urubici-por-do-sol) perdem a graça na neblina, trilha de terra vira lama, e insistir nesses programas de altitude só rende frustração e roupa suja — o tempo na serra catarinense muda rápido, então vale checar a previsão hora a hora antes de decidir o roteiro do dia. A troca que funciona é simples: trocar altitude por abrigo — vinícola, café colonial, caverna e os programas cobertos do centro. Separamos 7 lugares que seguram bem o dia quando o tempo fecha em Urubici, com o que esperar de cada um.
+Urubici com chuva pede outra estratégia dentro do [guia definitivo de o que fazer em Urubici](/o-que-fazer): trocar passeio de altitude por programa coberto, sem abrir mão do dia. Mirantes como o [Morro da Igreja](/morro-da-igreja-pedra-furada-urubici) e o [Morro do Campestre](/morro-do-campestre-urubici-por-do-sol) perdem a graça na neblina, trilha de terra vira lama, e insistir nesses programas de altitude só rende frustração e roupa suja — o tempo na serra catarinense muda rápido, então vale checar a previsão hora a hora antes de decidir o roteiro do dia. A troca que funciona é simples: trocar altitude por abrigo — vinícola, café colonial, caverna e os programas cobertos do centro. Separamos 7 lugares que seguram bem o dia quando o tempo fecha em Urubici, com o que esperar de cada um — e se o programa coberto acabar virando noite, o [guia de o que fazer em Urubici à noite](/o-que-fazer-em-urubici-a-noite) já tem o resto do roteiro pronto.
 
 ## 1. Degustação na Vinícola Thera
 

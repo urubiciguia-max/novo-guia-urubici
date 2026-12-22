@@ -12,7 +12,7 @@ coverAlt: 'Formação rochosa do Morro do Campestre, em Urubici, com vista pro V
 coverCredit: 'Foto: Rachmaninoff/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Qual o melhor horário pra ver o pôr do sol no Morro do Campestre?
     answer: 'Chegue com 30 a 60 minutos de antecedência em relação ao horário oficial do pôr do sol do dia — a luz boa pra foto muda mais rápido do que qualquer app prevê, e quem chega na hora exata geralmente perde o melhor momento. O local funciona todos os dias, geralmente das 9h às 18h, então confirme se o horário do pôr do sol da sua data cabe dentro desse funcionamento.'
@@ -42,7 +42,7 @@ ctaComentarios: |-
 legacySlug: morro-do-campestre-urubici-por-do-sol
 ---
 
-Tem gente que chega em Urubici com o Morro do Campestre e o Morro da Igreja trocados na cabeça — são nomes parecidos, mas passeios bem diferentes, em pontos opostos da cidade. E tem outro erro comum, esse mais caro: planejar a chegada pro horário exato do pôr do sol anunciado no app de tempo e perder a melhor parte da luz, que já passou minutos antes. Este guia resolve as duas confusões e cobre o resto — preço, estrada, escada e o que levar pra não voltar no escuro sem lanterna.
+Tem gente que chega em Urubici com o Morro do Campestre e o Morro da Igreja trocados na cabeça — são nomes parecidos, mas passeios bem diferentes, em pontos opostos da cidade. E tem outro erro comum, esse mais caro: planejar a chegada pro horário exato do pôr do sol anunciado no app de tempo e perder a melhor parte da luz, que já passou minutos antes. Este guia é um recorte do [guia completo de o que fazer em Urubici](/o-que-fazer) e resolve as duas confusões, cobrindo o resto — preço, estrada, escada e o que levar pra não voltar no escuro sem lanterna.
 
 ## Morro do Campestre não é o Morro da Igreja
 
@@ -151,6 +151,6 @@ Em dia de chuva ou neblina fechada, pense bem antes de ir: é exatamente o tipo 
 }
 ```
 
-O Morro do Campestre entra bem no fechamento de um dia de viagem — é o programa de fim de tarde do terceiro dia no nosso [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias). Pra organizar o resto da logística, clima por estação e o que levar na mala, o [guia prático de Urubici](/guia-pratico) cobre o que falta.
+O Morro do Campestre entra bem no fechamento de um dia de viagem, como programa clássico de fim de tarde pra quem já está alguns dias na serra. Pra organizar o resto da logística, clima por estação e o que levar na mala, o [guia prático de Urubici](/guia-pratico) cobre o que falta.
 
-Pra ver as outras atrações da serra e montar o restante do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio. Depois do pôr do sol, uma refeição mais robusta cai bem — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. E pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região.
+Pra ver as outras atrações da serra e montar o restante do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio. E pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região.

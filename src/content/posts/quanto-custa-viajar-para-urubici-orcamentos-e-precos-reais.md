@@ -14,7 +14,7 @@ coverAlt: Vista aérea da Serra Catarinense em Urubici, com estrada sinuosa cort
 coverCredit: 'Foto: MARONIL/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: 'Equipe Guia de Urubici'
-category: 'Geral'
+category: 'Guia Prático'
 faq:
   - question: Quanto custa viajar pra Urubici por dia, em média?
     answer: 'Não existe um número único que sirva pra todo mundo — depende muito do perfil de hospedagem e de quantas atrações pagas você vai incluir. Pra dar uma régua: hospedagem sozinha varia de R$ 50 a mais de R$ 1.600 por diária dependendo do padrão, e isso já é a maior variável do orçamento. A melhor forma de estimar é montar a sua conta com as faixas deste artigo, porque "diária média" de Urubici muda demais entre baixa e alta temporada pra ser um valor fixo confiável.'
@@ -41,7 +41,7 @@ relatedSlugs:
 legacySlug: quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais
 ---
 
-Toda semana alguém me pergunta a mesma coisa antes de fechar a viagem: "quanto eu preciso levar pra Urubici?" E toda vez eu respondo a mesma coisa: o orçamento de viagem pra Urubici depende de três decisões — onde você dorme, se você vai de carro próprio ou alugado, e quantas atrações pagas você quer incluir. O resto é detalhe. Esse artigo é a conta aberta dessas três decisões, com faixas reais de preço pra hospedagem, alimentação, transporte e passeios, não um número redondo inventado pra caber numa manchete. Serve tanto pra quem quer gastar o mínimo possível quanto pra quem viaja em família e prefere mais conforto — as faixas abaixo cobrem os dois perfis.
+Toda semana alguém me pergunta a mesma coisa antes de fechar a viagem: "quanto eu preciso levar pra Urubici?" E toda vez eu respondo a mesma coisa: o orçamento de viagem pra Urubici depende de três decisões — onde você dorme, se você vai de carro próprio ou alugado, e quantas atrações pagas você quer incluir. O resto é detalhe. Esse artigo é a conta aberta dessas três decisões, com faixas reais de preço pra hospedagem, alimentação, transporte e passeios, não um número redondo inventado pra caber numa manchete. Serve tanto pra quem quer gastar o mínimo possível quanto pra quem viaja em família e prefere mais conforto — as faixas abaixo cobrem os dois perfis. Esse levantamento de preços é o aprofundamento financeiro do que o [guia prático de planejamento da viagem](/guia-pratico) cobre em linhas gerais.
 
 ## Quanto custa viajar pra Urubici, em resumo
 

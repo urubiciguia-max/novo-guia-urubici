@@ -12,7 +12,7 @@ coverAlt: 'Estrada da Serra do Corvo Branco, em Urubici'
 coverCredit: 'Foto: Germano Roberto Schüür/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: A estrada da Serra do Corvo Branco está asfaltada?
     answer: 'Sim, de ponta a ponta a partir de 19/12/2026. A reinauguração oficial da SC-370 nessa data marca o fim do trecho de chão entre Urubici e Grão-Pará — antes disso, só parte da via era pavimentada.'
@@ -35,7 +35,7 @@ ctaComentarios: |-
 legacySlug: serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia
 ---
 
-Pesquisa "Serra do Corvo Branco" e "Altos do Corvo Branco" na internet e dá pra sair mais confuso do que entrou — parece o mesmo lugar, mas não é. E tem uma mudança grande que vira do avesso boa parte do que já se escreveu sobre esse passeio até agora: a estrada que ganhou fama de "estrada de sobrevivência" está virando pista pavimentada de ponta a ponta, com data marcada. Esse guia resolve as duas coisas — qual é qual, e o que muda na prática pra quem for subir a serra depois dessa data.
+Pesquisa "Serra do Corvo Branco" e "Altos do Corvo Branco" na internet e dá pra sair mais confuso do que entrou — parece o mesmo lugar, mas não é. E tem uma mudança grande que vira do avesso boa parte do que já se escreveu sobre esse passeio até agora: a estrada que ganhou fama de "estrada de sobrevivência" está virando pista pavimentada de ponta a ponta, com data marcada. Esse guia resolve as duas coisas — qual é qual, e o que muda na prática pra quem for subir a serra depois dessa data. Se você está organizando o resto da viagem, esse é só um dos passeios de estrada de serra reunidos no [guia definitivo de o que fazer em Urubici](/o-que-fazer) — outro parecido, de paredão e mirante em bate-volta, é a [Serra do Rio do Rastro saindo de Urubici](/serra-do-rio-do-rastro-bate-volta-urubici), caso você queira comparar as duas antes de decidir qual encaixar no roteiro.
 
 ## Serra do Corvo Branco x Altos do Corvo Branco: qual é qual
 
@@ -120,6 +120,4 @@ Pra quem vai com o tempo curto, dá pra fazer só o corte e seguir viagem. Pra q
 }
 ```
 
-Depois de subir até o corte, uma refeição farta ajuda a espantar o frio — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região. E pra encaixar esse passeio com cachoeira, cânion e mirante no resto da viagem, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio.
-
-Pra fechar: se for organizar a logística completa da viagem — hospedagem, outras atrações, quando ir — o [guia prático de Urubici](/guia-pratico) tem essa visão geral. E se já estiver no roteiro de vários dias, o [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias) combina esse passeio com a Cascata do Avencal no mesmo turno, sem apertar o resto da viagem.
+Depois de subir até o corte, decidir onde passar a noite também faz parte do plano — o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região, e o [guia prático de Urubici](/guia-pratico) cobre o resto da logística da viagem, de quando ir ao que levar na mala. Pra encaixar esse passeio com cachoeira, cânion e mirante no resto do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio.

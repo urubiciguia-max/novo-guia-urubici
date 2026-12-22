@@ -14,7 +14,7 @@ coverAlt: Céu estrelado entre araucárias em Urubici, Santa Catarina
 coverCredit: 'Foto: Viniciusambonatti/Wikimedia Commons (CC BY-SA 3.0)'
 draft: false
 author: 'Equipe Guia de Urubici'
-category: 'Geral'
+category: 'O Que Fazer'
 faq:
   - question: Os bares e restaurantes de Urubici funcionam à noite em qualquer estação do ano?
     answer: 'Funcionam o ano inteiro, mas o movimento muda bastante. No inverno (junho a agosto), que é alta temporada na serra, as mesas enchem mais rápido e vale reservar — principalmente no Château du Valle e na La Man Bistrô, que têm menos lugares. Na primavera e no verão o movimento é mais tranquilo, mas os horários de funcionamento continuam os mesmos, então não tem risco de chegar e encontrar tudo fechado fora do inverno.'
@@ -35,7 +35,7 @@ legacySlug: o-que-fazer-em-urubici-a-noite
 
 Urubici à noite não é a noite de cidade de praia que você talvez esteja imaginando. Não tem orla, não tem bar de areia com som alto virando a madrugada. A vida noturna daqui é gastronômica e concentrada: a maior parte dos bares, cervejarias e restaurantes abertos à noite fica na Av. Adolfo Konder, a avenida central, e o movimento começa por volta das 19h e segue até meia-noite ou 1h nos fins de semana. Fora disso, a cidade dorme cedo — e é exatamente por isso que escolher bem onde jantar faz toda diferença no seu roteiro.
 
-Separamos cinco programas de noite genuinamente diferentes entre si, cada um pra um tipo de noite. Não forçamos uma lista maior só pra parecer mais completa — esses são os endereços que de fato valem a visita.
+Isso cobre a parte de depois do jantar. Pro resto do dia, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) reúne trilha, cachoeira e mirante — e se a chuva atrapalhar os planos antes de a noite chegar, o [guia de o que fazer em Urubici com chuva](/o-que-fazer-em-urubici-com-chuva-7-lugares-para-nao-perder-a-viagem) resolve essa outra ponta do roteiro. Aqui, separamos cinco programas de noite genuinamente diferentes entre si, cada um pra um tipo de noite. Não forçamos uma lista maior só pra parecer mais completa — esses são os endereços que de fato valem a visita.
 
 ## Tem programa noturno em Urubici além de comer e beber?
 

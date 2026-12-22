@@ -9,7 +9,7 @@ coverAlt: Vista aérea do Cânion do Espraiado, em Urubici, com paredões de roc
 coverCredit: 'Foto: Sergio Alberto Alves/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Preciso de carro 4x4 para visitar o Cânion do Espraiado?
     answer: 'Para ir de carro, sim. O acesso é por estrada rural de pedra e lama, com valetas e trechos que um carro baixo não sobe — só veículos com boa tração e altura do solo chegam até a área de estacionamento. Quem não tem 4x4 ou não quer dirigir nesse tipo de estrada pode contratar um transfer com guia local, ou encarar o trajeto a pé pela trilha.'
@@ -39,7 +39,7 @@ Entre os passeios que eu já fiz em visitas anuais a Urubici, o Cânion do Espra
 
 ### Vale a pena visitar o Cânion do Espraiado?
 
-Vale, mas não é passeio pra todo perfil de viagem. Se você busca paredões de verdade, sem fila de carro e sem escada de madeira, é exatamente isso que vai encontrar. Se o seu roteiro é mais tranquilo, com crianças pequenas ou alguém com mobilidade reduzida no grupo, vale priorizar o [Morro da Igreja ou a Cascata do Avencal](/o-que-fazer), que têm estrutura mais simples de acessar.
+Vale, mas não é passeio pra todo perfil de viagem. Se você busca paredões de verdade, sem fila de carro e sem escada de madeira, é exatamente isso que vai encontrar. Se o seu roteiro é mais tranquilo, com crianças pequenas ou alguém com mobilidade reduzida no grupo, vale dar uma olhada no [guia completo de o que fazer em Urubici](/o-que-fazer) e priorizar atrações como o Morro da Igreja ou a Cascata do Avencal, que têm estrutura mais simples de acessar.
 
 ## Como chegar ao Cânion do Espraiado
 

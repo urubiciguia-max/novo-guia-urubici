@@ -12,7 +12,7 @@ coverAlt: 'Família com crianças visitando parque em Urubici.'
 coverCredit: 'Imagem do acervo Guia de Urubici'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Guia Prático'
 faq:
   - question: Dá pra levar bebê de colo pra Urubici?
     answer: 'Dá, com ressalva de frio e altitude. Urubici passa dos 900 metros de altitude e tem invernos de geada de verdade — bebê de colo esfria muito mais rápido que adulto, então a prioridade vira a estrutura da pousada (aquecimento, berço) e não o roteiro de passeio. Não force trilha nem mirante com bebê pequeno: nenhum dos dois exige isso, e o conforto dele dita o ritmo do dia, não o contrário.'
@@ -48,7 +48,7 @@ ctaComentarios: |-
 legacySlug: urubici-com-criancas-roteiro
 ---
 
-Dá, sim, pra levar criança pra Urubici — com dois ajustes que fazem diferença real: o frio de altitude pega mais forte em criança pequena do que em adulto, e nem todo passeio da serra serve pra toda idade. Este guia organiza isso por fase: o que muda com bebê de colo, com criança pequena e com criança maior, quais passeios já testados servem pra cada uma, onde comer e dormir sem drama, e o que não pode faltar na mochila além da lista geral de viagem.
+Dá, sim, pra levar criança pra Urubici — com dois ajustes que fazem diferença real: o frio de altitude pega mais forte em criança pequena do que em adulto, e nem todo passeio da serra serve pra toda idade. Este guia organiza isso por fase: o que muda com bebê de colo, com criança pequena e com criança maior, quais passeios já testados servem pra cada uma, onde comer e dormir sem drama, e o que não pode faltar na mochila além da lista geral de viagem. Esse recorte complementa o [guia prático de viagem pra Urubici](/guia-pratico), que cobre o checklist geral de mala, clima por estação e agendamento do Morro da Igreja pra qualquer visitante.
 
 ## Por idade da criança: o que muda no roteiro
 

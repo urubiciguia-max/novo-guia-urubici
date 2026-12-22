@@ -12,7 +12,7 @@ coverAlt: 'Cascata do Avencal, em Urubici'
 coverCredit: 'Foto: Rosanetur/Wikimedia Commons (CC BY 2.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Quanto custa a entrada na Cascata do Avencal?
     answer: 'Depende de qual parque. No Mundo Novo, o ingresso regular costuma ficar entre R$ 50 e R$ 60 por pessoa, com elevador de acesso e tirolesa cobrados à parte. O outro parque, de onde sai a trilha até a base, tem ingresso próprio e separado. São valores de atração particular e mudam com frequência — confirme antes de ir.'
@@ -34,11 +34,11 @@ relatedSlugs:
 legacySlug: cascata-avencal-urubici
 ---
 
-Pesquisa "ingresso Cascata do Avencal" e é fácil comprar passagem pro parque errado achando que ela dá acesso a tudo — deck de vidro, trilha até a base, tudo junto. Não dá: são dois parques particulares separados, em lados opostos do mesmo cânion, cada um com seu próprio ingresso. Este guia explica qual é qual, quanto custa, como é a trilha de baixo e o melhor horário pra ir.
+Pesquisa "ingresso Cascata do Avencal" e é fácil comprar passagem pro parque errado achando que ela dá acesso a tudo — deck de vidro, trilha até a base, tudo junto. Não dá: são dois parques particulares separados, em lados opostos do mesmo cânion, cada um com seu próprio ingresso. Este guia faz parte do [guia completo de o que fazer em Urubici](/o-que-fazer) e explica qual é qual, quanto custa, como é a trilha de baixo e o melhor horário pra ir.
 
 ## Cascata do Avencal: duas portas de entrada, dois ingressos
 
-A Cascata do Avencal tem cerca de 100 metros de queda, formada pelo Riacho do Funil, encaixada num cânion de paredões de arenito. Até aqui, só uma cachoeira — a confusão começa no acesso. Existem dois parques particulares com cadastro diferente na Prefeitura de Urubici, um de cada lado do cânion, e nenhum dos dois é extensão do outro: quem compra ingresso de um não entra no outro.
+A Cascata do Avencal tem cerca de 100 metros de queda, formada pelo Riacho do Funil, encaixada num cânion de paredões de arenito. Até aqui, só uma cachoeira — a confusão começa no acesso. Existem dois parques particulares com cadastro diferente na Prefeitura de Urubici, um de cada lado do cânion, e nenhum dos dois é extensão do outro: quem compra ingresso de um não entra no outro. Se o plano é fugir um pouco do roteiro mais batido depois do Avencal, vale espiar as [cachoeiras menos conhecidas da serra](/cachoeiras-secretas-urubici), que ficam fora desse corredor mais turístico.
 
 ### Parque Mundo Novo
 
@@ -131,6 +131,6 @@ Sim, nos dois parques, desde que estejam com guia ou coleira. A atenção extra 
 
 A cerca de 5 km na mesma estrada rumo a São Joaquim fica o Sítio Arqueológico Morro do Avencal, com inscrições rupestres de pelo menos 4.000 anos distribuídas em painéis ao longo de um paredão de arenito — a mais conhecida é a chamada "Máscara do Guardião". O acesso é por rampa de madeira, com trecho parcialmente acessível pra cadeirante e carrinho de bebê, o que faz dele um bom complemento de meia hora depois do Avencal (esse sítio merece guia próprio, que ainda vamos publicar — aqui fica só o essencial).
 
-Combinamos esse passeio com as Inscrições Rupestres logo no primeiro dia do [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias). Pra logística geral da viagem — hospedagem, estrada, clima — o [guia prático de Urubici](/guia-pratico) cobre o resto.
+O passeio ao Sítio Arqueológico combina bem com quem já monta um roteiro de alguns dias na serra. Pra logística geral da viagem — hospedagem, estrada, clima — o [guia prático de Urubici](/guia-pratico) cobre o resto.
 
-Depois da trilha até a base da queda, uma refeição farta ajuda a repor energia — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por perfil de viagem. E pra encaixar o Avencal com as outras cachoeiras e cânions da região, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio.
+Depois da trilha até a base da queda, uma refeição farta ajuda a repor energia antes de seguir viagem. Pra decidir onde passar a noite, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por perfil de viagem. E pra encaixar o Avencal com as outras cachoeiras e cânions da região, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio.

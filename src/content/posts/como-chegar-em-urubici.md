@@ -14,7 +14,7 @@ coverAlt: Vista aérea da Serra do Rio do Rastro, com suas curvas sinuosas, uma 
 coverCredit: 'Foto: Germano Roberto Schüür/Wikimedia Commons (CC BY-SA 3.0)'
 draft: false
 author: 'Equipe Guia de Urubici'
-category: 'Geral'
+category: 'Guia Prático'
 faq:
   - question: É perigoso dirigir até Urubici de noite?
     answer: 'Pra quem nunca fez o trajeto, não recomendamos. Boa parte da SC-370 e das estradas de acesso não tem iluminação, e a neblina pode fechar a visibilidade em poucos minutos, sem aviso. Se o seu voo ou a sua saída atrasar, prefira ajustar o roteiro e dormir num ponto de apoio no caminho do que forçar a chegada já escuro.'
@@ -119,7 +119,7 @@ Se o seu dia de chegada já estiver com previsão de chuva ou neblina forte, nã
 
 ## Depois de chegar
 
-Com a rota resolvida, o resto do planejamento — o que levar na mala, como pagar as coisas, agendamento do Morro da Igreja — está no [guia prático completo](/guia-pratico). Pra fechar o roteiro, dá uma olhada no [guia de onde comer em Urubici](/onde-comer-urubici), no [guia completo de onde ficar em Urubici](/onde-ficar) pra já escolher a base da viagem, e no [guia definitivo do que fazer](/o-que-fazer) na região.
+Com a rota resolvida, o resto do planejamento — o que levar na mala, como pagar as coisas, agendamento do Morro da Igreja — está no [guia prático completo](/guia-pratico). Pra fechar o roteiro, dá uma olhada no [guia completo de onde ficar em Urubici](/onde-ficar) e já escolha a base da viagem antes de subir a serra.
 
 ```affiliate-card
 {

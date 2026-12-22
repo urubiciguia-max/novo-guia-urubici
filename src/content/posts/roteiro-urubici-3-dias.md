@@ -13,7 +13,7 @@ tags:
   - corvo-branco
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Guia Prático'
 faq:
   - question: Três dias são suficientes para conhecer Urubici?
     answer: 'Dá pra cobrir o essencial com folga: um dia pra Cascata do Avencal e as Inscrições Rupestres (passeio mais curto, bom pra quem chega ainda de manhã), um dia inteiro pro Morro da Igreja e pela Serra do Corvo Branco, e um terceiro dia pra Cascata Véu de Noiva encerrando com o pôr do sol no Morro do Campestre. Quem tem só um fim de semana (2 dias) costuma cortar a Véu de Noiva e manter Avencal, Morro da Igreja e Corvo Branco, que são os três passeios mais estruturados.'
@@ -38,7 +38,7 @@ ctaComentarios: |-
 legacySlug: roteiro-urubici-3-dias
 ---
 
-Quem me pergunta "dá pra ver Urubici em 3 dias?" costuma esperar uma resposta enrolada. Não precisa: dá, e sobra tempo pra não correr feito turista de ônibus. A chave é não tentar encaixar tudo no mesmo dia — cada mirante e cada cachoeira daqui pede deslocamento, portão de acesso e um tempo parado só olhando, e um roteiro espremido estraga isso. Organizei esse roteiro de 3 dias em Urubici na ordem que funciona melhor na prática: um dia mais leve de chegada, um dia cheio de mirante, e um terceiro dia fechando com cachoeira de manhã e pôr do sol à tarde.
+Quem me pergunta "dá pra ver Urubici em 3 dias?" costuma esperar uma resposta enrolada. Não precisa: dá, e sobra tempo pra não correr feito turista de ônibus. A chave é não tentar encaixar tudo no mesmo dia — cada mirante e cada cachoeira daqui pede deslocamento, portão de acesso e um tempo parado só olhando, e um roteiro espremido estraga isso. Organizei esse roteiro de 3 dias em Urubici na ordem que funciona melhor na prática: um dia mais leve de chegada, um dia cheio de mirante, e um terceiro dia fechando com cachoeira de manhã e pôr do sol à tarde. Esse dia a dia é o complemento prático do [guia prático de planejamento da viagem](/guia-pratico), que reúne clima, agendamento e o que levar na mala.
 
 ### Esse roteiro de 3 dias é pra quem?
 

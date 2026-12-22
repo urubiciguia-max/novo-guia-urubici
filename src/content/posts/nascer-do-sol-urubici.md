@@ -9,7 +9,7 @@ coverAlt: Nascer do sol em Urubici visto do Morro da Igreja, com mar de nuvens c
 coverCredit: Imagem ilustrativa gerada por IA
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: A que horas nasce o sol em Urubici?
     answer: Varia bastante com a estação. No verão (dezembro a fevereiro), o sol nasce por volta das 6h. No inverno (junho a agosto), isso pode passar de 7h. A recomendação é sempre conferir o horário exato do dia da visita e chegar ao mirante escolhido com pelo menos 30 minutos de antecedência.
@@ -36,7 +36,7 @@ legacySlug: nascer-do-sol-urubici
 
 Confesso que nas minhas primeiras viagens a Urubici eu achava exagero essa história de acordar de madrugada para "pegar o nascer do sol" estando de férias. Eu ia para descansar, não para programar despertador. Mudei de ideia numa viagem de julho, quando um grupo de amigos me arrastou ainda escuro até o Morro da Igreja, com o termômetro do carro marcando -2°C. De lá para cá, virou ritual: não fecho mais uma ida à serra sem reservar pelo menos uma manhã só para isso.
 
-Se você está organizando a viagem e quer saber exatamente para [onde ir](/o-que-fazer), a que horas sair da pousada e o que realmente vale encarar o frio de madrugada, separei aqui os pontos que entregaram de verdade nas minhas últimas idas à serra — e os que eu só indicaria como segunda opção.
+Se você já passou pelo [guia completo de o que fazer em Urubici](/o-que-fazer), sabe que madrugar tem lugar garantido na lista. Pra decidir a que horas sair da pousada e o que realmente vale encarar o frio antes do sol nascer, separei aqui os pontos que entregaram de verdade nas minhas últimas idas à serra — e os que eu só indicaria como segunda opção.
 
 ## Por Que Urubici Tem Mar de Nuvens? A Física da Inversão Térmica
 
@@ -108,7 +108,7 @@ Carro: é indispensável. Nenhum desses pontos tem transporte público disponív
 
 Esse amanhecer costuma ser só um dos momentos do roteiro — para organizar o resto dos dias em Urubici, com trilhas, cachoeiras e os outros mirantes da região, vale conferir o [guia definitivo de o que fazer em Urubici](/o-que-fazer).
 
-Depois de madrugar no frio, uma refeição farta ajuda a recuperar o ânimo — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra decidir onde passar a noite antes de sair tão cedo, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região, e o [guia prático de Urubici](/guia-pratico) cobre o resto da logística da viagem, como chegar e o que levar na mala.
+Depois de madrugar no frio, o ideal é já ter decidido onde dormir na véspera pra facilitar a saída tão cedo — o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região, e o [guia prático de Urubici](/guia-pratico) cobre o resto da logística da viagem, como chegar e o que levar na mala.
 
 > [!DICA]
 > No inverno, as estradas de acesso aos mirantes podem formar gelo em trechos sombreados nas primeiras horas da manhã. Dirija com farol baixo nos trechos de neblina e reduza a velocidade nas curvas cegas.

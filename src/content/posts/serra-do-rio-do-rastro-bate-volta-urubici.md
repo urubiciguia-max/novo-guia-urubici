@@ -13,7 +13,7 @@ tags:
   - roteiro
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Qual a distância entre Urubici e o mirante da Serra do Rio do Rastro?
     answer: 'São aproximadamente 80 km, por volta de 1h45 de carro sem paradas, pela SC-110 até São Joaquim, seguindo depois por Bom Jardim da Serra e pela SC-390 até o mirante. É uma estimativa por convergência de fontes de turismo da região, não um dado oficial de órgão de trânsito — pode variar um pouco conforme o trecho exato e o trânsito do dia.'
@@ -39,7 +39,7 @@ ctaComentarios: |-
 legacySlug: serra-do-rio-do-rastro-bate-volta-urubici
 ---
 
-Se você ainda está decidindo a rota pra CHEGAR em Urubici e pensando em subir pela Serra do Rio do Rastro no caminho — principalmente vindo do Rio Grande do Sul —, esse post não é pra essa dúvida. Esse trajeto de chegada tem capítulo próprio no nosso [guia de como chegar em Urubici](/como-chegar-em-urubici), com a rota cênica explicada em detalhe. Aqui o assunto é outro: o passeio **bate-volta partindo de Urubici**, pra quem já está hospedado na cidade e quer reservar um dia pra ver o mirante com os próprios olhos antes de voltar pra dormir na serra.
+Esse bate-volta é um dos passeios de dia inteiro reunidos no [guia definitivo de o que fazer em Urubici](/o-que-fazer), ao lado de outra estrada de serra parecida, a [Serra do Corvo Branco](/serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia) — vale comparar as duas antes de decidir qual encaixar no roteiro. Se você ainda está decidindo a rota pra CHEGAR em Urubici e pensando em subir pela Serra do Rio do Rastro no caminho — principalmente vindo do Rio Grande do Sul —, esse post não é pra essa dúvida: esse trajeto de chegada tem capítulo próprio no nosso [guia de como chegar em Urubici](/como-chegar-em-urubici), com a rota cênica explicada em detalhe. Aqui o assunto é outro: o passeio **bate-volta partindo de Urubici**, pra quem já está hospedado na cidade e quer reservar um dia pra ver o mirante com os próprios olhos antes de voltar pra dormir na serra.
 
 ### Vale a pena fazer o bate-volta até a Serra do Rio do Rastro?
 
@@ -142,8 +142,6 @@ Pra esse passeio, a recomendação é simples: fique hospedado em Urubici e faç
 
 ## Como encaixar no roteiro
 
-Reserve um dia cheio só pra esse bate-volta — entre ida, tempo no mirante e volta, ele consome boa parte das horas de luz. Se você ainda está decidindo a rota pra chegar à cidade, o [guia de como chegar em Urubici](/como-chegar-em-urubici) explica a rota cênica pela mesma serra pra quem vem de fora. Pra fechar a base da viagem, veja as opções no [guia de onde ficar em Urubici](/onde-ficar), e pra organizar o resto dos dias, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) ajuda a distribuir os passeios sem sufoco. Outras dúvidas práticas, como o que levar na mala e como pagar as coisas na serra, estão no [guia prático de Urubici](/guia-pratico).
-
-Depois de um dia inteiro de estrada, recuperar a energia com uma boa refeição também é parte do roteiro — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções.
+Reserve um dia cheio só pra esse bate-volta — entre ida, tempo no mirante e volta, ele consome boa parte das horas de luz. Pra fechar a base da viagem, veja as opções no [guia de onde ficar em Urubici](/onde-ficar), e o [guia prático de Urubici](/guia-pratico) cobre o resto da logística, do que levar na mala a como pagar as coisas na serra. Pra organizar o resto dos dias com os outros passeios da região, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) ajuda a distribuir tudo sem sufoco.
 
 Dá pra combinar esse bate-volta com outro passeio grande no mesmo dia? Não é recomendado. Só a estrada de ida e volta já soma cerca de 3h30, fora o tempo parado no mirante — tentar emendar outro passeio de um dia inteiro deixa a viagem corrida e tira o prazer da vista. Melhor separar um dia só pra isso e guardar o outro programa de peso pra outro dia do roteiro. Quem gosta de um programa com paredão e vista de tirar o fôlego também encontra isso dentro da própria Urubici, sem precisar sair da cidade — vale conferir o nosso [guia do Cânion do Espraiado](/canion-do-espraiado-urubici).

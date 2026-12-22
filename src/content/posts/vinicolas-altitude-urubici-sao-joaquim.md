@@ -9,7 +9,7 @@ coverAlt: Fileiras de videiras em vinícola de altitude na Serra Catarinense, pe
 coverCredit: 'Foto: Elaine Alessio/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Precisa reservar as vinícolas de Urubici e São Joaquim com antecedência?
     answer: 'Sim, praticamente todas. A Vinícola Serra do Sol, em Urubici, trabalha com grupos pequenos e pede agendamento prévio. Em São Joaquim, a Villa Francioni exige reserva com pelo menos um dia de antecedência pelo site oficial, e a Thera, em Bom Retiro, também recomenda reservar com algumas semanas de antecedência em alta temporada.'
@@ -35,7 +35,7 @@ ctaComentarios: |-
 legacySlug: vinicolas-altitude-urubici-sao-joaquim
 ---
 
-Nas minhas últimas viagens a Urubici, reservei pelo menos uma tarde pra trocar a trilha pelo parreiral — e virou um dos programas que eu mais recomendo pra quem já fez o roteiro mais físico da serra e quer um dia de ritmo mais lento. A Serra Catarinense virou nome conhecido no mapa do enoturismo brasileiro nos últimos anos, e boa parte disso se concentra em duas cidades vizinhas: Urubici, com a própria vinícola, e São Joaquim, a cerca de 45 minutos a 1 hora dali, onde a cena é bem maior.
+Nas minhas últimas viagens a Urubici, reservei pelo menos uma tarde pra trocar a trilha pelo parreiral — e virou um dos programas que eu mais recomendo pra quem já fez o roteiro mais físico da serra e quer um dia de ritmo mais lento. A Serra Catarinense virou nome conhecido no mapa do enoturismo brasileiro nos últimos anos, e boa parte disso se concentra em duas cidades vizinhas: Urubici, com a própria vinícola, e São Joaquim, a cerca de 45 minutos a 1 hora dali, onde a cena é bem maior. Esse passeio de ritmo mais lento é só mais um dos encaixes possíveis no [guia definitivo de o que fazer em Urubici](/o-que-fazer), ao lado de trilha, cachoeira e cânion.
 
 ### Por que o vinho de altitude é diferente
 
@@ -135,7 +135,7 @@ Depende de onde você está. Em Urubici, fica fácil: a Serra do Sol é a única
 
 Cada tour completo, com degustação, costuma levar entre 1h30 e 2h30. Se o plano for visitar uma vinícola em Urubici e outra em São Joaquim no mesmo dia, reserve o dia inteiro e evite agendar os dois tours em horários muito próximos — a distância entre as cidades e o tempo de degustação tornam esse encaixe mais apertado do que parece no mapa.
 
-Pra fechar o restante do roteiro, confira o [guia prático da viagem](/guia-pratico) pra saber como chegar e se organizar na serra, e o [guia definitivo de o que fazer em Urubici](/o-que-fazer) pra intercalar o dia do vinho com trilha, cachoeira e cânion. Depois da degustação, nada melhor do que fechar o dia com uma boa refeição — veja as recomendações no [guia de onde comer em Urubici](/onde-comer-urubici).
+Pra fechar o restante do roteiro, confira o [guia prático da viagem](/guia-pratico) pra saber como chegar e se organizar na serra, e o [guia definitivo de o que fazer em Urubici](/o-que-fazer) pra intercalar o dia do vinho com trilha, cachoeira e cânion.
 
 E se o seu roteiro incluir mais de uma vinícola, vale escolher bem a pousada antes — o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a decidir a base entre Urubici e São Joaquim.
 

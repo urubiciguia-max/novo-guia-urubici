@@ -13,7 +13,7 @@ coverAlt: 'Vista da Pedra Furada no Morro da Igreja, em Urubici'
 coverCredit: 'Foto: Sharlene Melanie/Wikimedia Commons (CC BY-SA 4.0)'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: A visita ao Morro da Igreja e à Pedra Furada é paga?
     answer: 'Não. A visita é gratuita — só o agendamento prévio pelo site do ICMBio é obrigatório, não existe cobrança de ingresso.'
@@ -44,13 +44,13 @@ ctaComentarios: |-
 legacySlug: morro-da-igreja-e-pedra-furada-em-urubici-como-agendar-e-dicas-de-quem-mora-aqui-guia
 ---
 
-Entre tudo que a gente já escreveu sobre Urubici, nenhum outro passeio gera tanta busca — e tanta confusão — quanto o Morro da Igreja e a Pedra Furada. Boa parte dessa confusão não é sobre o passeio em si, é sobre o agendamento: gente que chega à guarita sem reserva e não entra, gente que confunde o mirante rápido com a trilha de um dia inteiro, gente que faz dois agendamentos "pra garantir" e perde os dois. Este guia resolve as duas pontas: o que é o lugar e como agendar sem travar.
+Entre tudo que a gente já escreveu sobre Urubici, nenhum outro passeio gera tanta busca — e tanta confusão — quanto o Morro da Igreja e a Pedra Furada. Boa parte dessa confusão não é sobre o passeio em si, é sobre o agendamento: gente que chega à guarita sem reserva e não entra, gente que confunde o mirante rápido com a trilha de um dia inteiro, gente que faz dois agendamentos "pra garantir" e perde os dois. Este guia é um recorte do [guia completo de o que fazer em Urubici](/o-que-fazer) e resolve as duas pontas: o que é o lugar e como agendar sem travar.
 
 ## O que são o Morro da Igreja e a Pedra Furada?
 
 A 1.822 metros de altitude, o Morro da Igreja é um dos pontos mais altos da Serra Catarinense — no topo, aliás, funciona uma estação de radar do CINDACTA II, que monitora o espaço aéreo da região. O morro e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, unidade de conservação federal administrada pelo ICMBio, e a visita é gratuita, mas com agendamento prévio obrigatório.
 
-A Pedra Furada é a formação que dá nome ao cartão-postal: um paredão de rocha com uma fenda de cerca de 30 metros, aberta na crista do morro, que serve até de marco de limite entre os municípios de Urubici, Bom Jardim da Serra e Orleans — ou seja, você literalmente pisa em três cidades diferentes ali em cima. Em dia de céu limpo, a vista do topo passa dos 100 km, alcançando o litoral catarinense.
+A Pedra Furada é a formação que dá nome ao cartão-postal: um paredão de rocha com uma fenda de cerca de 30 metros, aberta na crista do morro, que serve até de marco de limite entre os municípios de Urubici, Bom Jardim da Serra e Orleans — ou seja, você literalmente pisa em três cidades diferentes ali em cima. Em dia de céu limpo, a vista do topo passa dos 100 km, alcançando o litoral catarinense. É também um dos pontos mais procurados pra quem madruga atrás do [nascer do sol em Urubici](/nascer-do-sol-urubici), com o mar de nuvens visto lá de cima — passeio diferente do mirante do fim de tarde, mas que sai do mesmo estacionamento.
 
 ## Mirante x trilha completa até a Pedra Furada (são passeios diferentes)
 
@@ -121,4 +121,4 @@ Algumas coisas que só quem já subiu várias vezes sabe de verdade, e que a pá
 
 Quem já resolveu o agendamento e quer aproveitar o frio da madrugada no mesmo passeio encontra o roteiro completo no nosso [guia do nascer do sol em Urubici](/nascer-do-sol-urubici), com o mar de nuvens visto do próprio Morro da Igreja. E pra organizar o resto da logística da viagem — como chegar, clima por estação e o que levar na mala — vale conferir o [guia prático de Urubici](/guia-pratico).
 
-Pra ver as outras atrações da serra e encaixar esse passeio no resto do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio. Depois da subida, uma refeição farta ajuda a espantar o frio — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. E pra decidir onde passar a noite antes ou depois da trilha, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região.
+Pra ver as outras atrações da serra e encaixar esse passeio no resto do roteiro, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza tudo por tipo de passeio. E pra decidir onde passar a noite antes ou depois da trilha, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por região.

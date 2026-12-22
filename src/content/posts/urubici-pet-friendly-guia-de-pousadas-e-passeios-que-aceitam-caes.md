@@ -12,7 +12,7 @@ coverAlt: 'Cachorro em ponto turístico de Urubici pet friendly.'
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Guia Prático'
 faq:
   - question: Posso levar meu cachorro no Morro da Igreja?
     answer: 'Não. O Morro da Igreja e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, unidade de conservação federal administrada pelo ICMBio — animal de estimação não é permitido, sem exceção. É a primeira coisa a saber antes de montar o roteiro com pet, porque esse é o passeio mais procurado da região.'
@@ -45,7 +45,7 @@ ctaComentarios: |-
 legacySlug: urubici-pet-friendly-guia-de-pousadas-e-passeios-que-aceitam-caes
 ---
 
-Dá, sim, pra viajar com cachorro pra Urubici — mas com uma ressalva que muda o roteiro inteiro: nem todo ponto turístico da serra aceita pet, e o que mais gente procura, o Morro da Igreja, está fora. Este guia separa onde o cachorro não pode ir, onde pode (sempre com coleira ou guia), quais pousadas e restaurantes recebem bem o animal, e o que levar pra ele não sofrer com o frio e o carrapato da região.
+Dá, sim, pra viajar com cachorro pra Urubici — mas com uma ressalva que muda o roteiro inteiro: nem todo ponto turístico da serra aceita pet, e o que mais gente procura, o Morro da Igreja, está fora. Este guia separa onde o cachorro não pode ir, onde pode (sempre com coleira ou guia), quais pousadas e restaurantes recebem bem o animal, e o que levar pra ele não sofrer com o frio e o carrapato da região. Esse recorte complementa o [guia prático de viagem pra Urubici](/guia-pratico), que cobre o resto da logística da serra pra quem vai com ou sem pet.
 
 ## Onde seu cachorro NÃO pode ir: Morro da Igreja
 
@@ -141,7 +141,7 @@ Em qualquer uma das cinco, a régua é a mesma: confirme taxa de pet e restriç�
 
 ## Onde comer com seu pet
 
-O [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre toda a gastronomia da região com preço e endereço — dois nomes de lá recebem bem quem está com pet, com mesa e potinho de água disponíveis na área externa: o **Restaurante Montês** e o **Império Café e Bistrô**. Não vamos repetir endereço e cardápio aqui, isso já está completo no guia de onde comer.
+Dois nomes recebem bem quem está com pet, com mesa e potinho de água disponíveis na área externa: o **Restaurante Montês** e o **Império Café e Bistrô**. Não vamos repetir endereço e cardápio aqui — o guia de onde comer em Urubici cobre toda a gastronomia da região com preço e endereço completo.
 
 ## Dicas de sobrevivência pro seu pet na serra
 

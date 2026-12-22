@@ -13,7 +13,7 @@ coverAlt: 'Casal visto de costas num mirante de cânion ao entardecer em Urubici
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Onde fazer um ensaio de casal em Urubici?
     answer: 'Os quatro cenários mais procurados são o mirante do Morro da Igreja (perto da Pedra Furada), o Cânion do Espraiado, o Morro do Campestre e a Cascata do Avencal — cada um com luz e enquadramento diferente, do cânion aberto à araucária isolada em campo. Na prática, o cenário costuma vir junto do fotógrafo contratado: a maioria trabalha fixo com 1 ou 2 lugares que já conhece de cor, então escolher o profissional já resolve boa parte da escolha do cenário.'
@@ -45,7 +45,7 @@ ctaComentarios: |-
 legacySlug: ensaio-casal-urubici-fotografos
 ---
 
-Quem quer fazer um **ensaio de casal em Urubici** tem quatro cenários concorrendo pelo título de favorito — o mirante do Morro da Igreja, o Cânion do Espraiado, o Morro do Campestre e a Cascata do Avencal — e pelo menos cinco fotógrafos de Santa Catarina com perfil voltado pra esse tipo de sessão. A faixa de preço de mercado fica entre **R$ 800 e R$ 2.500** pra uma sessão de 2 a 4 horas, variando conforme o fotógrafo e o pacote fechado. Este guia junta as duas pontas da decisão: onde fotografar e quem chamar pra fotografar.
+Quem quer fazer um **ensaio de casal em Urubici** tem quatro cenários concorrendo pelo título de favorito — o mirante do Morro da Igreja, o Cânion do Espraiado, o Morro do Campestre e a Cascata do Avencal — e pelo menos cinco fotógrafos de Santa Catarina com perfil voltado pra esse tipo de sessão. A faixa de preço de mercado fica entre **R$ 800 e R$ 2.500** pra uma sessão de 2 a 4 horas, variando conforme o fotógrafo e o pacote fechado. Este guia é um recorte do [guia completo de o que fazer em Urubici](/o-que-fazer) e junta as duas pontas da decisão: onde fotografar e quem chamar pra fotografar.
 
 ## Por que Urubici virou destino de ensaio de casal
 
@@ -157,4 +157,4 @@ Pra quem quer água na foto, o Avencal entrega queda d'água cercada de mata fec
 
 A faixa de mercado fica entre **R$ 800 e R$ 2.500** pra uma sessão de 2 a 4 horas — valor de referência, que muda bastante de fotógrafo pra fotógrafo. O que mais pesa no preço final é o pacote: book impresso, imagem feita com drone e quantidade de fotos editadas entregues custam mais do que uma sessão simples com arquivo digital. Deslocamento também entra na conta quando o cenário escolhido exige acesso 4x4 ou fica mais longe da base do fotógrafo. Confirme o valor atualizado, o prazo de entrega e o que está incluso direto com o profissional escolhido antes de fechar — nenhum desses cinco fotógrafos divulga tabela de preço fixa e pública.
 
-Se o ensaio for só uma etapa da viagem, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza o resto do roteiro por tipo de passeio, o [guia completo de onde comer em Urubici](/onde-comer-urubici) resolve a refeição antes ou depois da sessão, o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a escolher a base pra se arrumar com calma, e o [guia prático da viagem](/guia-pratico) cobre clima, estrada e o que levar na mala pra não ser pego de surpresa pelo frio da serra.
+Se o ensaio for só uma etapa da viagem, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza o resto do roteiro por tipo de passeio, o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a escolher a base pra se arrumar com calma antes da sessão, e o [guia prático da viagem](/guia-pratico) cobre clima, estrada e o que levar na mala pra não ser pego de surpresa pelo frio da serra.

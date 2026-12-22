@@ -119,6 +119,9 @@ O site tem 4 silos confirmados hoje, cada um com UMA página pilar: `/o-que-faze
 4. Na página PILAR, adicionar link pro artigo novo com âncora descritiva — e incluir na lista/seção de relacionados se o pilar tiver uma.
 5. Verificar se existem outros artigos filhos da MESMA categoria tratando de subtema próximo (ex: duas trilhas vizinhas) — se houver, link lateral natural nos dois sentidos quando fizer sentido.
 6. NÃO linkar pra artigos de OUTRAS categorias a menos que o conteúdo mencione aquele tema de forma natural e útil — nesse caso, no máximo 1-2 links cruzados por artigo, nunca mais.
+
+   **Exceção — artigos de formato "roteiro"** (curadoria de itinerário por dias ou por público: ex. roteiro de X dias, lua de mel, viagem em família, pet friendly): por natureza cruzam hospedagem, atividades e logística no mesmo texto — ficam ISENTOS do limite de 1-2 links cruzados acima. Ainda assim devem manter 1 link claro pro próprio pilar (Guia Prático, já que são conteúdo de planejamento) logo na introdução, e não devem virar lista solta de links sem frase de transição (o item 7 abaixo continua valendo). Exceção identificada em auditoria do Moises (2026-12-22), que achou 3 artigos de roteiro (`lua-de-mel-urubici-roteiro`, `roteiro-urubici-3-dias`, `urubici-com-criancas-roteiro`) violando sistematicamente o limite com 7-8 links cruzados cada — todos legítimos pelo próprio formato do artigo, não erro de revisão.
+
 7. Nunca copiar parágrafos inteiros de um artigo pro outro só pra criar contexto do link — escrever frase de transição original.
 8. Isso é parte do processo padrão de publicação de QUALQUER artigo novo do site — não espera o Moises pedir a cada post, é checklist automático.
 

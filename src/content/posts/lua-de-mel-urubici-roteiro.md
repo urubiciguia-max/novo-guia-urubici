@@ -13,7 +13,7 @@ coverAlt: 'Casal observando o pôr do sol sobre o cânion da serra, embrulhado e
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Guia Prático'
 faq:
   - question: Dá pra fazer o Morro da Igreja e a Vinícola Thera no mesmo dia?
     answer: 'Dá, mas só na versão enxuta: só o Mirante do Morro da Igreja, sem a trilha completa até a Pedra Furada (que sozinha já consome 5 a 6 horas). São cerca de 31 km e 42 minutos de carro do portão do Morro da Igreja até a Vinícola Thera, em Bom Retiro — bem mais do que a "meia hora do centro" que se fala por aí, porque o parque fica em outra direção da cidade. Saindo do mirante no começo da tarde, dá tempo de chegar na vinícola dentro do horário geral de funcionamento (10h às 17h). Quem quiser encarar a trilha completa até a Pedra Furada precisa reservar um dia só pra ela.'

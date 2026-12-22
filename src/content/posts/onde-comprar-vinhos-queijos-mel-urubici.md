@@ -12,7 +12,7 @@ cover: ./onde-comprar-vinhos-queijos-mel-urubici-capa.webp
 coverAlt: 'Garrafas de vinho, queijo serrano e potes de mel escuro expostos lado a lado, produtos típicos da Serra Catarinense'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Guia Prático'
 faq:
   - question: Quanto custa o queijo serrano em Urubici?
     answer: 'O queijo serrano artesanal costuma ficar entre R$ 60 e R$ 90 o quilo, variando com a cura e a época do ano — valor de referência, confirme no balcão antes de fechar. Prefira sempre o que tem Selo Arte ou selo de inspeção (municipal, estadual ou federal) visível na embalagem: o Queijo Artesanal Serrano tem Indicação Geográfica reconhecida desde 2020, cobrindo produtores de 18 municípios de Santa Catarina e 16 do Rio Grande do Sul, e esse selo é a garantia de que o produto foi fiscalizado e pode ser vendido fora da região de origem.'
@@ -38,7 +38,7 @@ ctaComentarios: |-
 legacySlug: onde-comprar-vinhos-queijos-mel-urubici
 ---
 
-Quem passa por Urubici quer voltar pra casa com alguma coisa da serra na mala — e os três produtos que mais saem daqui são vinho de altitude, queijo serrano artesanal e mel de melato de bracatinga. Este guia é sobre **comprar pra levar embora**, não sobre visitar vinícola: se o seu plano é fazer tour, degustação e passar a tarde entre parreirais, o [guia completo de enoturismo da região](/vinicolas-altitude-urubici-sao-joaquim) cobre isso em detalhe. Aqui o foco é prático — onde fica cada loja, o que cada produto custa hoje e como não estragar nada na volta.
+Quem passa por Urubici quer voltar pra casa com alguma coisa da serra na mala — e os três produtos que mais saem daqui são vinho de altitude, queijo serrano artesanal e mel de melato de bracatinga. Este guia é sobre **comprar pra levar embora**, não sobre visitar vinícola: se o seu plano é fazer tour, degustação e passar a tarde entre parreirais, o [guia completo de enoturismo da região](/vinicolas-altitude-urubici-sao-joaquim) cobre isso em detalhe. Aqui o foco é prático — onde fica cada loja, o que cada produto custa hoje e como não estragar nada na volta. Essa parada de compras é só mais um item do [guia prático de planejamento da viagem](/guia-pratico), que reúne o resto da logística da serra.
 
 ## Vinho de altitude: onde comprar em Urubici sem ir até a vinícola
 
@@ -98,7 +98,7 @@ O mel de bracatinga que você vê sendo vendido na serra não é, tecnicamente, 
 Pra comprar com segurança, o **Vô Vicente** (na entrada da cidade, detalhado na seção anterior) vende mel de produção própria da região. Se quiser comparar mais de uma origem antes de decidir, vale passar pelo **Centro de Informações Turísticas (CIT)**, na Praça Caetano Vieira de Souza, no centro de Urubici — telefone (49) 3278-4245 — que costuma orientar sobre produtores credenciados da cidade. Em qualquer ponto de venda, confira o selo de inspeção antes de fechar: mel sem selo não tem garantia de procedência. O preço de referência fica entre **R$ 80 e R$ 150 o quilo**, variando com a pureza e a safra do ano.
 
 > [!DICA]
-> Se o seu roteiro ainda inclui uma parada gastronômica antes de seguir viagem, o [guia de onde comer em Urubici](/onde-comer-urubici) tem os endereços certos pra cada fase do dia — incluindo opções que já servem produto local na mesa, não só pra vender na prateleira.
+> Se o seu roteiro ainda inclui uma parada gastronômica antes de seguir viagem, o guia de onde comer em Urubici tem os endereços certos pra cada fase do dia — incluindo opções que já servem produto local na mesa, não só pra vender na prateleira.
 
 ## Como transportar vinho, queijo e mel sem estragar
 
@@ -144,4 +144,4 @@ Quem vai ficar hospedado na região antes de voltar pra casa encontra no [guia c
 }
 ```
 
-Se o resto do roteiro ainda não está fechado, o [guia completo de o que fazer em Urubici](/o-que-fazer) ajuda a encaixar a parada de compras junto com cachoeira, mirante e trilha, sem corrida no dia.
+Se o resto do roteiro ainda não está fechado, dá pra encaixar a parada de compras junto com cachoeira, mirante e trilha, sem corrida no dia — o guia completo de o que fazer em Urubici detalha o cardápio inteiro de passeios.

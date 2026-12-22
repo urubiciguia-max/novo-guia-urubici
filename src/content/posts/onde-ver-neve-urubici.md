@@ -13,7 +13,7 @@ coverAlt: 'Neve em Urubici com araucárias e cabana rústica'
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Quando neva em Urubici?
     answer: 'A janela real vai de meados de junho até a primeira semana de setembro, com o pico de probabilidade entre o final de julho e meados de agosto — é quando as massas de ar polar mais fortes costumam chegar à Serra Catarinense. Fora desse período, a chance prática é próxima de zero, mesmo em dia de frio incomum.'
@@ -43,6 +43,8 @@ legacySlug: onde-ver-neve-urubici
 ---
 
 Neve em Urubici existe de verdade, mas não é garantida — e é essa palavra, "garantido", que mais confunde quem pesquisa o assunto antes de viajar. O fenômeno é real e volta quase todo inverno em algum grau nas áreas mais altas da serra, com pico de chance entre o final de julho e meados de agosto. O ponto mais confiável pra ver é o Morro da Igreja, a 1.822 metros, porque a neve chega lá primeiro e só desce até a cidade (a 1.000 m) se o frio daquele ano for forte o bastante — o que nem sempre acontece.
+
+Se você está encaixando essa expectativa de neve no resto da viagem, vale abrir o [guia definitivo de o que fazer em Urubici](/o-que-fazer) pra ver como ela se encaixa no roteiro geral da serra — e, como o Morro da Igreja costuma ser a parada mais confiável pra isso, o [guia completo do Morro da Igreja e da Pedra Furada](/morro-da-igreja-pedra-furada-urubici) já traz o passo a passo de agendamento antes de você decidir a data.
 
 ## Quando neva em Urubici
 
@@ -127,4 +129,4 @@ A menor temperatura já registrada na região é **-17,8°C**, no Morro da Igrej
 
 É importante não confundir recorde com normalidade: esse foi um evento isolado, não a temperatura de um inverno comum. Num inverno "de frio forte" dentro do normal da serra, as mínimas costumam ficar bem acima disso — o -17,8°C de 1996 segue como teto histórico, não como expectativa realista pra qualquer viagem.
 
-Se a neve for só um item do roteiro maior, o [guia prático de Urubici](/guia-pratico) cobre o resto da logística da viagem — como chegar, clima mês a mês e o que levar na mala. Pra encaixar o Morro da Igreja no resto do passeio, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza as outras atrações da serra, o [guia de onde comer](/onde-comer-urubici) cobre onde esquentar depois do frio, e o [guia completo de onde ficar](/onde-ficar) ajuda a escolher uma pousada com boa estrutura de aquecimento pra essa época do ano.
+Se a neve for só um item do roteiro maior, o [guia prático de Urubici](/guia-pratico) cobre o resto da logística da viagem — como chegar, clima mês a mês e o que levar na mala. Pra encaixar o Morro da Igreja no resto do passeio, o [guia definitivo de o que fazer em Urubici](/o-que-fazer) organiza as outras atrações da serra, e o [guia completo de onde ficar](/onde-ficar) ajuda a escolher uma pousada com boa estrutura de aquecimento pra essa época do ano.

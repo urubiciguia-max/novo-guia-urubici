@@ -8,7 +8,7 @@ cover: ./cavalgada-em-urubici-capa.jpg
 coverAlt: Cavaleiro guiando cavalo por trilha de campo com araucárias na paisagem de Urubici na Serra Catarinense
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Qual a melhor época do ano para fazer cavalgada em Urubici?
     answer: Qualquer época do ano é válida, mas a experiência muda bastante. No outono e inverno (março a agosto), as manhãs são frias e a neblina dá um toque místico, mas é preciso ir bem agasalhado. Na primavera e verão (setembro a fevereiro), os campos estão mais verdes e os dias são mais longos, embora ocorram chuvas rápidas de fim de tarde.
@@ -40,7 +40,7 @@ Sentir o baque cadenciado do casco na terra úmida, o vento gelado de altitude c
 
 Sim, os passeios a cavalo são excelentes para quem busca imersão na natureza, acesso a áreas privadas de cânions e vales intocados, e uma experiência autêntica de turismo rural, independentemente de você ter experiência prévia com montaria ou não.
 
-Como a cavalgada em Urubici é oferecida por diversas fazendas e agências independentes — e não por um operador único —, roteiros, valores e disponibilidade variam de temporada a temporada. Por isso, antes de subir a serra e escolher a sua fazenda ou agência de passeios, vale a pena conferir o nosso [guia prático](/guia-pratico) para entender as particularidades climáticas e logísticas da região.
+Como a cavalgada em Urubici é oferecida por diversas fazendas e agências independentes — e não por um operador único —, roteiros, valores e disponibilidade variam de temporada a temporada. Por isso, antes de subir a serra e escolher a sua fazenda ou agência de passeios, vale a pena conferir o nosso [guia completo de o que fazer em Urubici](/o-que-fazer) pra entender como esse passeio se encaixa junto com as outras atrações da serra.
 
 ## Como funcionam os passeios de cavalo em Urubici?
 

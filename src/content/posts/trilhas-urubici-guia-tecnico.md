@@ -12,7 +12,7 @@ coverAlt: 'Caminhante parado num mirante rochoso, observando um cânion coberto 
 coverCredit: 'Imagem ilustrativa'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'O Que Fazer'
 faq:
   - question: Preciso de guia pra fazer essas trilhas?
     answer: 'Depende de qual. A trilha completa da Pedra Furada, no Morro da Igreja, só é permitida com guia credenciado pelo ICMBio — é regra de acesso, não recomendação. O trekking até o Cânion do Espraiado e a Trilha das Sete Quedas também valem guia local, principalmente na primeira vez, porque o trajeto não tem placa de sinalização turística. Já os mirantes mais estruturados — Morro da Igreja (só o mirante) e Morro do Campestre — não exigem.'
@@ -38,7 +38,7 @@ ctaComentarios: |-
 legacySlug: trilhas-urubici-guia-tecnico
 ---
 
-Pesquisa "trilhas em Urubici" e a maioria dos resultados mistura passeio de 20 minutos com trekking de dia inteiro na mesma lista, sem separar esforço real. Este guia faz o contrário: compara distância, tempo e dificuldade das seis trilhas estruturadas da Serra Catarinense em Urubici, lado a lado, numa tabela só, e linka pro guia completo de quem já conhece o trajeto quando ele existe. Pra trilha que ainda não tem guia próprio no site, o parágrafo completo está aqui mesmo.
+Pesquisa "trilhas em Urubici" e a maioria dos resultados mistura passeio de 20 minutos com trekking de dia inteiro na mesma lista, sem separar esforço real. Este guia faz o contrário: compara distância, tempo e dificuldade das seis trilhas estruturadas da Serra Catarinense em Urubici, lado a lado, numa tabela só, e linka pro guia completo de quem já conhece o trajeto quando ele existe. Pra trilha que ainda não tem guia próprio no site, o parágrafo completo está aqui mesmo. Esse comparativo é o complemento técnico do [guia definitivo de o que fazer em Urubici](/o-que-fazer), que organiza essas trilhas junto com cachoeira, vinícola e cavalgada no roteiro geral da serra.
 
 ## As trilhas de Urubici, comparadas
 
@@ -153,4 +153,4 @@ Distância e dificuldade não contam a história toda — muita gente escolhe tr
 
 Se o critério é cachoeira, a escolha é entre duas trilhas com propostas opostas. A trilha inferior da Cascata do Avencal leva até a base de uma única queda num trajeto curto — é a forma mais rápida de ver cachoeira de perto na lista. Já a Trilha das Sete Quedas troca a rapidez pela quantidade: cerca de 1h20min andando dentro do rio pra ver sete cachoeiras seguidas no mesmo passeio, não só uma.
 
-Depois de qualquer uma dessas trilhas, principalmente as mais puxadas, um café colonial ou um prato mais robusto ajuda a repor energia — o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções. Pra organizar o resto da logística, o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a escolher pousada perto de cada trilha, e o [guia prático de Urubici](/guia-pratico) cobre estrada e o que levar na mala. Já o [guia completo de o que fazer em Urubici](/o-que-fazer) mostra como encaixar essas trilhas junto com cachoeira, vinícola e cavalgada no mesmo roteiro.
+Depois de qualquer uma dessas trilhas, principalmente as mais puxadas, decidir uma pousada perto do trajeto facilita o resto do dia — o [guia completo de onde ficar em Urubici](/onde-ficar) ajuda a escolher, e o [guia prático de Urubici](/guia-pratico) cobre estrada e o que levar na mala. Já o [guia completo de o que fazer em Urubici](/o-que-fazer) mostra como encaixar essas trilhas junto com cachoeira, vinícola e cavalgada no mesmo roteiro.

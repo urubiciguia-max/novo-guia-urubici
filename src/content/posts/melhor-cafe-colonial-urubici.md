@@ -12,7 +12,7 @@ coverAlt: 'Mesa de café colonial farta, com bolo de milho, pães, frios e gelei
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Onde Comer'
 faq:
   - question: Café colonial em Urubici funciona todo dia?
     answer: 'Depende do endereço. O Café Rural Vale da Neblina, a Confeitaria e Panificadora Colonial e o Café e Cabanas Lenha no Fogo funcionam todos os dias da semana. Já o Café Colonial Rio dos Bugres é exceção: abre só sábado e domingo, das 8h30 às 18h — se o seu roteiro cair de segunda a sexta, esse não é o seu dia.'
@@ -37,7 +37,7 @@ ctaComentarios: |-
 legacySlug: melhor-cafe-colonial-urubici
 ---
 
-Urubici tem pelo menos quatro cafés coloniais que valem o desvio de rota, e cada um serve melhor um momento diferente de viagem — não existe "o melhor" isolado, existe o que combina com o seu dia. Café colonial, nesse formato de serra, é mesa farta por valor fixo por pessoa: pão, frio, geleia, bolo e torta na mesma mesa, servida num horário amplo que costuma ir da manhã ao fim da tarde — dá pra substituir o almoço sem problema, sem hora marcada pra levantar da mesa. Este guia separa por lugar no roteiro: quem vai pra Serra do Corvo Branco de manhã, quem está no centro sem carro, quem só pode ir no fim de semana e quem vai ficar hospedado perto do Morro da Igreja. No fim, uma hospedagem de clima colonial de verdade, pra fechar o pacote.
+Urubici tem pelo menos quatro cafés coloniais que valem o desvio de rota, e cada um serve melhor um momento diferente de viagem — não existe "o melhor" isolado, existe o que combina com o seu dia. Café colonial, nesse formato de serra, é mesa farta por valor fixo por pessoa: pão, frio, geleia, bolo e torta na mesma mesa, servida num horário amplo que costuma ir da manhã ao fim da tarde — dá pra substituir o almoço sem problema, sem hora marcada pra levantar da mesa. Este guia separa por lugar no roteiro: quem vai pra Serra do Corvo Branco de manhã, quem está no centro sem carro, quem só pode ir no fim de semana e quem vai ficar hospedado perto do Morro da Igreja. No fim, uma hospedagem de clima colonial de verdade, pra fechar o pacote. Esse é o aprofundamento de café colonial dentro do [guia completo de onde comer em Urubici](/onde-comer-urubici), que cobre o resto da gastronomia da região.
 
 ## No caminho da Serra do Corvo Branco: Café Rural Vale da Neblina
 
@@ -135,4 +135,4 @@ A **Hospedagem Família Cruz** fica na SC-370, nos arredores de Urubici, em quar
 
 Café colonial de interior costuma ser mais pão, embutido e queijo do que opção vegana — se você tem restrição alimentar, avise ao ligar ou já na chegada, não espere sentar pra perguntar. Confira o dia de funcionamento antes de sair de casa: o Rio dos Bugres é só fim de semana, e os outros três variam o fechamento conforme a época do ano, então uma ligação rápida evita viagem perdida. Pra quem está decidindo onde dormir durante a viagem toda, não só perto de um café colonial, o [guia completo de onde ficar em Urubici](/onde-ficar) cobre as outras opções da cidade — e o [guia prático da viagem](/guia-pratico) tem os detalhes de clima, estrada e o que levar na mala.
 
-Se o seu roteiro ainda não está fechado, o [guia completo de o que fazer em Urubici](/o-que-fazer) mostra como encaixar o café colonial junto com cachoeira, mirante e trilha no mesmo dia, sem corrida.
+Se o seu roteiro ainda não está fechado, dá pra encaixar o café colonial junto com cachoeira, mirante e trilha no mesmo dia, sem corrida — o guia completo de o que fazer em Urubici mostra como.

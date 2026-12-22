@@ -12,7 +12,7 @@ coverAlt: 'Placa de madeira apontando em direções opostas pra "Urubici" e "Gra
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Guia Prático'
 faq:
   - question: Urubici ou Gramado, qual é mais barato?
     answer: 'Pelos números que a gente consegue verificar, Urubici sai mais barato. Um fim de semana de casal em Urubici (hospedagem, comida, combustível rateado e uma atração paga) fica por volta de R$ 900 — valor que a gente mesmo levantou no guia de orçamento. Pra Gramado, estimativas de blogs de turismo apontam fim de semana de casal entre R$ 2.000 e R$ 2.600, podendo disparar ainda mais no Natal Luz. Essa segunda conta não é dado nosso, então trate como referência, não como garantia.'
@@ -45,7 +45,7 @@ ctaComentarios: |-
 legacySlug: urubici-ou-gramado-qual-o-melhor
 ---
 
-Toda época de viagem de serra aparece a mesma dúvida: Urubici ou Gramado? São dois destinos de altitude, os dois com fama de frio, mas que entregam experiências bem diferentes — e a resposta certa depende muito mais do seu perfil de viagem do que de qual cidade é "melhor" no geral. Esse artigo compara os dois lado a lado, com números que a gente separa claramente entre o que é dado nosso (verificado) e o que é estimativa de terceiro, pra você decidir sem comprar hype de nenhum dos dois lados.
+Toda época de viagem de serra aparece a mesma dúvida: Urubici ou Gramado? São dois destinos de altitude, os dois com fama de frio, mas que entregam experiências bem diferentes — e a resposta certa depende muito mais do seu perfil de viagem do que de qual cidade é "melhor" no geral. Esse artigo compara os dois lado a lado, com números que a gente separa claramente entre o que é dado nosso (verificado) e o que é estimativa de terceiro, pra você decidir sem comprar hype de nenhum dos dois lados. Essa comparação é parte do mesmo processo de decisão que cobrimos no [guia prático de planejamento de Urubici](/guia-pratico) — aqui o recorte é só Urubici x Gramado.
 
 ## Resposta rápida: depende do que você procura
 
@@ -71,11 +71,11 @@ Não existe destino "errado" aqui — existe destino que combina mais com o seu 
 | Diária de pousada (casal, padrão intermediário) | R$ 360 a R$ 600 (estimativa de terceiro) | R$ 200 a R$ 350 (dado nosso, verificado) |
 | Perfil ideal | Família grande, primeira viagem à serra, quem não quer dirigir muito | Casal ou grupo pequeno, quem prioriza natureza e orçamento mais enxuto |
 
-Vale um aviso sobre a linha de diária: o número de Urubici é dado que a gente mesmo levantou e verificou, publicado no [guia de orçamento pra Urubici](/quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais). Já o número de Gramado vem de estimativa de blogs de turismo — não é algo que a gente apurou com a mesma régua, então trate como referência, não como garantia.
+Vale um aviso sobre a linha de diária: o número de Urubici é dado que a gente mesmo levantou e verificou, publicado no guia de orçamento pra Urubici. Já o número de Gramado vem de estimativa de blogs de turismo — não é algo que a gente apurou com a mesma régua, então trate como referência, não como garantia.
 
 ## Quanto custa cada um
 
-Pra Urubici, a conta é verificada: um fim de semana de casal (hospedagem, alimentação, combustível rateado e uma atração paga) fica **por volta de R$ 900**, segundo o [guia completo de orçamento pra Urubici](/quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais). Esse valor considera pousada de padrão intermediário, não o piso mais barato nem o teto de luxo da cidade.
+Pra Urubici, a conta é verificada: um fim de semana de casal (hospedagem, alimentação, combustível rateado e uma atração paga) fica **por volta de R$ 900**, segundo o [guia completo de orçamento pra Urubici](/quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais) (que detalha item por item). Esse valor considera pousada de padrão intermediário, não o piso mais barato nem o teto de luxo da cidade.
 
 Pra Gramado, a gente não tem levantamento próprio — o que existe são estimativas de sites de turismo apontando um fim de semana de casal entre **R$ 2.000 e R$ 2.600**, variando bastante conforme a época. O valor dispara principalmente no Natal Luz, de dezembro a janeiro, quando a cidade concentra o maior fluxo de visitantes do ano. É importante deixar claro: esse número não passou pela mesma verificação que aplicamos no de Urubici, então use com a ressalva de que é estimativa, não dado apurado por nós.
 
@@ -120,4 +120,4 @@ São cerca de **277 a 281 km** de distância entre Urubici e Gramado, por volta 
 
 ## Próximos passos pra quem já decidiu por Urubici
 
-Se depois dessa comparação você fechou com Urubici, o restante do site detalha cada parte da viagem: o [guia definitivo do que fazer em Urubici](/o-que-fazer) reúne as atrações, o [guia de onde comer](/onde-comer-urubici) cobre café colonial e fondue, o [guia de onde ficar](/onde-ficar) compara pousada por perfil de preço, e o [guia prático de Urubici](/guia-pratico) junta os detalhes operacionais — como chegar, documento, agendamento do Morro da Igreja — que fecham o planejamento.
+Se depois dessa comparação você fechou com Urubici, o [guia prático de Urubici](/guia-pratico) junta os detalhes operacionais — como chegar, documento, agendamento do Morro da Igreja — que fecham o planejamento. Pra montar o roteiro de passeio propriamente dito, o [guia definitivo do que fazer em Urubici](/o-que-fazer) reúne as atrações da serra por tipo.
