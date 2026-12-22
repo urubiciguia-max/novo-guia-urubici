@@ -28,12 +28,11 @@ import BreadcrumbList from './schema/BreadcrumbList.astro';
  *   caso normal), com `breadcrumbItems` incluindo o titulo do post como
  *   ultimo nivel.
  * - As 4 hub pages de categoria (`o-que-fazer.astro`, `guia-pratico.astro`,
- *   `onde-comer-urubici.astro`, `onde-ficar.astro`) -- quando o silo tem
- *   EXATAMENTE 1 post publicado, a URL do silo renderiza o artigo inteiro
- *   direto por aqui, SEM listagem no meio (ver `RESERVED_HUB_SLUGS` em
- *   `src/lib/reservedHubSlugs.ts`). Nesse caso o `breadcrumbItems` passado
- *   e so "Inicio > Nome do Silo" -- SEM mais um nivel com o titulo do post,
- *   ja que o silo E o post sao a mesma pagina.
+ *   `onde-comer-urubici.astro`, `onde-ficar.astro`) -- SEMPRE renderizam o
+ *   artigo pilar inteiro direto por aqui, SEM listagem/grid no meio (ver
+ *   `RESERVED_HUB_SLUGS` em `src/lib/reservedHubSlugs.ts`). Nesse caso o
+ *   `breadcrumbItems` passado e so "Inicio > Nome do Silo" -- SEM mais um
+ *   nivel com o titulo do post, ja que o silo E o post sao a mesma pagina.
  *
  * `breadcrumbItems` fica como PROP (quem chama decide o que aparece) --
  * `canonicalUrl`/`resolvedOgImage`/`relatedPosts` ficam calculados aqui
