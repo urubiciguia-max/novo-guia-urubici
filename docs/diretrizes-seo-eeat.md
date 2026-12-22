@@ -108,6 +108,20 @@ Fonte: Regra ditada pelo Moises (2026-12-14), não um doc externo do Google — 
 - Usar listas/tabelas/dados estruturados pra fatos comparáveis, quando fizer sentido.
 - Antecipar e responder variações/desdobramentos da pergunta principal — sinônimos de intenção, perguntas relacionadas mais longas/específicas, cenários hipotéticos, comparações. (O Google decompõe buscas em subconsultas e prioriza quem cobre consultas complexas, não só a pergunta óbvia.)
 
+### Regra de silo (prioridade sobre o item de links internos acima)
+Fonte: Regra ditada pelo Moises (2026-12-22). Detalha especificamente o item "Links internos com texto âncora descritivo pra entidades relacionadas" acima — quando o link é entre artigo filho e sua página pilar (hub do silo), **esta regra manda, não a genérica**.
+
+O site tem 4 silos confirmados hoje, cada um com UMA página pilar: `/o-que-fazer`, `/onde-comer-urubici`, `/onde-ficar`, `/guia-pratico`. Pra todo artigo novo (ou revisão de existente), seguir nesta ordem:
+
+1. Identificar a categoria/silo do artigo (pasta, campo "category"/"silo" no frontmatter, ou categoria do menu principal).
+2. Identificar a página PILAR dessa categoria — hoje são as 4 listadas acima. **Se a categoria do artigo não tiver pilar ainda, NÃO criar uma sozinho** — parar e avisar o Moises. Isso é decisão de arquitetura do site, não de conteúdo.
+3. No corpo do artigo novo, logo no início/introdução, linkar de volta pro PILAR da categoria, com âncora descritiva (nunca "clique aqui"/"saiba mais").
+4. Na página PILAR, adicionar link pro artigo novo com âncora descritiva — e incluir na lista/seção de relacionados se o pilar tiver uma.
+5. Verificar se existem outros artigos filhos da MESMA categoria tratando de subtema próximo (ex: duas trilhas vizinhas) — se houver, link lateral natural nos dois sentidos quando fizer sentido.
+6. NÃO linkar pra artigos de OUTRAS categorias a menos que o conteúdo mencione aquele tema de forma natural e útil — nesse caso, no máximo 1-2 links cruzados por artigo, nunca mais.
+7. Nunca copiar parágrafos inteiros de um artigo pro outro só pra criar contexto do link — escrever frase de transição original.
+8. Isso é parte do processo padrão de publicação de QUALQUER artigo novo do site — não espera o Moises pedir a cada post, é checklist automático.
+
 **Sinais de confiança (E-E-A-T):**
 - Incluir evidência de experiência real — exemplo prático, dado próprio, caso, metodologia — sempre que possível. Nunca só teoria genérica.
 - Citar fontes confiáveis e atualizadas ao usar dado, estatística ou afirmação factual.
@@ -126,6 +140,8 @@ Fonte: Regra ditada pelo Moises (2026-12-14), não um doc externo do Google — 
 - [ ] Cobre variações/desdobramentos da pergunta principal, não só a óbvia.
 - [ ] Dados estruturados (Schema.org) sugeridos pro tipo de conteúdo.
 - [ ] Demonstra experiência e confiabilidade (E-E-A-T) — não é só teoria genérica.
+- [ ] Link bidirecional artigo ↔ pilar do próprio silo (ou aviso ao Moises se o silo ainda não tem pilar).
+- [ ] Links cruzados pra outras categorias limitados a 1-2, só quando natural.
 
 ## Pendente / próximos links a incorporar
 - Qualquer doc específico de "spam policies", ou atualização futura que o Moises for mandar.
