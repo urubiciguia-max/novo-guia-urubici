@@ -182,6 +182,8 @@ A **Estalagem Corvo Branco** fica literalmente a caminho do mirante da Serra do 
 
 A **Eco Pousada Invernador** fica numa das regiões mais altas (e mais frias) do município, com proposta sustentável e clima rústico-chique — vizinha de uma das áreas que mais acumula geada no inverno. Diária fica entre **R$ 550 e R$ 900** (valor de referência, confirme antes de reservar).
 
+Se o que você procura é especificamente o telhado triangular alpino — não qualquer chalé, mas o A-frame de verdade —, o [guia completo dos chalés A-frame de luxo da serra](/chales-a-frame-urubici-luxo) separa os 5 endereços genuinamente desse formato em Urubici.
+
 ## Hospedagem romântica e de altitude
 
 Pra viagem a dois ou data comemorativa, três endereços se destacam pelo clima.
@@ -267,6 +269,8 @@ A **Pousada Pedra Preta** prioriza privacidade — chalés isolados uns dos outr
 ```
 
 O **Zion Bubble Glamping** é o mais diferente da lista: domos transparentes voltados pra vista da serra e do céu à noite. Vale saber antes de reservar que é uma experiência exposta ao vento e sensível ao clima — combina mais com noite de céu limpo do que com previsão de chuva. Diária fica entre **R$ 1.400 e R$ 1.800** (valor de referência, mais alta que a média da lista — confirme antes de reservar).
+
+Pra comparar o Zion Bubble com os outros domos e cabanas bolha da serra — e entender a diferença entre os dois formatos —, o [guia completo de glamping em Urubici](/glamping-urubici-domos-cabanas-bolha) reúne os 5 endereços confirmados da região.
 
 ## Onde ficar em Urubici gastando pouco?
 

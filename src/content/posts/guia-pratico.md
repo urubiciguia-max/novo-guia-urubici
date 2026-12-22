@@ -31,7 +31,7 @@ relatedSlugs:
 legacySlug: guia-pratico
 ---
 
-Antes de pensar em cachoeira ou mirante, resolve essas quatro coisas: como você vai chegar, o que vai levar na mala, como vai pagar as coisas e — se o Morro da Igreja estiver no roteiro — o agendamento. São os quatro pontos que mais geram dor de cabeça em quem chega aqui sem se informar antes, e é isso que este guia resolve, com os detalhes que a gente mesmo confere morando na região.
+Antes de pensar em cachoeira ou mirante, resolve essas quatro coisas: como você vai chegar, o que vai levar na mala, como vai pagar as coisas e — se o Morro da Igreja estiver no roteiro — o agendamento. São os quatro pontos que mais geram dor de cabeça em quem chega aqui sem se informar antes, e é isso que este guia resolve, com os detalhes que a gente mesmo confere morando na região. Se você ainda está decidindo entre Urubici e outro destino de serra, o [comparativo entre Urubici e Gramado](/urubici-ou-gramado-qual-o-melhor) ajuda a escolher pelo seu perfil de viagem, não por hype.
 
 ## Como chegar em Urubici
 
@@ -40,6 +40,8 @@ O acesso principal é pela **SC-370**, rodovia estadual asfaltada que corta a Se
 - **Florianópolis → Urubici:** cerca de 175 km, em torno de 3h de viagem.
 - **Lages → Urubici:** cerca de 112 km.
 - **São Joaquim → Urubici:** cerca de 60 km.
+
+Essas distâncias são a régua geral — pra ver a rota detalhada saindo de cada cidade, com parada recomendada no Nono Banana e os pontos de abastecimento no caminho, o [guia completo de como chegar em Urubici](/como-chegar-em-urubici) cobre cada trecho passo a passo.
 
 Pra rodar nesses trechos e chegar até a cidade, carro de passeio comum resolve — não precisa de 4x4. A estrada sobe e desce bastante (é serra), então um motor mais fraco sente a subida, mas não impede a viagem. O ponto de atenção real é outro: neblina. Em dias de serra fechada, principalmente no fim de tarde e de madrugada, a visibilidade cai rápido em alguns trechos — reduza a velocidade e use farol baixo, não o alto (a neblina reflete a luz forte e piora a visão).
 
@@ -99,6 +101,8 @@ Urubici fica entre os municípios mais altos do estado, e isso muda a lógica da
 
 Pix é aceito na maioria dos lugares — pousada, restaurante, loja de artesanato no centro. Mesmo assim, vale guardar uma reserva em dinheiro (algo como R$ 100 a R$ 200): barraca de produtor rural, pedágio de acesso a algumas fazendas e pontos mais afastados do centro às vezes ainda só operam em espécie, e caixa eletrônico na área rural não existe.
 
+Essa reserva cobre o básico, mas se você quer montar a conta completa da viagem — hospedagem, comida, carro e atrações, por diária — o [guia de quanto custa viajar pra Urubici](/quanto-custa-viajar-para-urubici-orcamentos-e-precos-reais) traz as faixas de preço reais atualizadas. E se parte desse dinheiro vai virar vinho de altitude, queijo serrano ou mel de bracatinga pra levar pra casa, o [guia de onde comprar vinho, queijo e mel em Urubici](/onde-comprar-vinhos-queijos-mel-urubici) lista os pontos de venda confiáveis no centro.
+
 Sobre internet: no centro da cidade o sinal é bom, com 4G e, dependendo da operadora, já com 5G também. O problema é fora do perímetro urbano — dentro de cânions, na base de cachoeiras e em trechos isolados de serra o sinal cai ou some por completo, inclusive pra ligação de voz. Antes de saír do centro pra qualquer trilha ou mirante, baixe o mapa offline (o Google Maps tem a opção) e avise alguém do seu roteiro do dia e horário estimado de volta.
 
 Isso vale também pra emergência: SAMU (192), Bombeiros (193) e Polícia (190) são números que funcionam em qualquer lugar do Brasil, mas uma ligação só completa se tiver sinal — e, como vimos, é exatamente nesses trechos isolados que o sinal pode não chegar. Por isso avisar alguém do roteiro e do horário de volta antes de sair do centro não é só precaução, é a rede de segurança que realmente funciona quando não dá pra contar com uma chamada no meio do mato.
@@ -110,6 +114,10 @@ Esse é o ponto que mais trava quem chega sem se informar: **o Morro da Igreja e
 Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual trilha, qual mirante — fica pro [guia do que fazer em Urubici](/o-que-fazer).
 
 Pra matar a fome depois da trilha, o [guia completo de onde comer em Urubici](/onde-comer-urubici) cobre as opções, e pra decidir onde dormir, o [guia completo de onde ficar em Urubici](/onde-ficar) reúne as pousadas por perfil.
+
+## Roteiros prontos conforme seu perfil
+
+Se o planejamento básico já está resolvido e falta só decidir o que fazer dia a dia, alguém já organizou isso pelo seu perfil de viagem. Pra quem tem só um fim de semana esticado, o [roteiro de 3 dias em Urubici](/roteiro-urubici-3-dias) organiza mirante, cachoeira e cânion na ordem que funciona melhor na prática. Pra lua de mel ou viagem a dois, o [roteiro romântico de 2 a 3 dias em Urubici](/lua-de-mel-urubici-roteiro) junta cachoeira, mirante e vinícola numa sequência pensada pra casal. Viajando com criança, o [guia de Urubici com crianças](/urubici-com-criancas-roteiro) separa o que muda por idade, do bebê de colo à criança maior. E se o cachorro vai junto, o [guia de Urubici pet friendly](/urubici-pet-friendly-guia-de-pousadas-e-passeios-que-aceitam-caes) mostra onde ele pode entrar — e onde não pode, como no Morro da Igreja.
 
 ```affiliate-card
 {
