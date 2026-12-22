@@ -18,7 +18,7 @@
  *    `schema.ts` com um regex, não com coerção de tipo.
  */
 
-export const CATEGORIES = ['Geral', 'Guia Prático', 'O Que Fazer', 'Onde Comer'] as const;
+export const CATEGORIES = ['Geral', 'Guia Prático', 'O Que Fazer', 'Onde Comer', 'Onde Ficar'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export const AFFILIATE_PROVIDERS = ['amazon', 'booking', 'rentcars', 'mercadolivre', 'outro', 'kayak'] as const;

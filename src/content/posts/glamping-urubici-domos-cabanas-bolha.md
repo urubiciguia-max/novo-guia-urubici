@@ -11,7 +11,7 @@ coverAlt: 'Domo geodésico iluminado à noite entre araucárias, em Urubici'
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Onde Ficar'
 faq:
   - question: O que é glamping, afinal?
     answer: 'É a junção de "glamour" com "camping": dormir numa estrutura que te coloca no meio da natureza — vidro, lona tensionada, isolamento — mas com cama de verdade, banheiro e conforto de hospedagem, sem barraca e sem colchão inflável. Em Urubici, isso aparece sobretudo em dois formatos: domo geodésico (estrutura rígida triangulada) e cabana bolha (membrana transparente). Os dois têm em comum o mesmo objetivo: aproximar o hóspede do céu, da serra e do silêncio da área rural, com mais conforto do que uma barraca de camping tradicional.'

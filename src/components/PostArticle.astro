@@ -52,17 +52,41 @@ const { post, breadcrumbItems } = Astro.props;
 const { Content } = await post.render();
 
 const allPosts = await getCollection('posts', ({ data }) => !data.draft);
-const relatedPosts = (post.data.relatedSlugs ?? [])
-  .map((slug) => allPosts.find((p) => p.slug === slug))
-  .filter((p): p is CollectionEntry<'posts'> => Boolean(p))
-  .map((p) => ({
-    href: `/${p.slug}`,
-    title: p.data.title,
-    excerpt: p.data.description,
-    tag: p.data.category,
-    image: p.data.cover,
-    imageAlt: p.data.coverAlt ?? '',
-  }));
+
+/**
+ * "Continue lendo" -- SEMPRE só posts da MESMA `category` do post atual
+ * (nunca mistura silo, ex: um post de "O Que Fazer" nunca sugere um de
+ * "Onde Comer"). A curadoria manual em `relatedSlugs` continua valendo como
+ * PRIORIDADE de ordem, só filtrada pra garantir que é da mesma categoria --
+ * o que sobrar até completar 3 é preenchido pelos posts mais recentes
+ * (também da mesma categoria). Como as 4 páginas pilar (`o-que-fazer.md`,
+ * `guia-pratico.md`, `onde-comer-urubici.md`, `onde-ficar-urubici.md`)
+ * passam por este mesmo componente, elas também ganham "Continue lendo" com
+ * os próprios filhos de categoria -- efeito natural da regra, não um caso
+ * especial.
+ */
+const sameCategory = allPosts.filter(
+  (p) => p.slug !== post.slug && p.data.category === post.data.category
+);
+
+const curatedSameCategory = (post.data.relatedSlugs ?? [])
+  .map((slug) => sameCategory.find((p) => p.slug === slug))
+  .filter((p): p is CollectionEntry<'posts'> => Boolean(p));
+
+const fallbackSameCategory = sameCategory
+  .filter((p) => !curatedSameCategory.includes(p))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const relatedPostsData = [...curatedSameCategory, ...fallbackSameCategory].slice(0, 3);
+
+const relatedPosts = relatedPostsData.map((p) => ({
+  href: `/${p.slug}`,
+  title: p.data.title,
+  excerpt: p.data.description,
+  tag: p.data.category,
+  image: p.data.cover,
+  imageAlt: p.data.coverAlt ?? '',
+}));
 
 const canonicalUrl = new URL(`/${post.slug}`, Astro.site).toString();
 const resolvedOgImage = new URL(post.data.cover?.src ?? '/og-default.jpg', Astro.site).toString();

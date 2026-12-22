@@ -11,7 +11,7 @@ coverAlt: Interior de chalé do La Mansarda Hotel, em Urubici
 coverCredit: 'Foto: La Mansarda Hotel'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Onde Ficar'
 faq:
   - question: Com quanto tempo de antecedência preciso reservar hospedagem em Urubici?
     answer: 'Depende da época. Fora de temporada, 2 a 3 semanas costumam bastar. Já nos fins de semana de julho — época mais fria e mais procurada do ano — as pousadas mais conhecidas do centro e as mais charmosas da área rural lotam com bem mais antecedência, às vezes meses antes. Se o seu roteiro é fixo nessa janela, não deixe pra última hora: a alternativa costuma ser ficar mais longe do que você queria, pagando mais caro por isso.'

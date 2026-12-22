@@ -10,10 +10,15 @@ import { defineCollection, z } from 'astro:content';
  * registra a URL antiga pra fins historicos/auditoria, mesmo quando igual
  * ao slug novo.
  *
- * `category` e um enum fechado — as 4 categorias reais do WP (ver spec do
- * Carlito). `guia-pratico.astro` e `o-que-fazer.astro` filtram por
- * `category`; `onde-ficar.astro` NAO e uma categoria real do WP, filtra por
- * `tags` (ver nota no componente da pagina).
+ * `category` e um enum fechado com 5 valores: 'Geral', 'Guia Prático',
+ * 'O Que Fazer' e 'Onde Comer' sao as 4 categorias reais do WP (ver spec do
+ * Carlito); 'Onde Ficar' NAO vem do WP antigo -- e categoria interna do site
+ * novo, criada pra dar ao silo de hospedagem um badge/breadcrumb proprios
+ * (antes os 3 posts desse silo ficavam com `category: Geral` e o silo era
+ * identificado so pela tag `onde-ficar`, causando bug visual). `guia-pratico.astro`,
+ * `o-que-fazer.astro` e `onde-ficar.astro` renderizam o post fixo do silo via
+ * `getEntry` (nao filtram por `category`/`tags`); a tag `onde-ficar` continua
+ * existindo nos 3 posts por historico, mas ficou redundante.
  *
  * `cover` usa o helper `image()` do Astro pra ganhar otimizacao automatica
  * (resize/AVIF/WebP) via <Image /> quando houver fotos reais. Enquanto nao
@@ -41,7 +46,7 @@ const posts = defineCollection({
       coverCredit: z.string().optional(),
       draft: z.boolean().default(false),
       author: z.string().default('Equipe Guia de Urubici'),
-      category: z.enum(['Geral', 'Guia Prático', 'O Que Fazer', 'Onde Comer']),
+      category: z.enum(['Geral', 'Guia Prático', 'O Que Fazer', 'Onde Comer', 'Onde Ficar']),
       faq: z
         .array(
           z.object({

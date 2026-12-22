@@ -11,7 +11,7 @@ coverAlt: 'Chalé A-frame iluminado à noite entre araucárias, em Urubici'
 coverCredit: 'Imagem ilustrativa gerada por IA'
 draft: false
 author: Equipe Guia de Urubici
-category: Geral
+category: 'Onde Ficar'
 faq:
   - question: O que é, afinal, um chalé A-frame?
     answer: 'É o chalé com telhado triangular que desce até praticamente encostar no chão, formando a letra "A" quando visto de frente — por isso o nome. É diferente de uma pousada ou cabana comum, que tem paredes verticais normais e um telhado por cima. O formato nasceu em região de neve (o ângulo acentuado faz a neve e a chuva escorrerem sem acumular peso no teto) e virou um ícone estético por conta própria, associado a cabana de montanha e clima friozinho — exatamente o que combina com a serra catarinense.'
