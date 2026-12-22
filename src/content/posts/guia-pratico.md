@@ -31,7 +31,7 @@ relatedSlugs:
 legacySlug: guia-pratico
 ---
 
-Antes de pensar em cachoeira ou mirante, resolve essas quatro coisas: como você vai chegar, o que vai levar na mala, como vai pagar as coisas e — se o Morro da Igreja estiver no roteiro — o agendamento. São os quatro pontos que mais geram dor de cabeça em quem chega aqui sem se informar antes, e é isso que este guia resolve, com os detalhes que a gente mesmo confere morando na região. Se você ainda está decidindo entre Urubici e outro destino de serra, o [comparativo entre Urubici e Gramado](/urubici-ou-gramado-qual-o-melhor) ajuda a escolher pelo seu perfil de viagem, não por hype.
+Antes de pensar em cachoeira ou mirante, resolve essas quatro coisas: como você vai chegar, o que vai levar na mala, como vai pagar as coisas e — se o Morro da Igreja estiver no roteiro — o agendamento. São os quatro pontos que mais geram dor de cabeça em quem chega aqui sem se informar antes, e é isso que este guia resolve, com os detalhes que conferimos direto com quem mora e trabalha na região. Se você ainda está decidindo entre Urubici e outro destino de serra, o [comparativo entre Urubici e Gramado](/urubici-ou-gramado-qual-o-melhor) ajuda a escolher pelo seu perfil de viagem, não por hype.
 
 ## Como chegar em Urubici
 
@@ -109,7 +109,7 @@ Isso vale também pra emergência: SAMU (192), Bombeiros (193) e Polícia (190) 
 
 ## Como agendar a visita ao Morro da Igreja e à Pedra Furada
 
-Esse é o ponto que mais trava quem chega sem se informar: **o Morro da Igreja e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita exige agendamento prévio obrigatório** — sem ele, a guarita não deixa o carro passar, por mais que você já esteja ali na porta. A visita é gratuita, as vagas abrem com cerca de uma semana de antecedência da data escolhida, e depois de agendado ainda falta retirar o ingresso físico na sede do parque, em Urubici, antes de subir. Veja o passo a passo completo, a diferença entre mirante e trilha, e as dicas de quem mora aqui no [guia completo do Morro da Igreja e Pedra Furada](/morro-da-igreja-pedra-furada-urubici).
+Esse é o ponto que mais trava quem chega sem se informar: **o Morro da Igreja e a Pedra Furada ficam dentro do Parque Nacional de São Joaquim, administrado pelo ICMBio, e a visita exige agendamento prévio obrigatório** — sem ele, a guarita não deixa o carro passar, por mais que você já esteja ali na porta. A visita é gratuita, as vagas abrem com cerca de uma semana de antecedência da data escolhida, e depois de agendado ainda falta retirar o ingresso físico na sede do parque, em Urubici, antes de subir. Veja o passo a passo completo, a diferença entre mirante e trilha, e as dicas verificadas no local no [guia completo do Morro da Igreja e Pedra Furada](/morro-da-igreja-pedra-furada-urubici).
 
 Esse é o planejamento que resolve o essencial. O resto — qual cachoeira, qual trilha, qual mirante — fica pro [guia do que fazer em Urubici](/o-que-fazer).
 

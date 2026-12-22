@@ -1,7 +1,7 @@
 ---
 title: 'Serra do Corvo Branco e Altos do Corvo Branco: Guia Completo (2027)'
 seoTitle: 'Serra do Corvo Branco: Pavimentada, Guia 2027'
-description: 'Serra do Corvo Branco pavimentada a partir de 19/12/2026: corte de 90 metros, preço atualizado do Altos do Corvo Branco e dicas de quem mora na serra.'
+description: 'Serra do Corvo Branco pavimentada a partir de 19/12/2026: corte de 90 metros, preço atualizado do Altos do Corvo Branco e dicas verificadas no local.'
 pubDate: '2027-01-06'
 tags:
   - serra-do-corvo-branco
@@ -17,7 +17,7 @@ faq:
   - question: A estrada da Serra do Corvo Branco está asfaltada?
     answer: 'Sim, de ponta a ponta a partir de 19/12/2026. A reinauguração oficial da SC-370 nessa data marca o fim do trecho de chão entre Urubici e Grão-Pará — antes disso, só parte da via era pavimentada.'
   - question: Qual o melhor horário pra ir?
-    answer: 'Entre 8h e 10h da manhã. É a janela com menor chance do "ruço", a neblina local que sobe rápido e fecha a visibilidade do corte e dos mirantes, principalmente depois das 11h.'
+    answer: 'Entre 8h e 10h da manhã. É a janela com menor chance do "ruço" — como os moradores da serra chamam a neblina que sobe rápido e fecha a visibilidade do corte e dos mirantes — principalmente depois das 11h.'
   - question: Onde fica o deck de vidro?
     answer: 'Dentro do Altos do Corvo Branco, o parque particular pago que fica logo acima do corte da estrada. Não é o mesmo lugar que a Serra do Corvo Branco em si, que é a via pública gratuita — são dois passeios diferentes, um ao lado do outro.'
   - question: Precisa de carro 4x4 pra Serra do Corvo Branco?
@@ -31,7 +31,7 @@ relatedSlugs:
 ctaComentarios: |-
   Você já subiu a Serra do Corvo Branco antes da pavimentação, ou vai ser sua primeira vez depois da reinauguração?
 
-  Conta aqui nos comentários como foi a sua subida, ou tira dúvida sobre o Altos do Corvo Branco — a gente responde com o que sabe de quem mora aqui.
+  Conta aqui nos comentários como foi a sua subida, ou tira dúvida sobre o Altos do Corvo Branco — a gente responde com base em contato direto com quem mora e trabalha na região.
 legacySlug: serra-do-corvo-branco-e-altos-do-corvo-branco-o-guia-de-sobrevivencia
 ---
 
@@ -75,9 +75,9 @@ Quem para no corte da SC-370 fica dentro do paredão, olhando a rocha arenítica
 
 Pra quem vai com o tempo curto, dá pra fazer só o corte e seguir viagem. Pra quem quer ver o cânion aberto e passar pelos decks de vidro, o passeio dentro do Altos do Corvo Branco é o complemento — não a substituição.
 
-## Dicas de quem mora na serra
+## Dicas verificadas no local
 
-- **Vá entre 8h e 10h da manhã.** É a janela com menor chance do "ruço" — a neblina local que sobe rápido pela encosta e, depois das 11h, costuma fechar a visibilidade do corte e dos mirantes.
+- **Vá entre 8h e 10h da manhã.** É a janela com menor chance do "ruço" — como os moradores da serra chamam a neblina que sobe rápido pela encosta e, depois das 11h, costuma fechar a visibilidade do corte e dos mirantes.
 - **Leve roupa de vento, mesmo em dia de sol.** O vento no topo bate forte, inclusive em dias claros — a sensação térmica lá cima é bem diferente da que você sente no centro de Urubici.
 - **Baixe o mapa offline antes de subir.** Não tem sinal de celular na serra, e contar com GPS online é apostar que o trajeto já está memorizado.
 - **Abasteça em Urubici antes de pegar a SC-370.** Não existe posto de gasolina no trajeto até Grão-Pará — ficar sem combustível lá em cima é passeio ruim.

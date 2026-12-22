@@ -1,7 +1,7 @@
 ---
 title: 'Onde Comer em Urubici: Restaurantes, Trutarias e Fondues da Serra (2027)'
 seoTitle: 'Onde Comer em Urubici: Guia de Restaurantes'
-description: 'Onde comer em Urubici: truta, fondue, cervejaria artesanal e jantar com vista — endereços, horários e dicas reais de quem mora na serra. Atualizado 2027.'
+description: 'Onde comer em Urubici: truta, fondue, cervejaria artesanal e jantar com vista — dicas baseadas em contato direto com quem mora e trabalha na serra. 2027.'
 pubDate: '2027-01-01'
 tags:
   - truta

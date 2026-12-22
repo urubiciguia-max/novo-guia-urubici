@@ -1,7 +1,7 @@
 ---
 title: 'Onde Ficar em Urubici: Pousadas, Chalés e Hotéis da Serra (2027)'
 seoTitle: 'Onde Ficar em Urubici: Pousadas e Chalés'
-description: 'Onde ficar em Urubici: pousadas no centro, chalés rurais, glamping e hospedagem econômica — comparação honesta de quem mora na serra. Atualizado 2027.'
+description: 'Onde ficar em Urubici: pousadas no centro, chalés rurais e glamping — comparação baseada em contato direto com quem mora e trabalha na serra. 2027.'
 pubDate: '2027-01-01'
 tags:
   - onde-ficar

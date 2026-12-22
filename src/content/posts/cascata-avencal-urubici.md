@@ -1,7 +1,7 @@
 ---
 title: 'Cascata do Avencal em Urubici: Preços e os 2 Parques (Guia 2027)'
 seoTitle: 'Cascata do Avencal: Preços e os 2 Parques'
-description: 'Cascata do Avencal tem 2 parques com ingresso separado: deck de vidro no Mundo Novo e trilha até a base no outro lado. Preços e dicas de quem mora na serra.'
+description: 'Cascata do Avencal tem 2 parques com ingresso separado: deck de vidro no Mundo Novo e trilha até a base no outro lado. Preços e dicas verificadas no local.'
 pubDate: '2027-01-07'
 tags:
   - cascata-do-avencal
@@ -103,7 +103,7 @@ O caminho desce entre mata fechada até a base da cachoeira, com spray de água 
 
 ## Melhor horário pra visitar
 
-Entre **10h e 14h**. Nessa janela a luz favorece a foto, tanto no deck de vidro quanto na base da queda, e o risco do "ruço" — a neblina local que sobe rápido e fecha a visibilidade do cânion — é menor do que no fim de tarde.
+Entre **10h e 14h**. Nessa janela a luz favorece a foto, tanto no deck de vidro quanto na base da queda, e o risco do "ruço" — como quem mora na serra chama a neblina que sobe rápido e fecha a visibilidade do cânion — é menor do que no fim de tarde.
 
 ## Pets podem ir?
 

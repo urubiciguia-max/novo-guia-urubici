@@ -1,7 +1,7 @@
 ---
 title: 'O Que Fazer em Urubici com Chuva: 7 Lugares para Não Perder a Viagem'
 seoTitle: 'O Que Fazer em Urubici com Chuva: 7 Lugares'
-description: 'O que fazer em Urubici com chuva: vinícola, caverna, café colonial e deck de vidro na cachoeira — 7 programas cobertos testados por quem mora na serra.'
+description: 'O que fazer em Urubici com chuva: vinícola, caverna, café colonial e deck de vidro na cachoeira — 7 programas cobertos, verificados com contato local.'
 pubDate: '2027-01-01'
 tags:
   - chuva

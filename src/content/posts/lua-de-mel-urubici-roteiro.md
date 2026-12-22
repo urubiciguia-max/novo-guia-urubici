@@ -40,7 +40,7 @@ relatedSlugs:
 ctaComentarios: |-
   Já fez (ou está planejando) uma viagem romântica pra Urubici?
 
-  Conta aqui nos comentários se seguiu essa sequência, se trocou algum passeio de lugar, ou tira dúvida sobre a logística entre o Morro da Igreja e a Thera — a gente responde com o que sabe de quem mora na serra.
+  Conta aqui nos comentários se seguiu essa sequência, se trocou algum passeio de lugar, ou tira dúvida sobre a logística entre o Morro da Igreja e a Thera — a gente responde com base em contato direto com quem mora e trabalha na serra.
 legacySlug: lua-de-mel-urubici-roteiro
 ---
 

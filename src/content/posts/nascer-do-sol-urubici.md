@@ -1,7 +1,7 @@
 ---
 title: 'Nascer do Sol em Urubici: Os Melhores Pontos de Altitude para o Amanhecer (2027)'
 seoTitle: 'Nascer do Sol em Urubici: Melhores Pontos'
-description: 'Onde ver o nascer do sol em Urubici: mar de nuvens, inversão térmica, Morro da Igreja e Pedra Furada, horários por estação. Guia de quem mora na serra.'
+description: 'Onde ver o nascer do sol em Urubici: mar de nuvens, inversão térmica, Morro da Igreja e Pedra Furada, horários por estação. Guia com verificação local.'
 pubDate: '2027-01-01'
 tags: []
 cover: ./nascer-do-sol-urubici-capa.jpg

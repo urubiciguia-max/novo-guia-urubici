@@ -82,8 +82,13 @@ const posts = defineCollection({
  * minimo de proposito: so `title` (vira <title> da aba E o <h1> da pagina,
  * unificado por decisao do dono do site — nao existe mais `heading`
  * separado) + `description` (meta description). SEM pubDate/tags/category/
- * author/faq/affiliates/legacySlug — nao se aplicam a pagina institucional
+ * author/affiliates/legacySlug — nao se aplicam a pagina institucional
  * (lista fechada, sem publicacao/categoria/SEO de blog).
+ *
+ * `faq` (opcional) foi adicionado em 2026-12-22 especificamente pra
+ * `/sobre-nos` reusar o mesmo `FAQAccordion`/`FAQPage` schema que os posts
+ * ja usam, em vez de perguntas em texto corrido — mesmo formato de
+ * `posts.faq` (ver abaixo).
  *
  * `links.astro` e as hub pages de categoria (guia-pratico, o-que-fazer,
  * onde-comer-urubici, onde-ficar) NAO entram aqui — fora de escopo desta
@@ -94,6 +99,14 @@ const pages = defineCollection({
   schema: z.object({
     title: z.string().max(90),
     description: z.string().max(160),
+    faq: z
+      .array(
+        z.object({
+          question: z.string(),
+          answer: z.string(),
+        })
+      )
+      .optional(),
   }),
 });
 

@@ -81,7 +81,7 @@ Documento mais técnico, específico sobre AI Overviews/AI Mode do Google. Concl
 - ❌ Menção inautêntica/fake backlink não ajuda.
 
 **O que REALMENTE importa (mesmos fundamentos de sempre, reforçados):**
-- Conteúdo **"non-commodity"** — ponto de vista único baseado em experiência real, não resumo do que já existe (o exemplo do doc: um review de primeira mão vale mais que um resumo de conteúdo alheio). Isso é literalmente o que fazemos ao reescrever um artigo com fatos verificados da nossa própria vivência na serra, em vez de parafrasear o concorrente.
+- Conteúdo **"non-commodity"** — ponto de vista único baseado em experiência real, não resumo do que já existe (o exemplo do doc: um review de primeira mão vale mais que um resumo de conteúdo alheio). É isso que buscamos ao reescrever um artigo com fatos verificados via fontes oficiais e contato direto com quem mora e trabalha na região, em vez de parafrasear o concorrente — **nunca** alegando vivência pessoal da equipe que não existe (ver seção "Honestidade E-E-A-T" abaixo).
 - Checar erro factual e manter atualizado quando a informação muda.
 - Página organizada em parágrafos/seções com headings claros (estrutura normal de leitura — não precisa de truque).
 - Mídia de qualidade (imagem/vídeo relevante) apoiando o texto.
@@ -146,13 +146,43 @@ O site tem 4 silos confirmados hoje, cada um com UMA página pilar: `/o-que-faze
 - [ ] Link bidirecional artigo ↔ pilar do próprio silo (ou aviso ao Moises se o silo ainda não tem pilar).
 - [ ] Links cruzados pra outras categorias limitados a 1-2, só quando natural.
 
+## Honestidade E-E-A-T: nunca alegar vivência que não existe
+Fonte: Regra ditada pelo Moises (2026-12-22), depois de identificar ~15 arquivos (incluindo `/sobre-nos` e vários artigos) afirmando "visita e experiência própria na região", "quem mora na serra", "a gente responde com o que sabe de quem mora aqui" etc. — alegações de que a equipe editorial mora ou visitou pessoalmente a região, o que não é verdade. Já corrigido nesses arquivos; esta seção fixa a regra permanente pra não voltar a acontecer.
+
+**Regra 1 — nunca alegar residência/experiência pessoal falsa:**
+Nunca afirmar visita, moradia ou experiência pessoal que a equipe editorial não teve de fato. Frases como "quem mora na serra" (referindo-se à equipe), "a gente mora aqui", "nossa própria viagem", "visita e experiência própria na região", "equipe local" (quando implica residência) são **proibidas** quando usadas pra descrever a autoridade do próprio guia/equipe — mesmo que a intenção seja reforçar E-E-A-T, isso vira alegação falsa. É o mesmo tipo de "deception" que a seção *Fontes já incorporadas → item 2* já cita (fabricar perfil de autor, credencial falsa) — alegar vivência que não existe é a mesma categoria de problema aplicada à equipe como um todo, não só a um autor fictício.
+
+Alternativas honestas e permitidas, que já bastam pra credibilidade do site (não precisa inflar além disso):
+- "contato direto com quem mora e trabalha na região/serra"
+- "verificado com fontes oficiais"
+- "dicas verificadas no local"
+
+**Importante — o que continua OK (não é a mesma coisa):** descrever o que moradores/pessoas do local dizem ou fazem, em terceira pessoa, sem alegar que a equipe é uma delas. Exemplos permitidos:
+- "o Restaurante Montês é o nome mais citado por quem mora aqui" (fala da popularidade do restaurante entre moradores, não da equipe)
+- "quem mora na região costuma indicar o Mundo Novo" (descreve um costume local, não a equipe)
+
+A Regra 1 só proíbe a alegação de que **a própria equipe** mora/viveu lá — nunca proíbe citar o que terceiros (moradores reais) dizem ou fazem.
+
+**Regra 2 — gírias/expressões regionais exigem atribuição explícita:**
+Gírias e expressões típicas da serra (ex.: "ruço" pra neblina que desce rápido) podem continuar sendo usadas no conteúdo — é bom pro texto e pro SEO. Mas sempre precisam vir atribuídas a quem fala assim de verdade, com referência explícita tipo:
+- "como os moradores chamam"
+- "conhecido localmente como"
+- "quem mora na serra costuma dizer"
+- "o pessoal daqui chama de"
+
+Nunca usar a gíria em primeira pessoa, como se fosse vocabulário natural de quem escreve o guia. Errado: "a neblina local, o ruço, sobe rápido" (sem atribuir a ninguém — implica que quem escreve fala assim naturalmente por viver lá, repetindo o problema da Regra 1).
+
+### Checklist de honestidade E-E-A-T (aplicar antes de publicar, junto com as demais)
+- [ ] Nenhuma alegação de residência/visita/experiência pessoal da equipe que não seja verdadeira (ver Regra 1).
+- [ ] Toda gíria/expressão regional usada vem com atribuição explícita a quem fala assim (ver Regra 2).
+
 ## Pendente / próximos links a incorporar
 - Qualquer doc específico de "spam policies", ou atualização futura que o Moises for mandar.
 
 ## Checklist rápida pra aplicar em TODO artigo novo (já cobre os 3 docs lidos até agora)
 - [ ] Resolve a dúvida real de quem pesquisa — não foi escrito só pra rankear (teste: esse conteúdo existiria mesmo se o Google não existisse?).
 - [ ] Informação original/específica (endereço, preço, horário, distância real) — não é reescrita vazia de outra fonte.
-- [ ] Demonstra experiência de primeira mão (quem mora/trabalha na serra), não só teoria genérica.
+- [ ] Demonstra profundidade real (fatos verificados com fontes oficiais e contato direto com quem mora e trabalha na serra), não só teoria genérica — **nunca** alegando que a própria equipe mora/visitou pessoalmente (ver "Honestidade E-E-A-T").
 - [ ] Sem inflar número/lista pra parecer mais completo do que é de fato (ex: não forçar "7 opções" quando só existem 4-5 reais — já aplicamos isso no artigo "À Noite").
 - [ ] Sem erro de ortografia/gramática — revisão antes de publicar.
 - [ ] Sem mexer em data de publicação só pra parecer "fresco" sem mudança real de conteúdo.

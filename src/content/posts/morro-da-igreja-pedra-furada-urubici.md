@@ -1,7 +1,7 @@
 ---
 title: 'Morro da Igreja e Pedra Furada em Urubici: Como Agendar (Guia 2027)'
 seoTitle: 'Morro da Igreja e Pedra Furada: Como Agendar'
-description: 'Como agendar a visita ao Morro da Igreja e à Pedra Furada em Urubici pelo ICMBio: passo a passo, trilha, melhor época e dicas de quem mora na serra.'
+description: 'Como agendar a visita ao Morro da Igreja e à Pedra Furada em Urubici pelo ICMBio: passo a passo, trilha, melhor época e dicas verificadas no local.'
 pubDate: '2027-01-05'
 tags:
   - morro-da-igreja
@@ -91,7 +91,7 @@ Esse é o ponto que trava mais gente, então vale ler com atenção antes de mon
 4. **Depois de agendado, falta retirar o ingresso físico.** Isso é feito na sede do parque, em Urubici — geralmente o endereço exato vem no e-mail ou na confirmação do próprio agendamento — e precisa ser retirado no dia da visita, antes de subir ao mirante. Sem esse papel, a guarita não deixa o carro passar, mesmo com o agendamento online confirmado.
 5. **Animal de estimação não entra, e drone também não é permitido.** É unidade de conservação federal, a regra é sem exceção.
 
-## Dicas de quem mora aqui
+## Dicas verificadas no local
 
 Algumas coisas que só quem já subiu várias vezes sabe de verdade, e que a página oficial de agendamento não avisa:
 

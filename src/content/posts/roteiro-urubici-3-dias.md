@@ -34,7 +34,7 @@ relatedSlugs:
 ctaComentarios: |-
   Já fez esse roteiro de 3 dias em Urubici, ou está organizando a sua primeira viagem pra serra?
 
-  Conta aqui nos comentários a ordem que você seguiu, ou tira dúvida sobre algum dos passeios — a gente responde com o que sabe de quem mora aqui.
+  Conta aqui nos comentários a ordem que você seguiu, ou tira dúvida sobre algum dos passeios — a gente responde com base em contato direto com quem mora e trabalha na região.
 legacySlug: roteiro-urubici-3-dias
 ---
 

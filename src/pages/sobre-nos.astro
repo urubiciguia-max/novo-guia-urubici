@@ -1,11 +1,16 @@
 ---
 import { getEntry } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
+import FAQAccordion from '../components/FAQAccordion.astro';
+import FAQPage from '../components/schema/FAQPage.astro';
 
 const page = await getEntry('pages', 'sobre-nos');
 const { Content } = await page.render();
+const faq = page.data.faq ?? [];
 ---
 
 <PageLayout title={page.data.title} description={page.data.description}>
+  {faq.length > 0 && <FAQPage slot="schema" items={faq} />}
   <Content />
+  {faq.length > 0 && <FAQAccordion items={faq} />}
 </PageLayout>

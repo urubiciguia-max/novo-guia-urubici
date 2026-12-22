@@ -85,10 +85,23 @@ export type ValidatedPostFrontmatter = z.infer<typeof postFrontmatterSchema>;
  * `title`/`description` do schema de post (max 90 / max 160) -- sao os
  * mesmos campos (titulo de aba + meta description), so sem o resto do
  * frontmatter de post que nao se aplica a pagina institucional.
+ *
+ * `faq` (opcional) espelha o mesmo array de `postFrontmatterSchema` acima --
+ * precisa estar aqui pra `pageFrontmatterSchema.safeParse` NAO descartar o
+ * campo antes de `serializePageFile` reescrever o arquivo (ver nota em
+ * `PageFrontmatter`, admin-app/src/types.ts).
  */
 export const pageFrontmatterSchema = z.object({
   title: z.string().min(1).max(90),
   description: z.string().min(1).max(160),
+  faq: z
+    .array(
+      z.object({
+        question: z.string().min(1),
+        answer: z.string().min(1),
+      })
+    )
+    .optional(),
 });
 
 export type ValidatedPageFrontmatter = z.infer<typeof pageFrontmatterSchema>;

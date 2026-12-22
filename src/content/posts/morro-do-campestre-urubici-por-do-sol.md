@@ -38,7 +38,7 @@ relatedSlugs:
 ctaComentarios: |-
   Já viu o pôr do sol no Morro do Campestre, ou está decidindo se vale encaixar na sua viagem?
 
-  Conta aqui nos comentários como foi a luz no seu dia, se enfrentou neblina, ou tira dúvida sobre o acesso — a gente responde com o que sabe de quem mora na serra.
+  Conta aqui nos comentários como foi a luz no seu dia, se enfrentou neblina, ou tira dúvida sobre o acesso — a gente responde com base em contato direto com quem mora e trabalha na serra.
 legacySlug: morro-do-campestre-urubici-por-do-sol
 ---
 

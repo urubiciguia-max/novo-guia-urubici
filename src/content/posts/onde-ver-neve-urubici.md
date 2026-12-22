@@ -38,7 +38,7 @@ relatedSlugs:
 ctaComentarios: |-
   Você já viu neve em Urubici de verdade, ou só geada forte? Em que ano e mês foi?
 
-  Conta aqui nos comentários a sua experiência — e se estiver de olho na previsão pra decidir a viagem, deixa a dúvida que a gente responde com o que sabe de quem mora na serra.
+  Conta aqui nos comentários a sua experiência — e se estiver de olho na previsão pra decidir a viagem, deixa a dúvida que a gente responde com base em contato direto com quem mora e trabalha na serra.
 legacySlug: onde-ver-neve-urubici
 ---
 

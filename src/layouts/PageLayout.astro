@@ -7,14 +7,19 @@ import Footer from '../components/Footer.astro';
 /**
  * Layout generico pra paginas institucionais simples (sobre-nos, contato,
  * termos-de-uso, politica-de-privacidade), hoje alimentadas pela collection
- * `pages` (ver src/content/config.ts). Sem FAQ/afiliado/breadcrumb de post
- * — so titulo + conteudo. O schema Organization ja e global no Layout
- * base, nao precisa duplicar aqui.
+ * `pages` (ver src/content/config.ts). Sem afiliado/breadcrumb de post —
+ * so titulo + conteudo (+ FAQ opcional, ver slot "schema" abaixo). O schema
+ * Organization ja e global no Layout base, nao precisa duplicar aqui.
  *
  * `title` serve pros dois lugares: <title> da aba (via Layout base) E o
  * <h1> da pagina. Antes existia um `heading` separado so pro h1 — unificado
  * porque nas 4 paginas reais os dois textos já eram iguais ou deveriam ser
  * (decisao aprovada pelo dono do site: nao ha razao pra divergir).
+ *
+ * Slot nomeado "schema" repassado pro Layout base -- quem usa PageLayout
+ * pode passar `<FAQPage slot="schema" items={...} />` (ou qualquer outro
+ * schema JSON-LD) do mesmo jeito que PostArticle.astro faz, sem precisar
+ * duplicar essa logica em cada pagina institucional.
  */
 interface Props {
   title: string;
@@ -26,6 +31,7 @@ const { title, description, noindex = false } = Astro.props;
 ---
 
 <Layout title={title} description={description} noindex={noindex}>
+  <slot name="schema" slot="schema" />
   <DisclosureStrip />
   <Header />
 

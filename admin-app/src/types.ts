@@ -128,14 +128,22 @@ export interface RenamePostResult extends WriteResult {
  *
  * Bem mais enxuto que `PostFrontmatter` de proposito: pagina institucional
  * (sobre-nos, contato, politica-de-privacidade, termos-de-uso) nao tem
- * pubDate/tags/category/author/faq/affiliates/legacySlug -- lista fechada
+ * pubDate/tags/category/author/affiliates/legacySlug -- lista fechada
  * de 4 arquivos, sem publicacao agendada nem SEO de blog (ver spec do
  * Carlito, aprovada pelo dono do site).
+ *
+ * `faq` (opcional, 2026-12-22): o form da web (`pageForm.ts`) NAO tem campo
+ * de edicao pra isso -- existe aqui so pra `recordToPageFormState`/
+ * `pageFormStateToFrontmatter` conseguirem CARREGAR e DEVOLVER o valor
+ * original sem perda. Sem isso, salvar `/sobre-nos` pelo admin (so pra
+ * editar titulo/descricao) apagaria silenciosamente o FAQ do arquivo --
+ * bug real encontrado ao adicionar `faq` em `pages` (ver PR do mesmo dia).
  */
 export interface PageFrontmatter {
   /** Vira o <title> da aba E o <h1> da pagina -- unificado, sem `heading` separado. */
   title: string;
   description: string;
+  faq?: FaqItem[];
 }
 
 /**
